@@ -20,8 +20,8 @@ renamed_from:
   source: { url: https://www.mintive.com/blog/meet-mintive, tier: official, title: "Meet Mintive", accessed: 2026-11-02, origin: agent }
 compliance_attestations:
   value: [SOC 2 Type 2]
-  source: { url: https://www.mintive.com/, tier: official, title: Mintive homepage, accessed: 2026-11-02, origin: agent, quote: "SOC 2 Type II audited Compliant with HIPAA standards" }
-last_reviewed: 2026-11-02
+  source: { url: https://www.mintive.com/, tier: official, title: Mintive homepage, accessed: 2026-11-30, origin: agent, quote: "SOC 2 Type II audited" }
+last_reviewed: 2026-11-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the MintMCP documentation.
@@ -35,6 +35,8 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages.
   - date: 2026-11-02
     summary: Updated source links to the mintive.com domain.
+  - date: 2026-11-30
+    summary: Refreshed source quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]

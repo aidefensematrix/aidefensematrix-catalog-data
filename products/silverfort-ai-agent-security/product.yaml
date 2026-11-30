@@ -13,16 +13,18 @@ deployment:
 status:
   value: active
   source: { url: https://www.silverfort.com/blog/silverfort-secures-ai-agents-on-google-cloud-in-runtime-with-agent-gateway-integration/, tier: official, title: Silverfort Secures AI Agents on Google Cloud Agent Gateway, accessed: 2026-10-26, origin: agent }
-last_reviewed: 2026-10-26
+last_reviewed: 2026-11-30
 changelog:
   - date: 2026-10-26
     summary: Added at the request of a contributor affiliated with Silverfort, from the Silverfort product pages and blog.
+  - date: 2026-11-30
+    summary: Refreshed source quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
     maturity: primary
     note: Discovers agents across cloud and SaaS and maps each to its human owner. Scores risk from privileges, data sensitivity, and behavioral anomalies. Enforces least privilege before an agent acts, natively in Copilot Studio and Google Cloud Agent Gateway, with human approval for sensitive actions.
-    source: { url: https://www.silverfort.com/use-cases/secure-ai-agents/, tier: official, title: Secure AI Agents at runtime, accessed: 2026-10-26, origin: agent, quote: "Enforcement is delivered via MCP Gateway for broad coverage, and via native integrations with leading agentic platforms for deep, platform-level control." }
+    source: { url: https://www.silverfort.com/use-cases/secure-ai-agents/, tier: official, title: Secure AI Agents at runtime, accessed: 2026-11-30, origin: agent, quote: "Enforce Least Privilege access policies, defined by agent identity, user context, target application, and action, and resolve every request before it executes: Allow, Deny, Flag or Human review." }
   - asset: ai-traffic
     functions: [protect]
     maturity: secondary
