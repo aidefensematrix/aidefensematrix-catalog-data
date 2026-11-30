@@ -6,7 +6,7 @@ vendor:
 url: https://www.paloaltonetworks.com/ai-security/prisma-airs
 description:
   value: "Protect AI: Model scanning, AI red teaming, and runtime protection for AI, now sold as Palo Alto Networks Prisma AIRS AI Model Security, AI Red Teaming, and AI Runtime Security."
-  source: { url: https://www.paloaltonetworks.com/ai-security/ai-runtime-security, tier: official, title: Prisma AIRS AI Runtime Security, accessed: 2026-09-22, origin: agent, quote: "Prisma AIRS AI Runtime Security applies inspection, policy enforcement and threat prevention directly to live AI interactions." }
+  source: { url: https://www.paloaltonetworks.com/ai-security/ai-runtime-security, tier: official, title: Prisma AIRS AI Runtime Security, accessed: 2026-11-30, origin: agent, quote: "AI Runtime Security inspects every AI interaction in real time, blocking threats like prompt injection, data exposure, and malicious content before they cause harm." }
 deployment:
   value: [saas, self-hosted]
   source: { url: https://www.paloaltonetworks.com/ai-security/ai-runtime-security, tier: official, title: Prisma AIRS AI Runtime Security, accessed: 2026-09-22, origin: agent }
@@ -20,7 +20,7 @@ acquisition:
   post_acquisition_status: folded
   new_name: Prisma AIRS
   source: { url: https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-completes-acquisition-of-protect-ai, tier: official, title: Palo Alto completes Protect AI acquisition, accessed: 2026-06-07, origin: reviewed }
-last_reviewed: 2026-11-23
+last_reviewed: 2026-11-30
 changelog:
   - date: 2026-06-07
     summary: Verified details and recorded the Palo Alto Networks acquisition and fold into Prisma AIRS.
@@ -40,6 +40,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-11-23
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-11-30
+    summary: Refreshed source quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, protect]
@@ -55,5 +57,5 @@ matrix_coverage:
     functions: [detect]
     maturity: secondary
     note: Prisma AIRS AI Runtime Security applies inspection, policy enforcement, and threat prevention to live AI interactions.
-    source: { url: https://www.paloaltonetworks.com/ai-security/ai-runtime-security, tier: official, title: Prisma AIRS AI Runtime Security, accessed: 2026-09-22, origin: agent, quote: "Detect and block AI-specific threats such as prompt injection, malicious URLs and poisoned content while applications are live." }
+    source: { url: https://www.paloaltonetworks.com/ai-security/ai-runtime-security, tier: official, title: Prisma AIRS AI Runtime Security, accessed: 2026-11-30, origin: agent, quote: "Detect and block prompt injections, malicious content and unsafe agent behavior in real time." }
 primary_cell: { asset: ai-model, function: protect }
