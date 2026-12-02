@@ -2,15 +2,15 @@ schema_version: 2
 name: Natoma
 vendor:
   value: Natoma
-  source: { url: https://natoma.ai/platform, tier: official, title: Natoma platform, accessed: 2026-06-09, origin: reviewed }
+  source: { url: https://web.archive.org/web/20260717055135/https://natoma.ai/platform, tier: official, title: Natoma platform (archived 2026-07-17), accessed: 2026-12-02, origin: agent }
 aliases: [Natoma MCP Gateway]
-url: https://natoma.ai/platform
+url: https://web.archive.org/web/20260717055135/https://natoma.ai/platform
 description:
   value: Governed MCP gateway that treats AI agents as non-human identities, enforcing identity-aware authorization and per-tool policy over agent access to tools, with shadow-AI discovery and audit.
-  source: { url: https://natoma.ai/platform, tier: official, title: Natoma platform, accessed: 2026-06-09, origin: reviewed }
+  source: { url: https://web.archive.org/web/20260717055135/https://natoma.ai/platform, tier: official, title: Natoma platform (archived 2026-07-17), accessed: 2026-12-02, origin: agent }
 deployment:
   value: [saas, self-hosted]
-  source: { url: https://natoma.ai/platform, tier: official, title: Natoma platform, accessed: 2026-06-09, origin: reviewed }
+  source: { url: https://web.archive.org/web/20260717055135/https://natoma.ai/platform, tier: official, title: Natoma platform (archived 2026-07-17), accessed: 2026-12-02, origin: agent }
 status:
   value: acquired
   source: { url: https://www.snowflake.com/en/news/press-releases/snowflake-announces-intent-to-acquire-natoma-providing-secure-connectivity-for-the-agentic-enterprise/, tier: official, title: Snowflake to acquire Natoma, accessed: 2026-06-09, origin: reviewed }
@@ -18,8 +18,9 @@ acquisition:
   acquirer: Snowflake
   announced: 2026-05-27
   post_acquisition_status: folded
+  new_name: Snowflake Cortex AI Gateway
   source: { url: https://www.sec.gov/Archives/edgar/data/1640147/000164014726000037/snow-20260731.htm, tier: regulatory, title: Snowflake Form 10-Q for the quarter ended July 31 2026, accessed: 2026-10-05, origin: agent, quote: "On June 3, 2026, the Company acquired all of the outstanding capital stock of Natoma Labs" }
-last_reviewed: 2026-06-09
+last_reviewed: 2026-12-02
 changelog:
   - date: 2026-06-09
     summary: Enriched from Natoma documentation; recorded the Snowflake acquisition announced in May 2026, pending close.
@@ -27,15 +28,17 @@ changelog:
     summary: Refined matrix coverage.
   - date: 2026-10-05
     summary: Recorded completion of the Snowflake acquisition, which closed on 2026-06-03.
+  - date: 2026-12-02
+    summary: Links to retired Natoma pages now point to archived copies, and the acquisition record names Snowflake Cortex AI Gateway as the successor product.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect]
     maturity: primary
     note: Authenticates AI agents and enforces identity-aware, attribute-based authorization with delegated permissions and Cedar policy, plus a full audit trail of every tool call.
-    source: { url: https://natoma.ai/, tier: official, title: Natoma agent authorization, accessed: 2026-06-09, origin: reviewed, quote: "Natoma is a fully managed platform that enables AI agents to securely connect to enterprise data and tools." }
+    source: { url: https://web.archive.org/web/20260717051905/https://natoma.ai/, tier: official, title: Natoma agent authorization (archived 2026-07-17), accessed: 2026-12-02, origin: agent, quote: "Natoma is a fully managed platform that enables AI agents to securely connect to enterprise data and tools." }
   - asset: ai-coding-orchestration-tools
     functions: [identify]
     maturity: secondary
     note: Provides a hosted gateway for MCP servers and tools, discovers shadow AI and unmanaged MCP connections, and controls which tools each agent may call.
-    source: { url: https://natoma.ai/platform, tier: official, title: Natoma platform, accessed: 2026-06-09, origin: reviewed, quote: "This gives security operations teams the same visibility into AI activity as any other enterprise system." }
+    source: { url: https://web.archive.org/web/20260717055135/https://natoma.ai/platform, tier: official, title: Natoma platform (archived 2026-07-17), accessed: 2026-12-02, origin: agent, quote: "This gives security operations teams the same visibility into AI activity as any other enterprise system." }
 primary_cell: { asset: ai-agent-identities, function: protect }
