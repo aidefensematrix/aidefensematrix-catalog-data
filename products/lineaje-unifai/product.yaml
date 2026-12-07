@@ -18,12 +18,14 @@ last_reviewed: 2026-06-13
 changelog:
   - date: 2026-06-13
     summary: Added to the catalog from the Lineaje UnifAI documentation; the product was introduced in 2026.
+  - date: 2026-12-07
+    summary: Refreshed source quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, govern, protect]
     maturity: primary
     note: Discovers the AI inventory of agentic applications, derives security and compliance policies, and enforces them with built-in runtime guardrails.
-    source: { url: https://www.lineaje.com/unifai, tier: official, title: Lineaje UnifAI, accessed: 2026-06-13, origin: reviewed, quote: "provides security teams, engineering management, and GRC team a centralized governance platform that ensures Agentic AI applications consistently and continuously meet evolving corporate and compliance standards" }
+    source: { url: https://www.lineaje.com/unifai, tier: official, title: Lineaje UnifAI, accessed: 2026-12-07, origin: agent, quote: "UnifAI provides security, engineering and GRC teams with a centralized platform to discover AI assets, enforce runtime guardrails, govern agent actions and generate audit-ready evidence mapped to 18+ global AI acts and standards" }
   - asset: ai-model
     functions: [identify, govern]
     maturity: secondary

@@ -37,6 +37,8 @@ changelog:
     summary: Updated source links to the mintive.com domain.
   - date: 2026-11-30
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-07
+    summary: Refreshed source quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]
@@ -52,5 +54,5 @@ matrix_coverage:
     functions: [detect, protect]
     maturity: secondary
     note: Mint Guard inspects agent traffic inline, blocking prompt injection and flagging risky tool calls, and activity logs covering tool invocations and prompt submissions export to SIEM or observability platforms.
-    source: { url: https://www.mintive.com/, tier: official, title: Mintive homepage, accessed: 2026-11-02, origin: agent, quote: "Mint Guard screens every call for prompt injection, exposed secrets, and personal data before it reaches your systems." }
+    source: { url: https://www.mintive.com/, tier: official, title: Mintive homepage, accessed: 2026-12-07, origin: agent, quote: "Mint Guard screens tool calls for prompt injection, exposed secrets, and personal data before they reach your systems." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

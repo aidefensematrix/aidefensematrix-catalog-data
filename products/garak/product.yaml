@@ -18,10 +18,12 @@ last_reviewed: 2026-06-09
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the garak documentation.
+  - date: 2026-12-07
+    summary: Refreshed source quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-model
     functions: [detect]
     maturity: primary
     note: Combines static, dynamic, and adaptive probes, including DAN-style jailbreaks, encoding-based prompt injection, adversarial suffixes, and training-data replay, with per-probe detectors and reporting harnesses.
-    source: { url: https://github.com/NVIDIA/garak, tier: official, title: garak repository, accessed: 2026-06-09, origin: reviewed, quote: "garak probes for hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses." }
+    source: { url: https://github.com/NVIDIA/garak, tier: official, title: garak repository, accessed: 2026-12-07, origin: agent, quote: "covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses." }
 primary_cell: { asset: ai-model, function: detect }

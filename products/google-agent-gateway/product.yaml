@@ -23,6 +23,8 @@ changelog:
     summary: Added to the catalog from the Google Cloud documentation; the feature is in public preview per the documentation.
   - date: 2026-10-26
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-07
+    summary: Refreshed source links and quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]
@@ -33,5 +35,5 @@ matrix_coverage:
     functions: [protect]
     maturity: secondary
     note: Uses each agent identity as the principal for authorization decisions and secures agent-to-tool connectivity with automatic mTLS handshakes and OAuth 2.0 handling.
-    source: { url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern/gateways/agent-gateway-overview, tier: official, title: Google Agent Gateway overview, accessed: 2026-10-26, origin: agent, quote: "Secure transport and identity: Automatically terminates mTLS handshakes and integrates with Agent Platform's Agent Identity Auth Manager to transparently handle OAuth 2.0 handshakes and Workload Identity Federation (WIF)." }
+    source: { url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern/gateways/agent-gateway-overview?hl=en, tier: official, title: Google Agent Gateway overview, accessed: 2026-12-07, origin: agent, quote: "Secure transport and identity: Automatically terminates mTLS handshakes and integrates with Gemini platform's Agent Identity Auth Manager to transparently handle OAuth 2.0 handshakes and Workload Identity Federation (WIF)." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }
