@@ -20,12 +20,14 @@ changelog:
     summary: Added to the catalog from the Humanbound documentation.
   - date: 2026-10-05
     summary: Refreshed source citations.
+  - date: 2026-12-07
+    summary: Refreshed source links and quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [detect]
     maturity: primary
     note: Points at a running agent over its own HTTP endpoint and drives OWASP-aligned attack chains at the agent and its tool layer, probing tool abuse and scope violations across single-turn, multi-turn, and agentic modes, then grading each conversation with a judge model into a 0 to 100 posture score.
-    source: { url: https://docs.humanbound.ai/, tier: official, title: Humanbound testing modes, accessed: 2026-08-27, origin: agent, quote: "OWASP-aligned attack scenarios: prompt injection, jailbreaks, tool abuse, data exfiltration." }
+    source: { url: https://www.humanbound.ai/docs/cli, tier: official, title: Humanbound CLI documentation, accessed: 2026-12-07, origin: agent, quote: "OWASP-aligned attacks (prompt injection, jailbreaks, tool abuse, data exfiltration) in single-turn, multi-turn, and agentic modes, with score-guided evolutionary red teaming." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: primary

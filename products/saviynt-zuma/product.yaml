@@ -25,15 +25,17 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-09-22
     summary: "Renamed to Saviynt Zuma, the product name Saviynt launched on 2026-07-28; the earlier names are kept as aliases."
+  - date: 2026-12-07
+    summary: Refreshed source quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, govern, protect]
     maturity: primary
     note: Discovers and inventories AI agents, governs their lifecycle and human ownership with audit-ready compliance, and enforces real-time authorization for agent access to applications and data from one control plane.
-    source: { url: https://saviynt.com/products/zuma, tier: official, title: Zuma Enterprise AI Identity Security Platform Saviynt, accessed: 2026-09-22, origin: agent, quote: "Govern all agents and NHIs from registration and product to change and retirement." }
+    source: { url: https://saviynt.com/products/zuma, tier: official, title: Zuma Enterprise AI Identity Security Platform Saviynt, accessed: 2026-12-07, origin: agent, quote: "Maintain audit-ready evidence of agent ownership, delegated authority, access decisions, and policy enforcement." }
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect]
     maturity: secondary
     note: Discovers the MCP servers and tools agents use and enforces least-privilege authorization on each agent action against them.
-    source: { url: https://saviynt.com/products/zuma, tier: official, title: Zuma Enterprise AI Identity Security Platform Saviynt, accessed: 2026-09-22, origin: agent, quote: "Automatically discover every AI agent, tool, MCP server, and NHI across your ecosystem, so nothing operates in the shadows." }
+    source: { url: https://saviynt.com/products/zuma, tier: official, title: Zuma Enterprise AI Identity Security Platform Saviynt, accessed: 2026-12-07, origin: agent, quote: "Find agents, MCP servers, tools, credentials, and other NHIs, connecting them to owners, data, and entitlements, visible in a single identity graph." }
 primary_cell: { asset: ai-agent-identities, function: govern }
