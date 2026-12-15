@@ -26,6 +26,8 @@ changelog:
     summary: "Updated a coverage note against the current vendor page."
   - date: 2026-10-05
     summary: Refreshed source citations and a coverage note.
+  - date: 2026-12-15
+    summary: Refreshed a coverage quote and note against the current vendor page.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, protect]
@@ -35,6 +37,6 @@ matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: secondary
-    note: Scans agents and MCP servers across AI-specific vulnerability classes before they run, attaches the results as signed attestations, and runs agents in isolated microVMs where each tool call is checked against policy.
-    source: { url: https://www.jozu.com/agent-guard/, tier: official, title: Jozu Agent Guard page, accessed: 2026-10-05, origin: agent, quote: "Jozu Hub scans every model, agent, and MCP server across nine vulnerability classes before any of it runs, and attaches the results to the artifact itself as signed attestations" }
+    note: Delivers agents and MCP servers from Jozu Hub scanned and signed, keeps unapproved artifacts from starting, and runs coding and production agents in isolated microVMs where each tool call and network request is checked against policy and logged.
+    source: { url: https://www.jozu.com/agent-guard/, tier: official, title: Jozu Agent Guard page, accessed: 2026-12-15, origin: agent, quote: "Wrap personal agents like Claude Code, Cursor, and Codex inside an isolated microVM that sees only the workspace, files, MCPs, and agents you share. Every tool call is checked against your policy and the blast radius is limited to what is inside of the microVM." }
 primary_cell: { asset: ai-model, function: protect }

@@ -1,6 +1,6 @@
 schema_version: 2
 name: Cequence AI Gateway
-aliases: [Cequence Security]
+aliases: [Cequence Security, Cequence Agentic AI Security]
 vendor:
   value: Cequence Security
   source: { url: https://www.cequence.ai/products/ai-gateway/, tier: official, title: Cequence AI Gateway, accessed: 2026-07-03, origin: reviewed }
@@ -20,6 +20,8 @@ changelog:
     summary: Added to the catalog from the Cequence AI Gateway documentation.
   - date: 2026-10-26
     summary: Refreshed source links, quotes, and coverage notes against the current vendor pages.
+  - date: 2026-12-15
+    summary: Refreshed a coverage source and quote against the current vendor page and added the Cequence Agentic AI Security name as an alias.
 matrix_coverage:
   - asset: ai-traffic
     functions: [protect, detect]
@@ -30,5 +32,5 @@ matrix_coverage:
     functions: [protect]
     maturity: secondary
     note: Brokers backend tokens so agents never hold them directly, and maps agent identities to permissions through standard identity providers so agents reach only authorized systems and data.
-    source: { url: https://www.cequence.ai/products/ai-gateway/, tier: official, title: Cequence AI Gateway authentication, accessed: 2026-10-26, origin: agent, quote: "Identity and Access Governance: AI Gateway integrates with standard Identity Providers (IdP) using OAuth 2.0 to map agent identities to specific permissions, ensuring AI agents only access authorized systems and data." }
+    source: { url: https://www.cequence.ai/products/agentic-ai-security, tier: official, title: Cequence Agentic AI Security, accessed: 2026-12-15, origin: agent, quote: "Identity and Access Governance: Agentic AI Security integrates with standard Identity Providers (IdP) using OAuth 2.1 to map agent identities to specific permissions, ensuring AI agents only access authorized systems and data." }
 primary_cell: { asset: ai-traffic, function: protect }

@@ -3,7 +3,7 @@ name: Bonfy ACS
 aliases: [Bonfy Adaptive Content Security]
 vendor:
   value: Bonfy.AI
-  source: { url: https://blog.bonfy.ai/news-room/press-release-bonfy.ai-launches-from-stealth-to-guard-against-genai-risks-with-adaptive-content-security-platform, tier: official, title: Bonfy.AI launch press release, accessed: 2026-06-10, origin: reviewed }
+  source: { url: https://www.kiteworks.com/company/press-releases/kiteworks-acquires-bonfy-ai/, tier: official, title: Kiteworks acquires Bonfy.AI, accessed: 2026-12-15, origin: agent }
 url: https://www.bonfy.ai/product
 description:
   value: "Bonfy ACS: Inspects content moving through email, SaaS apps, Copilot, and AI agents, blocking or redacting sensitive data, with MCP server guardrails for agents and shadow AI detection."
@@ -27,6 +27,8 @@ changelog:
     summary: "Corrected matrix coverage (erratum): moved AI app discovery to the AI Traffic row."
   - date: 2026-10-05
     summary: Recorded the acquisition by Kiteworks, announced on 2026-09-08; the product remains available as a separate offering.
+  - date: 2026-12-15
+    summary: Updated the vendor source link.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]

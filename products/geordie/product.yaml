@@ -25,20 +25,22 @@ changelog:
     summary: Updated a matrix coverage source citation.
   - date: 2026-10-26
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-15
+    summary: Refreshed coverage quotes and notes against the current vendor page.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify]
     maturity: primary
-    note: Discovers agents across cloud, code, and endpoint environments and maps each agent configuration, including tool and MCP connections, plugins, system prompts, and models, with findings mapped to OWASP, NIST, ISO 42001, and the EU AI Act.
-    source: { url: https://www.geordie.ai/product, tier: official, title: Geordie agent security platform, accessed: 2026-06-10, origin: reviewed, quote: "Geordie provides a continuous, auditable record of every prompt, plan, response, and tool invocation across your agent fleet." }
+    note: Discovers agents across cloud, code, endpoint, and browser environments and maps each agent configuration, including MCP connections, skills, models, and knowledge sources, with risk findings mapped to OWASP, NIST AI RMF, ISO 42001, and the EU AI Act.
+    source: { url: https://www.geordie.ai/product, tier: official, title: Geordie agent security platform, accessed: 2026-12-15, origin: agent, quote: "Geordie connects across cloud, code, endpoint and browser to keep a continuously updated inventory of every agent, with no reconfiguration of the agents themselves." }
   - asset: runtime-ai-data
     functions: [detect, protect]
     maturity: primary
-    note: Keeps an auditable record of every prompt, plan, response, and tool invocation with behavioral baselining and anomaly detection; the Beam engine intervenes at the agent level in real time with deterministic controls.
-    source: { url: https://www.geordie.ai/product, tier: official, title: Geordie agent security platform, accessed: 2026-10-26, origin: agent, quote: "Geordie provides a continuous, auditable record of every prompt, plan, response, and tool invocation across your agent fleet. Behavioral baselining and anomaly detection build a profile of how each agent operates and identify when something falls outside expected bounds." }
+    note: Keeps an auditable record of every prompt, plan, response, and tool call and analyzes agent behavior for risk; the Beam engine intervenes at the agent level in real time, escalating from monitoring to guidance, approval, and blocking.
+    source: { url: https://www.geordie.ai/product, tier: official, title: Geordie agent security platform, accessed: 2026-12-15, origin: agent, quote: "then keeps an auditable record of every prompt, plan, response and tool call, so you can see what each agent can reach and what it is doing with that access." }
   - asset: ai-agent-identities
     functions: [identify]
     maturity: secondary
-    note: Maps agent permissions, user mappings, and system access, and updates the picture as connections and authorizations change.
-    source: { url: https://www.geordie.ai/product, tier: official, title: Geordie agent security platform, accessed: 2026-06-10, origin: reviewed, quote: "Discovery requires no reconfiguration or instrumentation of your existing agents." }
+    note: Maps each agent’s permissions, owner, identity provider, and the systems it can reach.
+    source: { url: https://www.geordie.ai/product, tier: official, title: Geordie agent security platform, accessed: 2026-12-15, origin: agent, quote: "It maps each agent’s permissions, MCP connections, skills, models and knowledge sources" }
 primary_cell: { asset: ai-coding-orchestration-tools, function: identify }

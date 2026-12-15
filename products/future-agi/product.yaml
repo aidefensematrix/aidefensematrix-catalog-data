@@ -8,27 +8,26 @@ description:
   value: "Future AGI: AI evaluation and observability platform with a Protect guardrails layer that screens prompts and responses in real time, blocking prompt injection, PII exposure, and hallucinations."
   source: { url: https://futureagi.com/, tier: official, title: Future AGI, accessed: 2026-07-16, origin: agent }
 deployment:
-  value: [saas]
-  source: { url: https://futureagi.com/pricing, tier: official, title: Future AGI Pricing, accessed: 2026-07-16, origin: agent }
+  value: [saas, self-hosted]
+  source: { url: https://docs.futureagi.com/docs/command-center/deployment/self-hosted, tier: official, title: Future AGI self-hosted AI Gateway documentation, accessed: 2026-12-15, origin: agent, quote: "AI Gateway is distributed as a Go binary and Docker image." }
 status:
   value: active
   source: { url: https://futureagi.com/, tier: official, title: Future AGI, accessed: 2026-07-16, origin: agent }
-compliance_attestations:
-  value: [SOC 2 Type 2, ISO 27001, HIPAA, GDPR, CCPA]
-  source: { url: https://futureagi.com/security, tier: official, title: Future AGI Security and Compliance, accessed: 2026-07-16, origin: agent, quote: "SOC 2 Type II Certified" }
 last_reviewed: 2026-07-16
 changelog:
   - date: 2026-07-16
     summary: Added to the catalog from the Future AGI documentation.
+  - date: 2026-12-15
+    summary: Refreshed coverage sources, quotes, and notes against the current vendor documentation, added self-hosted deployment, and removed compliance attestations that the vendor security page no longer lists as held.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [detect, protect]
     maturity: primary
-    note: Evaluation and observability for LLM applications and agents with an inline Guard layer of 18+ pre- and post-processing guardrail types (PII, prompt injection, content moderation, hallucination checks, data leakage) and per-rule enforce, monitor, or log modes.
-    source: { url: https://futureagi.com/platform/guard/, tier: official, title: Future AGI Guard, accessed: 2026-07-16, origin: agent, quote: "Each guardrail rule has its own enforcement mode. Enforce blocks the request (403). Monitor lets it through but logs a warning." }
+    note: Evaluation and observability for LLM apps and agents with Protect, a gateway guardrail layer that runs checks such as PII, prompt injection, secrets, moderation, hallucination, and data leakage, and blocks, warns, or logs per rule, with optional PII masking.
+    source: { url: https://docs.futureagi.com/docs/protect, tier: official, title: Future AGI Protect overview, accessed: 2026-12-15, origin: agent, quote: "Protect is the safety layer over your AI traffic. It runs named guardrail checks, like PII detection or prompt injection, on each request" }
   - asset: ai-coding-orchestration-tools
     functions: [detect, protect]
     maturity: secondary
-    note: Agent evaluation (tool selection, tracing) plus guard types scoped to the agent tool layer, including tool permissions and MCP security checks.
-    source: { url: https://futureagi.com/platform/guard/, tier: official, title: Future AGI Guard, accessed: 2026-07-16, origin: agent, quote: "system prompt protection, tool permissions, input validation, MCP security, custom expression rules" }
+    note: Agent evaluation and tracing plus MCP security controls on the AI Gateway, including per-tool approval gates, tool-schema pinning that quarantines changed or injected tool definitions, and per-key tool allowlists. The MCP controls apply to self-hosted gateways.
+    source: { url: https://docs.futureagi.com/docs/command-center/features/mcp-security, tier: official, title: Future AGI MCP Security Controls documentation, accessed: 2026-12-15, origin: agent, quote: "Downstream tools/list schemas are hashed and pinned per session; unexpected schema or prompt-injection mutations are quarantined automatically until an admin reviews and re-approves them" }
 primary_cell: { asset: runtime-ai-data, function: detect }
