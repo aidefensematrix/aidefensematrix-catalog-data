@@ -2,12 +2,12 @@ schema_version: 2
 name: Immuta
 vendor:
   value: Immuta
-  source: { url: https://www.immuta.com/, tier: official, title: Immuta Data Authorization Platform, accessed: 2026-10-05, origin: agent, quote: "Immuta is the authorization layer for data access." }
+  source: { url: https://www.immuta.com/, tier: official, title: Immuta Data Authorization Platform, accessed: 2026-12-15, origin: agent, quote: "People ask. Agents act. Immuta authorizes." }
 aliases: [Immuta Data Security Platform, Immuta Data Authorization Platform]
 url: https://www.immuta.com/
 description:
   value: "Immuta: Data security platform that discovers and classifies sensitive data, enforces attribute-based access policies and masking at the data layer, and monitors data usage for risk."
-  source: { url: https://www.immuta.com/platform/govern, tier: official, title: Immuta Govern, accessed: 2026-09-22, origin: agent, quote: "Access controls, masking, and redaction are applied in real time without delays, manual updates, or gaps in enforcement." }
+  source: { url: https://www.immuta.com/platform/govern, tier: official, title: Immuta Govern, accessed: 2026-12-15, origin: agent, quote: "Describe who should see what, in plain language. Govern enforces it natively in every connected data platform, and decides access to your apps, files and APIs, for every person and AI agent." }
 deployment:
   value: [saas, self-hosted]
   source: { url: https://documentation.immuta.com/latest, tier: official, title: Immuta documentation, accessed: 2026-10-05, origin: agent, quote: "Install Immuta and optimize the deployment in your Kubernetes environment." }
@@ -15,8 +15,8 @@ status:
   value: active
   source: { url: https://www.immuta.com/, tier: official, title: Immuta Data Authorization Platform, accessed: 2026-10-05, origin: agent }
 compliance_attestations:
-  value: [SOC 2 Type 2, ISO 27001, FedRAMP Moderate]
-  source: { url: https://www.immuta.com/, tier: official, title: Immuta certifications and frameworks, accessed: 2026-10-05, origin: agent, quote: "Audited annually for security, availability and confidentiality." }
+  value: [SOC 2 Type 2, ISO 27001, ISO 27701, PCI DSS]
+  source: { url: https://www.immuta.com/trust, tier: official, title: Immuta Trust Center, accessed: 2026-12-15, origin: agent, quote: "AICPA SOC 2 Type 2" }
 last_reviewed: 2026-10-05
 changelog:
   - date: 2026-06-09
@@ -27,12 +27,14 @@ changelog:
     summary: Updated the product page citations and aliases.
   - date: 2026-10-05
     summary: Updated the deployment options and added compliance attestations.
+  - date: 2026-12-15
+    summary: Refreshed source quotes against the current vendor pages and updated the compliance attestations to match the Immuta trust center.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [identify, protect, detect]
     maturity: primary
-    note: Discovers and classifies sensitive data and applies attribute-based access controls, masking, and redaction in real time to the data that users and AI agents query, monitoring access for unusual activity.
-    source: { url: https://www.immuta.com/platform/govern, tier: official, title: Immuta Govern, accessed: 2026-09-22, origin: agent, quote: "Access controls, masking, and redaction are applied in real time without delays, manual updates, or gaps in enforcement." }
+    note: Discovers and classifies sensitive data and applies attribute-based access policies, row filtering, and masking to the data that people and AI agents query, and monitors human and agent data activity for compliance risk.
+    source: { url: https://www.immuta.com/platform/govern, tier: official, title: Immuta Govern, accessed: 2026-12-15, origin: agent, quote: "Filter out rows, or mask columns and single cells by hashing, rounding and more. Each query returns only what policy allows." }
   - asset: ai-agent-identities
     functions: [protect]
     maturity: secondary

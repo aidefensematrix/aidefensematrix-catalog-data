@@ -18,6 +18,8 @@ last_reviewed: 2026-10-31
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Datawiza product page, documentation, and launch announcement.
+  - date: 2026-12-15
+    summary: Refreshed coverage quotes against the current vendor page.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect]
@@ -28,10 +30,10 @@ matrix_coverage:
     functions: [protect]
     maturity: primary
     note: Routes agent API, MCP, and A2A traffic through one enforcement point that allows, denies, limits, or holds requests for approval, including tool-level policy across MCP servers.
-    source: { url: https://www.datawiza.com/products/agent-gateway, tier: official, title: Datawiza Agent Gateway product page, accessed: 2026-10-31, origin: agent, quote: "Use Datawiza Agent Gateway as an identity-aware MCP Gateway for centralized authentication, tool policy, DLP, PII protection, credential brokering, approvals, rate controls, and audit across MCP servers." }
+    source: { url: https://www.datawiza.com/products/agent-gateway, tier: official, title: Datawiza Agent Gateway product page, accessed: 2026-12-15, origin: agent, quote: "Decide which systems each agent can reach, what it can do, and what data it can share. Enforce those rules across MCP, APIs, and agent-to-agent connections." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary
     note: Inspects agent requests and tool results for personal data, credentials, and confidential content and blocks or redacts matches according to DLP policy.
-    source: { url: https://www.datawiza.com/products/agent-gateway, tier: official, title: Datawiza Agent Gateway product page, accessed: 2026-10-31, origin: agent, quote: "Detect PII, credentials, and confidential data, then block or redact sensitive content according to policy." }
+    source: { url: https://www.datawiza.com/products/agent-gateway, tier: official, title: Datawiza Agent Gateway product page, accessed: 2026-12-15, origin: agent, quote: "Datawiza inspects both requests and responses. Let a support agent check shipping status while redacting the customer’s email address from the result." }
 primary_cell: { asset: ai-agent-identities, function: protect }
