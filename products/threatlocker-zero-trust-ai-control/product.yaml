@@ -18,15 +18,17 @@ last_reviewed: 2026-10-31
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the ThreatLocker product page and press release.
+  - date: 2026-12-19
+    summary: Refreshed source links and quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
     note: Applies pre-built, adjustable endpoint policies that set which files an agent can read or change and which applications, scripts, and destinations it can reach, and keeps those limits on child processes like PowerShell. A dashboard lists deployed agents, the files they touch, and gaps in coverage.
-    source: { url: https://www.threatlocker.com/capabilities/zero-trust-ai-control, tier: official, title: ThreatLocker Zero Trust AI Control page, accessed: 2026-10-31, origin: agent, quote: "Decide which applications, scripts, internet destinations, and administrative tools an AI agent can reach, launch, or interact with." }
+    source: { url: https://www.threatlocker.com/components/zero-trust-ai-control.html, tier: official, title: ThreatLocker Zero Trust AI Control, accessed: 2026-12-19, origin: agent, quote: "You put boundaries around the AI tool." }
   - asset: ai-traffic
     functions: [protect]
     maturity: secondary
     note: Endpoint policy limits which internet destinations an AI agent, and the applications it launches, can reach.
-    source: { url: https://www.threatlocker.com/capabilities/zero-trust-ai-control, tier: official, title: ThreatLocker Zero Trust AI Control page, accessed: 2026-10-31, origin: agent, quote: "The workflow gets access to approved resources while unrelated files, systems, applications, and internet destinations stay out of reach." }
+    source: { url: https://www.threatlocker.com/components/zero-trust-ai-control.html, tier: official, title: ThreatLocker Zero Trust AI Control, accessed: 2026-12-19, origin: agent, quote: "Permitted: Approved sites Denied: Unknown websites" }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

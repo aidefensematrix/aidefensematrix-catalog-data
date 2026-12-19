@@ -21,12 +21,14 @@ last_reviewed: 2026-06-25
 changelog:
   - date: 2026-06-25
     summary: Added to the catalog from the Riscosity documentation.
+  - date: 2026-12-19
+    summary: Refreshed source quotes against the current vendor pages.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: primary
     note: Detects and redacts or redirects sensitive fields in data flowing to AI vendors and chatbots, blocking flows that violate business rules or regulatory requirements before data leaves.
-    source: { url: https://www.riscosity.com/use-cases, tier: official, title: Riscosity use cases, accessed: 2026-06-25, origin: reviewed, quote: "Redact or redirect data flows to AI Vendors and Chatbots that violate business rules or regulatory requirements." }
+    source: { url: https://www.riscosity.com/use-cases, tier: official, title: Riscosity use cases, accessed: 2026-12-19, origin: agent, quote: "Know what data is being shared with AI vendors and chatbots, field by field, then act on it: redact in line, block, or redirect the flow." }
   - asset: ai-coding-orchestration-tools
     functions: [identify]
     maturity: secondary

@@ -29,12 +29,14 @@ changelog:
     summary: "Updated a coverage note against the current vendor page."
   - date: 2026-10-05
     summary: Updated the status source citation.
+  - date: 2026-12-19
+    summary: Refreshed source quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect]
     maturity: primary
     note: Consolidates all agents and MCP servers into a registry admins manage, and enforces an org-level access policy that sets use, edit, and publish rights by team or role.
-    source: { url: https://credal.ai/products/agent-registry, tier: official, title: Agent Registry Credal, accessed: 2026-09-22, origin: agent, quote: "Discover what exists, trust what’s verified, control who can use it, and roll back anything, for every agent on every surface." }
+    source: { url: https://credal.ai/products/agent-registry, tier: official, title: Agent Registry Credal, accessed: 2026-12-19, origin: agent, quote: "Control what agents can reach and who they act as, audit everything they touch, and test, version and budget every change." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary
