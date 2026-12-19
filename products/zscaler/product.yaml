@@ -12,12 +12,18 @@ deployment:
   value: [saas]
   source: { url: https://www.zscaler.com/products-and-solutions/ai-access-security, tier: official, title: Zscaler AI Access Security, accessed: 2026-06-09, origin: reviewed }
 status:
-  value: active
-  source: { url: https://www.zscaler.com/products-and-solutions/ai-access-security, tier: official, title: Zscaler AI Access Security, accessed: 2026-06-09, origin: reviewed }
+  value: acquired
+  source: { url: https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform/, tier: official, title: CrowdStrike to acquire Zscaler press release, accessed: 2026-12-19, origin: agent, quote: "today announced that they have entered into a definitive agreement under which CrowdStrike will acquire Zscaler" }
+acquisition:
+  acquirer: CrowdStrike
+  announced: 2026-11-23
+  post_acquisition_status: standalone
+  pending_close: true
+  source: { url: https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform/, tier: official, title: CrowdStrike to acquire Zscaler press release, accessed: 2026-12-19, origin: agent, quote: "today announced that they have entered into a definitive agreement under which CrowdStrike will acquire Zscaler" }
 compliance_attestations:
   value: [SOC 2 Type 2, SOC 3, ISO 27001, ISO 27017, ISO 27018, ISO 27701, CSA STAR Level 2, HITRUST, HIPAA, GDPR]
   source: { url: https://www.zscaler.com/compliance/overview, tier: official, title: Zscaler Compliance, accessed: 2026-06-13, origin: reviewed, quote: "ISO 27001, ISO 27701, SOC 2, and various others" }
-last_reviewed: 2026-11-05
+last_reviewed: 2026-12-19
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Zscaler AI security documentation.
@@ -25,6 +31,8 @@ changelog:
     summary: "Corrected matrix coverage (erratum): added AI app discovery to the AI Traffic row and refreshed a source quote."
   - date: 2026-11-05
     summary: Added AI-Workload Platforms detection from the GenAI decoys in Zscaler Deception.
+  - date: 2026-12-19
+    summary: Recorded the pending acquisition by CrowdStrike, announced 2026-11-23.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [identify, protect, detect]

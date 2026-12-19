@@ -11,17 +11,25 @@ deployment:
   value: [saas, self-hosted]
   source: { url: https://www.fiddler.ai/pricing, tier: official, title: Fiddler pricing page, accessed: 2026-06-10, origin: reviewed }
 status:
-  value: active
-  source: { url: https://www.fiddler.ai/, tier: official, title: Fiddler AI homepage, accessed: 2026-06-10, origin: reviewed }
+  value: acquired
+  source: { url: https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-fiddler-to-deliver-agent-observability/, tier: official, title: CrowdStrike to acquire Fiddler press release, accessed: 2026-12-19, origin: agent, quote: "today announced it has signed a definitive agreement to acquire Fiddler AI" }
+acquisition:
+  acquirer: CrowdStrike
+  announced: 2026-11-03
+  post_acquisition_status: standalone
+  pending_close: true
+  source: { url: https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-fiddler-to-deliver-agent-observability/, tier: official, title: CrowdStrike to acquire Fiddler press release, accessed: 2026-12-19, origin: agent, quote: "today announced it has signed a definitive agreement to acquire Fiddler AI" }
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.fiddler.ai/security, tier: official, title: Fiddler AI Security, accessed: 2026-06-13, origin: reviewed, quote: "SOC 2 Type II report covers the trust services categories of security, confidentiality, and availability and is audited annually." }
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-19
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Fiddler documentation.
   - date: 2026-11-02
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-19
+    summary: Recorded the pending acquisition by CrowdStrike, announced 2026-11-03.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]

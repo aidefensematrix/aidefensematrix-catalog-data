@@ -14,12 +14,14 @@ deployment:
 status:
   value: active
   source: { url: https://www.collibra.com/products/ai-governance, tier: official, title: Collibra AI Governance, accessed: 2026-06-09, origin: reviewed }
-last_reviewed: 2026-06-09
+last_reviewed: 2026-12-19
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Collibra AI Governance documentation.
   - date: 2026-06-14
     summary: Refined product description wording.
+  - date: 2026-12-19
+    summary: "Corrected training data coverage (erratum): updated the source and supporting quote."
 matrix_coverage:
   - asset: ai-model
     functions: [identify]
@@ -30,5 +32,5 @@ matrix_coverage:
     functions: [identify, protect]
     maturity: secondary
     note: Grounds AI in trusted, lineage-tracked data and protects sensitive data such as PII through integrated data access and privacy policies.
-    source: { url: https://www.collibra.com/products/ai-governance, tier: official, title: Collibra AI Governance, accessed: 2026-06-09, origin: reviewed, quote: "With templates for the EU AI Act, NIST AI RMF and custom assessments, teams can document risk levels, controls, performance metrics and required approvals." }
+    source: { url: https://www.collibra.com/products/ai-command-center, tier: official, title: Collibra AI Command Center, accessed: 2026-12-19, origin: agent, quote: "Collibra captures lineage from source datasets through model training, inference, deployment and usage" }
 primary_cell: { asset: ai-model, function: identify }

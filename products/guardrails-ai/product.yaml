@@ -3,8 +3,8 @@ name: Guardrails AI
 aliases: [Guardrails]
 vendor:
   value: Guardrails AI
-  source: { url: https://www.guardrailsai.com/, tier: official, title: Guardrails AI, accessed: 2026-06-09, origin: reviewed }
-url: https://www.guardrailsai.com/
+  source: { url: https://www.harvey.ai/blog/guardrails-ai-joins-harvey, tier: official, title: Guardrails AI joins Harvey, accessed: 2026-12-19, origin: agent }
+url: https://github.com/guardrails-ai/guardrails
 description:
   value: "Guardrails AI: Open-source Python framework that wraps LLM calls in input and output guards, applying validators from the Guardrails Hub to detect and mitigate risks in prompts and responses."
   source: { url: https://github.com/guardrails-ai/guardrails, tier: official, title: Guardrails repository, accessed: 2026-06-09, origin: reviewed }
@@ -19,12 +19,14 @@ acquisition:
   announced: 2026-09-09
   post_acquisition_status: unknown
   source: { url: https://www.harvey.ai/blog/guardrails-ai-joins-harvey, tier: official, title: Guardrails AI joins Harvey, accessed: 2026-10-05, origin: agent, quote: "Harvey today announced its acquisition of San Francisco-based Guardrails AI" }
-last_reviewed: 2026-06-09
+last_reviewed: 2026-12-19
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the Guardrails AI documentation.
   - date: 2026-10-05
     summary: Recorded the acquisition by Harvey, announced on 2026-09-09.
+  - date: 2026-12-19
+    summary: Updated the product link and vendor source to current pages.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]

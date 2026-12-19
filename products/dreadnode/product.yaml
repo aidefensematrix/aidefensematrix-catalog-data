@@ -11,9 +11,15 @@ deployment:
   value: [saas, self-hosted]
   source: { url: https://dreadnode.io/pricing/, tier: official, title: "Dreadnode pricing (managed SaaS and on-prem deployment)", accessed: 2026-06-10, origin: reviewed }
 status:
-  value: active
-  source: { url: https://dreadnode.io/company/newsroom/dreadnode-v2-security-agent-infrastructure-platform, tier: official, title: "Dreadnode 2.0 general availability March 2026", accessed: 2026-06-10, origin: reviewed }
-last_reviewed: 2026-06-10
+  value: acquired
+  source: { url: https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-dreadnode-advance-ai-trust/, tier: official, title: CrowdStrike to acquire Dreadnode press release, accessed: 2026-12-19, origin: agent, quote: "today announced it has signed a definitive agreement to acquire Dreadnode" }
+acquisition:
+  acquirer: CrowdStrike
+  announced: 2026-11-03
+  post_acquisition_status: standalone
+  pending_close: true
+  source: { url: https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-dreadnode-advance-ai-trust/, tier: official, title: CrowdStrike to acquire Dreadnode press release, accessed: 2026-12-19, origin: agent, quote: "today announced it has signed a definitive agreement to acquire Dreadnode" }
+last_reviewed: 2026-12-19
 changelog:
   - date: 2026-06-10
     summary: "Added to the catalog from the Dreadnode documentation."
@@ -25,6 +31,8 @@ changelog:
     summary: Refreshed a matrix coverage source quote.
   - date: 2026-10-26
     summary: Refreshed source links, quotes, and coverage notes against the current vendor pages.
+  - date: 2026-12-19
+    summary: Recorded the pending acquisition by CrowdStrike, announced 2026-11-03.
 matrix_coverage:
   - asset: ai-model
     functions: [detect]
