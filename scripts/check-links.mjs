@@ -96,19 +96,54 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const get = (url, ua, method = 'GET') =>
   fetch(url, { method, redirect: 'manual', signal: AbortSignal.timeout(15000), headers: { 'user-agent': ua } });
 
-// Returns null if the link is alive, else { dead } or { unverified } with a line.
+// A redirect on its own proves nothing: a site that sends www to the bare domain
+// keeps answering 308 after the bare domain goes dark. So follow the chain by
+// hand, run every hop through the same SSRF guard, and judge the final answer.
+// Returns { res, at } for the last response, or { stop } when the chain cannot
+// be followed safely (too long, malformed, or into a refused target).
+const MAX_HOPS = 5;
+async function follow(url, ua, method) {
+  let at = url;
+  for (let hop = 0; ; hop++) {
+    const res = await get(at, ua, method);
+    const location = res.status >= 300 && res.status < 400 ? res.headers.get('location') : null;
+    if (!location) return { res, at };
+    if (hop === MAX_HOPS) return { stop: 'too many redirects' };
+    let next;
+    try { next = new URL(location, at); } catch { return { stop: 'invalid redirect' }; }
+    if ((next.protocol !== 'http:' && next.protocol !== 'https:') || isBlockedHost(next.hostname)) {
+      return { stop: 'redirect to a refused target' };
+    }
+    at = next.href;
+  }
+}
+// The report names the redirect target without its query string, so a rotating
+// token in a Location header cannot leak into the digest or reset first-seen dates.
+const via = (url, at) => {
+  if (at === url) return url;
+  const t = new URL(at);
+  return `${url} → ${t.origin}${t.pathname}`;
+};
+
+// Returns null if the link is alive, else { dead, host } or { unverified } with a
+// line. `host` is where the chain ended, for the browser-only exemption below.
 async function classify(url, tag) {
   try {
-    const head = await get(url, LINK_UA, 'HEAD');
-    if (head.status >= 200 && head.status < 400) return null;                  // alive
-    if (DEAD_STATUS.has(head.status)) return { dead: `${url} (HTTP ${head.status}) — ${tag}` };
+    const head = await follow(url, LINK_UA, 'HEAD');
+    if (head.stop) return { unverified: `${url} (${head.stop}) — ${tag}` };
+    if (head.res.status >= 200 && head.res.status < 400) return null;          // alive
+    // A direct 404/410 is dead, as before. After a redirect, some servers answer
+    // HEAD wrongly, so confirm with the GET below before calling the link dead.
+    if (DEAD_STATUS.has(head.res.status) && head.at === url) return { dead: `${url} (HTTP ${head.res.status}) — ${tag}`, host: new URL(url).hostname };
     // 405 / bot wall / rate limit / transient: fall through to a browser-like GET.
   } catch { /* network error on HEAD — fall through to the browser-like GET retry */ }
   try {
-    const res = await get(url, BROWSER_UA, 'GET');
+    const got = await follow(url, BROWSER_UA, 'GET');
+    if (got.stop) return { unverified: `${url} (${got.stop}) — ${tag}` };
+    const { res, at } = got;
     if (res.status >= 200 && res.status < 400) return null;                    // alive
-    if (DEAD_STATUS.has(res.status)) return { dead: `${url} (HTTP ${res.status}) — ${tag}` };
-    return { unverified: `${url} (HTTP ${res.status}) — ${tag}` };             // bot wall / rate limit / transient
+    if (DEAD_STATUS.has(res.status)) return { dead: `${via(url, at)} (HTTP ${res.status}) — ${tag}`, host: new URL(at).hostname };
+    return { unverified: `${via(url, at)} (HTTP ${res.status}) — ${tag}` };    // bot wall / rate limit / transient
   } catch (e) {
     if (e.name === 'TimeoutError') return { unverified: `${url} (timeout) — ${tag}` };
     return { dead: `${url} (${e.name || 'fetch error'}) — ${tag}` };           // DNS / connection failure
@@ -124,7 +159,7 @@ for (const [url, slugs] of urls) {
   if (u.protocol !== 'http:' && u.protocol !== 'https:') { blocked.push(`${url} (non-http)`); continue; }
   if (isBlockedHost(u.hostname)) { blocked.push(`${url} (blocked host)`); continue; }
   const r = await classify(url, [...slugs].join(', '));
-  if (r?.dead && BROWSER_ONLY_HOSTS.has(u.hostname)) unverified.push(`${r.dead} [browser-only host]`);
+  if (r?.dead && (BROWSER_ONLY_HOSTS.has(u.hostname) || BROWSER_ONLY_HOSTS.has(r.host))) unverified.push(`${r.dead} [browser-only host]`);
   else if (r?.dead) dead.push(r.dead);
   else if (r?.unverified) unverified.push(r.unverified);
   await sleep(250); // politeness gap; avoids self-inflicted 429s on rate-limited hosts
