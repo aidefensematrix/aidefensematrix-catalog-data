@@ -20,17 +20,19 @@ changelog:
     summary: Added to the catalog from the PointGuard AI documentation; the product was formerly named AppSOC.
   - date: 2026-07-16
     summary: Added a matrix coverage row from the vendor blog on the MCP Security Gateway.
+  - date: 2026-12-19
+    summary: Refreshed source quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
     note: Discovers AI agents and MCP, enforces runtime guardrails via the Agent Control Plane and MCP Security Gateway, and applies centralized policy enforcement across the AI stack.
-    source: { url: https://pointguardai.com/, tier: official, title: PointGuard AI Application Security and Governance, accessed: 2026-07-05, origin: agent, quote: "Intelligent guardrails enforce security policies across agent prompts, responses, and tool interactions in real time." }
+    source: { url: https://pointguardai.com/, tier: official, title: PointGuard AI Application Security and Governance, accessed: 2026-12-19, origin: agent, quote: "PointGuard AI Agent Mission Control checks proposed actions against policy before execution and monitors agents for drift, repetitive loops, and other anomalous behavior." }
   - asset: ai-model
     functions: [identify, detect]
     maturity: secondary
     note: Adaptive red teaming and security posture management test agents and models for prompt injection, jailbreaks, and misconfigurations before deployment.
-    source: { url: https://pointguardai.com/, tier: official, title: PointGuard AI Application Security and Governance, accessed: 2026-06-13, origin: reviewed, quote: "Adaptive red teaming simulates real-world attacks against agents, models, MCP integrations, and tool workflows to uncover weaknesses before deployment." }
+    source: { url: https://pointguardai.com/, tier: official, title: PointGuard AI Application Security and Governance, accessed: 2026-12-19, origin: agent, quote: "Adaptive AI Red Teaming tests how models, agents, and connected tools behave under adversarial pressure." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

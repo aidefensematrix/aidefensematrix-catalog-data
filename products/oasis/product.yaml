@@ -30,15 +30,17 @@ changelog:
     summary: Refined matrix coverage.
   - date: 2026-09-22
     summary: Recorded the Cyera acquisition, announced 2026-07-28 and completed, with the business now operating as Cyera Identity.
+  - date: 2026-12-19
+    summary: Refreshed source links and quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
     maturity: primary
     note: "Discovers AI agent and non-human identities, ties them to owners, and enforces least-privilege, policy-driven lifecycle controls."
-    source: { url: https://www.oasis.security/ai, tier: official, title: "Oasis: Govern your agentic AI adoption", accessed: 2026-06-07, origin: reviewed, quote: "By identifying and enforcing boundaries on delegated permissions, you can prevent unintentional exposure, such as an AI agent accessing entire storage systems via OAuth." }
+    source: { url: https://www.oasis.security/agentic-access-management, tier: official, title: Oasis Agentic Access Management, accessed: 2026-12-19, origin: agent, quote: "Each request runs on a short-lived, least-privilege identity." }
   - asset: runtime-ai-data
     functions: [detect]
     maturity: secondary
     note: "Threat and anomaly detection over agent and identity activity, with continuous audit and policy enforcement."
-    source: { url: https://www.oasis.security/ai, tier: official, title: "Oasis: Continuous audit and policy enforcement", accessed: 2026-06-07, origin: reviewed, quote: "Continuous Audit & Policy Enforcement Oasis continuously enforces AI usage policies with real-time detection and alerting." }
+    source: { url: https://www.oasis.security/agentic-access-management, tier: official, title: Oasis Agentic Access Management, accessed: 2026-12-19, origin: agent, quote: "AAM links every action to a clear trail: Prompt, Intent, Policy, Session, Action." }
 primary_cell: { asset: ai-agent-identities, function: protect }

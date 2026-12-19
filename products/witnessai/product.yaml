@@ -21,15 +21,17 @@ last_reviewed: 2026-06-09
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the WitnessAI documentation.
+  - date: 2026-12-19
+    summary: Refreshed source links and quotes against the current vendor pages.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: primary
     note: The Witness Protect AI firewall inspects prompts and responses bidirectionally, blocking prompt injection and jailbreaks and filtering outputs before users or agents act on them.
-    source: { url: https://witness.ai/protect/, tier: official, title: WitnessAI Protect, accessed: 2026-06-09, origin: reviewed, quote: "Block Adversarial Attacks Detect and mitigate prompt injections, jailbreaks, and other AI-specific threats before they compromise your business." }
+    source: { url: https://witness.ai/protect/, tier: official, title: WitnessAI Protect, accessed: 2026-12-19, origin: agent, quote: "Tokenize sensitive information before it ever reaches the model." }
   - asset: ai-coding-orchestration-tools
     functions: [identify, detect]
     maturity: secondary
     note: Discovers AI apps, agents, and MCP servers across the network without endpoint agents, and logs all AI activity for governance.
-    source: { url: https://witness.ai/, tier: official, title: WitnessAI platform, accessed: 2026-06-09, origin: reviewed, quote: "The ability to see every AI interaction across our global workforce has transformed our security posture." }
+    source: { url: https://witness.ai/workforce-protection/, tier: official, title: WitnessAI Workforce Protection, accessed: 2026-12-19, origin: agent, quote: "AI Discovery shows 340 AI apps and MCP servers in use across the company, including engineers using external AI assistants and coding agents with personal accounts." }
 primary_cell: { asset: runtime-ai-data, function: protect }
