@@ -12,15 +12,23 @@ deployment:
   value: [saas]
   source: { url: https://www.pillar.security/platform, tier: official, title: Pillar Security Platform, accessed: 2026-06-09, origin: reviewed }
 status:
-  value: active
-  source: { url: https://www.pillar.security/platform, tier: official, title: Pillar Security Platform, accessed: 2026-06-09, origin: reviewed }
+  value: acquired
+  source: { url: https://www.pillar.security/blog/vanta-to-acquire-pillar-security-building-trust-in-ai-together, tier: official, title: Vanta to acquire Pillar Security (Pillar blog), accessed: 2026-12-19, origin: agent, quote: "Today, Vanta has signed a definitive agreement to acquire Pillar Security." }
+acquisition:
+  acquirer: Vanta
+  announced: 2026-11-09
+  post_acquisition_status: standalone
+  pending_close: true
+  source: { url: https://www.pillar.security/blog/vanta-to-acquire-pillar-security-building-trust-in-ai-together, tier: official, title: Vanta to acquire Pillar Security (Pillar blog), accessed: 2026-12-19, origin: agent, quote: "Today, Vanta has signed a definitive agreement to acquire Pillar Security." }
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.pillar.security/, tier: official, title: Pillar Security, accessed: 2026-06-13, origin: reviewed, quote: "SOC 2 Type II audit and adherence to strict security standards ensure data protection and system reliability" }
-last_reviewed: 2026-06-09
+last_reviewed: 2026-12-19
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Pillar Security platform documentation.
+  - date: 2026-12-19
+    summary: Recorded the pending acquisition by Vanta, announced 2026-11-09.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
