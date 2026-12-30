@@ -13,12 +13,17 @@ deployment:
 status:
   value: active
   source: { url: https://www.promptarmor.com/, tier: official, title: PromptArmor homepage, accessed: 2026-06-24, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://www.promptarmor.com/security, tier: official, title: "PromptArmor security", accessed: 2026-12-30, origin: agent, quote: "PromptArmor maintains SOC 2 Type II certification." }
 last_reviewed: 2026-06-24
 changelog:
   - date: 2026-06-24
     summary: Added to the catalog from the PromptArmor documentation.
   - date: 2026-11-16
     summary: Refreshed source links, quotes, and a coverage note against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, detect]

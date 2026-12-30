@@ -13,12 +13,17 @@ deployment:
 status:
   value: active
   source: { url: https://portal26.ai/generative-ai-trism-platform/, tier: official, title: Portal26 AI TRiSM Platform, accessed: 2026-07-29, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://trust.portal26.ai/, tier: official, title: "Portal26 Trust Center", accessed: 2026-12-30, origin: agent, quote: "We are proud and excited to announce that the Portal 26 has achieved SOC 2 Type 2 compliance." }
 last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-29
     summary: Added to the catalog from the Portal26 platform pages.
   - date: 2026-12-30
     summary: Moved shadow AI discovery and usage policy to a new AI traffic row, updated the primary cell, and revised the orchestration and runtime AI data rows.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-traffic
     functions: [identify, govern]

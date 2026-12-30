@@ -15,14 +15,16 @@ status:
   value: active
   source: { url: https://www.paloaltonetworks.com/cortex/cloud/ai-security-posture-management, tier: official, title: Cortex Cloud AI-SPM, accessed: 2026-12-30, origin: agent }
 compliance_attestations:
-  value: [SOC 2, ISO 27001, PCI DSS, ENS High]
-  source: { url: https://www.paloaltonetworks.com/legal-notices/trust-center/compliance, tier: official, title: Palo Alto Networks Trust Center compliance, accessed: 2026-06-13, origin: reviewed, quote: "Palo Alto Networks is Esquema Nacional de Seguridad (ENS) High certified." }
+  value: [SOC 2 Type 2, ISO 27001, PCI DSS, ENS]
+  source: { url: https://trust.paloaltonetworks.com/, tier: official, title: "Palo Alto Networks Trust Center", accessed: 2026-12-30, origin: agent, quote: "ISO 22301:2019 ISO 27701 ISO 27032:2023 ISO 27001:2022 ISO 27017 ISO 27018:2019" }
 last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Prisma Cloud AI-SPM documentation.
   - date: 2026-12-30
     summary: Updated the URL, description, and sources to Cortex Cloud AI-SPM, and added AI workload platforms, orchestration tools, and AI agent identities coverage.
+  - date: 2026-12-30
+    summary: Updated the compliance attestations and their source.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect]

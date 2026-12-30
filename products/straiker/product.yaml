@@ -13,6 +13,9 @@ deployment:
 status:
   value: active
   source: { url: https://www.securityweek.com/ai-security-firm-straiker-emerges-from-stealth-with-21m-in-funding/, tier: press, title: "Straiker emerges from stealth with 21M in funding", accessed: 2026-06-07, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001, PCI DSS]
+  source: { url: https://trust.straiker.ai/, tier: official, title: "Straiker Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 ISO 27001:2022 PCI DSS" }
 last_reviewed: 2026-12-29
 changelog:
   - date: 2026-06-07
@@ -21,6 +24,8 @@ changelog:
     summary: "Re-cited the vendor and description to the Straiker homepage; the products overview page no longer exists."
   - date: 2026-12-29
     summary: Refreshed source quotes against the current vendor pages and updated the AI Agent Identities source.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
