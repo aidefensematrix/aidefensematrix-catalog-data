@@ -14,6 +14,9 @@ deployment:
 status:
   value: active
   source: { url: https://www.cequence.ai/products/ai-gateway/, tier: official, title: Cequence AI Gateway, accessed: 2026-07-03, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001, PCI DSS]
+  source: { url: https://trust.cequence.ai/, tier: official, title: "Cequence Security Trust Center", accessed: 2026-12-30, origin: agent, quote: "ISO 27001:2022 2026 SOC 2 Type 2 2026 PCIDSS v4.0.1" }
 last_reviewed: 2026-07-03
 changelog:
   - date: 2026-07-03
@@ -22,6 +25,8 @@ changelog:
     summary: Refreshed source links, quotes, and coverage notes against the current vendor pages.
   - date: 2026-12-15
     summary: Refreshed a coverage source and quote against the current vendor page and added the Cequence Agentic AI Security name as an alias.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-traffic
     functions: [protect, detect]

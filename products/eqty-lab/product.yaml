@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://www.eqtylab.io/, tier: official, title: EQTY Lab homepage, accessed: 2026-07-03, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://trust.eqtylab.io/, tier: official, title: "EQTY Lab Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type 2" }
 last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-03
     summary: Added to the catalog from the EQTY Lab AI Integrity Suite documentation.
   - date: 2026-12-30
     summary: Added Identify, Protect, and Detect to the agent tooling row, and added training data lineage and AI workload platform coverage.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect, detect]

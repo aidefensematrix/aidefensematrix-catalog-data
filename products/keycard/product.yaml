@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://keycard.ai/, tier: official, title: Keycard, accessed: 2026-06-14, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://trust.keycard.ai/, tier: official, title: "Keycard Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type 2" }
 last_reviewed: 2026-06-14
 changelog:
   - date: 2026-06-14
     summary: Added to the catalog from the Keycard documentation.
   - date: 2026-10-12
     summary: Refreshed source citations.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]

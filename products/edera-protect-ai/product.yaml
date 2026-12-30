@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://edera.dev/protect-ai, tier: official, title: Edera Protect AI, accessed: 2026-06-14, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 1]
+  source: { url: https://trust.edera.dev/, tier: official, title: "Edera Trust Center", accessed: 2026-12-30, origin: agent, quote: "Edera SOC 2 Type 1 2026" }
 last_reviewed: 2026-06-14
 changelog:
   - date: 2026-06-14
     summary: Added to the catalog from the Edera Protect AI documentation.
   - date: 2026-12-19
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-workload-platforms
     functions: [protect]

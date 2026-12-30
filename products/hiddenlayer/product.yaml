@@ -13,10 +13,15 @@ deployment:
 status:
   value: active
   source: { url: https://hiddenlayer.com/company/, tier: official, title: HiddenLayer About Us, accessed: 2026-06-07, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://www.hiddenlayer.com/security, tier: official, title: "HiddenLayer security", accessed: 2026-12-30, origin: agent, quote: "HiddenLayer, Inc. and our Machine Learning Detection & Response System has met SOC 2 Type II standards" }
 last_reviewed: 2026-07-16
 changelog:
   - date: 2026-06-07
     summary: Verified details from primary sources and replaced the seed stub.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, protect]

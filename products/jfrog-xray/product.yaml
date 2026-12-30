@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://docs.jfrog.com/security/docs/detect-malicious-ai-models, tier: official, title: JFrog Xray Detect Malicious AI Models, accessed: 2026-06-13, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2, SOC 3, ISO 27001, ISO 27701, ISO 27017, TISAX, CSA STAR Level 1, Cyber Essentials]
+  source: { url: https://jfrog.com/trust/certificate-program/, tier: official, title: "JFrog Certificate Program", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type II Report" }
 last_reviewed: 2026-06-13
 changelog:
   - date: 2026-06-13
     summary: Added to the catalog from the JFrog Xray malicious-AI-model detection documentation.
   - date: 2026-10-05
     summary: Refreshed source citations.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-model
     functions: [detect, identify]

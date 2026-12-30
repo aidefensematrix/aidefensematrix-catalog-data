@@ -14,6 +14,9 @@ deployment:
 status:
   value: active
   source: { url: https://www.collibra.com/products/ai-governance, tier: official, title: Collibra AI Governance, accessed: 2026-06-09, origin: reviewed }
+compliance_attestations:
+  value: [SOC 1, SOC 2, ISO 27001, ISO 27017, ISO 27018, ISO 42001, TISAX]
+  source: { url: https://www.collibra.com/company/trust-center, tier: official, title: "Collibra Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 1, SOC 2, ISO 27001, ISO 27017 (Cloud Security), ISO 27018 (Privacy), ISO 42001 (AI Management Systems)" }
 last_reviewed: 2026-12-19
 changelog:
   - date: 2026-06-09
@@ -22,6 +25,8 @@ changelog:
     summary: Refined product description wording.
   - date: 2026-12-19
     summary: "Corrected training data coverage (erratum): updated the source and supporting quote."
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-model
     functions: [identify]

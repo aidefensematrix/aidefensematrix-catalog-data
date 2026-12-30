@@ -18,6 +18,9 @@ renamed_from:
   name: Fairly AI
   date: 2025-06-18
   source: { url: https://asenion.ai/blog/fairly-ai-acquires-anch-ai-to-create-asenion, tier: official, title: Fairly AI acquires Anch.AI to launch Asenion, accessed: 2026-06-09, origin: reviewed }
+compliance_attestations:
+  value: [ISO 27001, ISO 42001]
+  source: { url: https://asenion.ai/, tier: official, title: "Asenion homepage", accessed: 2026-12-30, origin: agent, quote: "Asenion is certified to ISO/IEC 42001 for AI management and ISO/IEC 27001 for information security" }
 last_reviewed: 2026-11-02
 changelog:
   - date: 2026-06-09
@@ -26,6 +29,8 @@ changelog:
     summary: Added verbatim source quotes to coverage and compliance citations.
   - date: 2026-10-05
     summary: Refreshed matrix coverage source citations.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-model
     functions: [govern]

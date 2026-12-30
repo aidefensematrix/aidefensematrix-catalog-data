@@ -14,6 +14,9 @@ deployment:
 status:
   value: active
   source: { url: https://www.langprotect.com/free-trial, tier: official, title: LangProtect free trial, accessed: 2026-10-31, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://www.langprotect.com/trust-centre, tier: official, title: "LangProtect Trust Centre", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type 2 Compliant" }
 last_reviewed: 2026-11-23
 changelog:
   - date: 2026-10-31
@@ -22,6 +25,8 @@ changelog:
     summary: Refreshed source quotes and coverage notes against the current vendor pages.
   - date: 2026-11-23
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
