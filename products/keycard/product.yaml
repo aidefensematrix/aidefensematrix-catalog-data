@@ -25,12 +25,14 @@ changelog:
     summary: Refreshed source citations.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
     maturity: primary
-    note: Gives each AI agent its own identity and issues short-lived, scoped credentials per tool, API, and data request through runtime policy, blocking disallowed actions and recording every authorization decision.
-    source: { url: https://keycard.ai/, tier: official, title: "Keycard homepage", accessed: 2026-10-12, origin: agent, quote: "Keycard verifies each request, evaluates it against policy, and makes authorization decisions for your agents and whatever they need to access." }
+    note: "Gives each AI agent its own identity and issues short-lived, scoped credentials per tool, API, and data request through runtime policy, blocking disallowed actions. A session explorer and an activity feed show what each agent did and mark denied credential requests."
+    source: { url: https://keycard.ai/, tier: official, title: "Keycard homepage", accessed: 2026-12-30, origin: agent, quote: "Keycard verifies each request, evaluates it against policy, and makes authorization decisions for your agents and whatever they need to access." }
   - asset: ai-coding-orchestration-tools
     functions: [protect]
     maturity: secondary

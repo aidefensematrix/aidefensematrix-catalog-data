@@ -21,14 +21,16 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the Infisical documentation. The vendor lists the product as in preview.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [protect, detect]
+    functions: [protect]
     maturity: primary
     note: "Attaches the real credential to a request outside the agent, limits each agent to the services in a time-bound session that can be revoked, and records every request, statement, and command in a session log."
     source: { url: https://infisical.com/docs/documentation/platform/agent-vault/overview, tier: official, title: Infisical Agent Vault documentation, accessed: 2026-12-30, origin: agent, quote: "Agent Vault brokers the credentials for each request, so your agents never see them." }
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect]
+    functions: [protect]
     maturity: secondary
     note: "An MCP gateway gives agents one server address for the MCP services a member may use, and access bundles narrow each service to chosen MCP tools, HTTP methods, and paths. MCP tool calls are logged with the agent and the person it acted for."
     source: { url: https://infisical.com/platform/agent-vault, tier: official, title: Infisical Agent Vault product page, accessed: 2026-12-30, origin: agent, quote: "Reusable sets of the services an agent can reach, each narrowed to the HTTP methods, paths, and MCP tools it needs." }

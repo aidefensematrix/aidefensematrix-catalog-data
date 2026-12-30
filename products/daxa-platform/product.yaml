@@ -18,6 +18,8 @@ last_reviewed: 2026-11-24
 changelog:
   - date: 2026-11-24
     summary: Added to the catalog from the DAXA Platform documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [govern, protect, detect]
@@ -25,10 +27,10 @@ matrix_coverage:
     note: Customers write the policy of topics, entities, and rules in the Policy Engine. The Safe Infer gateway classifies every prompt and response against it, then allows, redacts, or blocks it.
     source: { url: https://platform.daxa.ai/, tier: official, title: DAXA Platform product page, accessed: 2026-11-24, origin: agent, quote: "Classifies and enforces on every prompt and response." }
   - asset: ai-traffic
-    functions: [govern, protect]
+    functions: [govern, protect, detect]
     maturity: secondary
-    note: Customers centrally define which models agents may use. The SafeInfer gateway enforces that allow list on agent-to-model traffic, and SafeAgent includes an MCP gateway in front of the MCP servers agents call.
-    source: { url: https://www.daxa.ai/homegrown-ai-agents, tier: official, title: DAXA homegrown AI agents page, accessed: 2026-11-24, origin: agent, quote: "Governs agent-to-model traffic with allow-listed models, prompt and completion inspection, and response validation before execution." }
+    note: "Customers centrally define which models agents may use. The SafeInfer gateway enforces that allow list on agent-to-model traffic and detects injected instructions. SafeAgent includes an MCP gateway in front of the MCP servers agents call. Changed MCP servers and data spikes are flagged."
+    source: { url: https://www.daxa.ai/homegrown-ai-agents, tier: official, title: DAXA homegrown AI agents page, accessed: 2026-12-30, origin: agent, quote: "Governs agent-to-model traffic with allow-listed models, prompt and completion inspection, and response validation before execution." }
   - asset: ai-agent-identities
     functions: [protect, detect, respond]
     maturity: secondary

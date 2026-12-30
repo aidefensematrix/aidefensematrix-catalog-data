@@ -25,12 +25,14 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-traffic
     functions: [identify, protect, detect]
     maturity: primary
-    note: Proxies traffic to many LLM providers and enforces allow and deny lists, prompt guards, and content-safety policies, with visibility over AI usage.
-    source: { url: https://developer.konghq.com/ai-gateway/, tier: official, title: Kong AI Gateway documentation, accessed: 2026-06-09, origin: reviewed, quote: "AI Gateway addresses these challenges with a high-performance control plane that secures, governs, and observes AI-native systems end to end." }
+    note: "Proxies traffic to many LLM providers and enforces allow and deny lists, prompt guards, and content-safety policies, with visibility over AI usage. Gateway policies detect personal data in MCP tool calls and unsafe content in LLM requests and responses."
+    source: { url: https://developer.konghq.com/ai-gateway/, tier: official, title: Kong AI Gateway documentation, accessed: 2026-12-30, origin: agent, quote: "AI Gateway addresses these challenges with a high-performance control plane that secures, governs, and observes AI-native systems end to end." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

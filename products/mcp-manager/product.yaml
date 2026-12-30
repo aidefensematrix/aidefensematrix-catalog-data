@@ -28,11 +28,13 @@ changelog:
     summary: Added to the catalog from the MCP Manager documentation.
   - date: 2026-12-30
     summary: Added MCP server inventory coverage and compliance attestations, and updated the source for the orchestration tools row.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
-    note: An internal registry lists the MCP servers an organization has added. The gateway decides which servers and tools each caller may reach, runs configurable rules on every request, blocks changed tool definitions until an admin approves them, and logs each hop.
+    note: "An internal registry lists the MCP servers an organization has added. The gateway enforces which servers and tools each caller may use, runs configurable rules on every request, and blocks changed tool definitions until an admin approves them. An Alerts page shows policy violations."
     source: { url: https://mcpmanager.ai/solutions/deployment/, tier: official, title: MCP Manager registry and server deployment page, accessed: 2026-12-30, origin: agent, quote: "If a server updates its tool definitions after that, the gateway flags the change and blocks the updated tools until you review and re-approve them." }
   - asset: ai-agent-identities
     functions: [protect]

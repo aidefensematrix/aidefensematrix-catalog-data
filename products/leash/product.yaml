@@ -22,11 +22,13 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the Leash documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect, recover]
     maturity: primary
-    note: "Checks each action a connected assistant asks for in Gmail, Drive, Calendar, or read-only Contacts, then lets it run, asks the user on their phone, or stops it. An activity view shows what each did, and supported changes can be reversed within seven days. Covers only actions routed through Leash."
+    note: "Checks each action a connected assistant asks for in Gmail, Drive, Calendar, or read-only Contacts, then lets it run, asks the user, or stops it and tells the user why. An activity view shows what each did, and supported changes can be undone within seven days. Covers only actions routed via Leash."
     source: { url: https://lea.sh/, tier: official, title: Leash homepage, accessed: 2026-12-30, origin: agent, quote: "Before your AI pays, sends or shares something important, you get a tap on your phone. Nothing moves until you say yes." }
   - asset: ai-agent-identities
     functions: [protect]

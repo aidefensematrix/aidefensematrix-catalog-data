@@ -24,12 +24,14 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-model
-    functions: [identify]
+    functions: [identify, detect]
     maturity: primary
-    note: The AI Security Command Center keeps a real-time inventory of AI models active across development, adds reputational data for each model, and flags low-reputation or unapproved models even when developers attempt to bypass security controls.
-    source: { url: https://www.legitsecurity.com/press-releases/legit-security-unveils-upgraded-ai-security-command-center-to-tackle-ai-code-risks, tier: official, title: Legit Security Unveils Upgraded AI Security Command Center, accessed: 2026-10-26, origin: agent, quote: "Users instantly see the AI models and MCP servers in their engineering environments, along with areas of risk that must be remediated." }
+    note: "The AI Security Command Center keeps a real-time inventory of AI models active across development and adds reputational data for each model. It detects the use of low-reputation or unapproved models, even when developers attempt to bypass security controls, and shows it to security teams."
+    source: { url: https://www.legitsecurity.com/press-releases/legit-security-unveils-upgraded-ai-security-command-center-to-tackle-ai-code-risks, tier: official, title: Legit Security Unveils Upgraded AI Security Command Center, accessed: 2026-12-30, origin: agent, quote: "Users instantly see the AI models and MCP servers in their engineering environments, along with areas of risk that must be remediated." }
   - asset: ai-coding-orchestration-tools
     functions: [identify]
     maturity: secondary
