@@ -14,6 +14,9 @@ deployment:
 status:
   value: active
   source: { url: https://tray.ai/platform/mcp-gateway/, tier: official, title: Tray.ai MCP Gateway, accessed: 2026-12-29, origin: agent }
+compliance_attestations:
+  value: [SOC 1 Type 2, SOC 2 Type 2]
+  source: { url: https://trust.tray.ai/, tier: official, title: "Tray.ai Trust Center", accessed: 2026-12-30, origin: agent, quote: "This achievement complements our existing SOC 2 Type 2 certification" }
 last_reviewed: 2026-12-29
 changelog:
   - date: 2026-06-13
@@ -22,6 +25,8 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages.
   - date: 2026-12-29
     summary: Updated the product link and source links to the current vendor page, and refreshed the matrix coverage quote. Added AI Traffic coverage.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]

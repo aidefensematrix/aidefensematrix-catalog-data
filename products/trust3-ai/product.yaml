@@ -18,6 +18,9 @@ renamed_from:
   name: Privacera
   date: 2026-03-09
   source: { url: https://www.prnewswire.com/news-releases/meet-trust3-ai-the-next-chapter-for-privacera-in-data-and-ai-governance-302707659.html, tier: press, title: "Meet Trust3 AI: The Next Chapter for Privacera in Data and AI Governance", accessed: 2026-06-09, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://trust3.ai/trust-center/, tier: official, title: "Trust3 AI Trust Center", accessed: 2026-12-30, origin: agent, quote: "offers SOC 2 Type II attestation" }
 last_reviewed: 2026-06-09
 changelog:
   - date: 2026-06-09
@@ -28,6 +31,8 @@ changelog:
     summary: Added verbatim source quotes to coverage and compliance citations.
   - date: 2026-09-22
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: training-data
     functions: [identify, protect]

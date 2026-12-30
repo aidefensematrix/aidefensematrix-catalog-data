@@ -13,6 +13,9 @@ deployment:
 status:
   value: active
   source: { url: https://www.mend.io/mend-ai/, tier: official, title: Mend AI product page, accessed: 2026-06-10, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://www.mend.io/trust/, tier: official, title: "Mend.io Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type II Mend.io’s controls are evaluated by Schellman" }
 last_reviewed: 2026-06-10
 changelog:
   - date: 2026-06-10
@@ -23,6 +26,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-11-02
     summary: Refreshed a source quote against the current vendor page and updated a coverage note to the current AI-BOM export formats.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect]

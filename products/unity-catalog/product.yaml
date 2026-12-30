@@ -14,6 +14,9 @@ deployment:
 status:
   value: active
   source: { url: https://www.databricks.com/product/unity-catalog, tier: official, title: Databricks Unity Catalog, accessed: 2026-06-09, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001, ISO 27017, ISO 27018, ISO 27701, ISO 22301]
+  source: { url: https://www.databricks.com/trust/compliance, tier: official, title: "Databricks compliance", accessed: 2026-12-30, origin: agent, quote: "ISO 27001 International standard for information security management systems" }
 last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
@@ -26,6 +29,8 @@ changelog:
     summary: Moved the AI model citation to the current Databricks model lifecycle documentation.
   - date: 2026-12-30
     summary: Added an AI coding and orchestration tools coverage row for agents and MCP servers.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, protect]

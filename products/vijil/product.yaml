@@ -14,10 +14,15 @@ deployment:
 status:
   value: active
   source: { url: https://www.vijil.ai/pricing/, tier: official, title: Vijil pricing, accessed: 2026-10-31, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://www.vijil.ai/policies/trust-center/, tier: official, title: "Vijil Trust Center", accessed: 2026-12-30, origin: agent, quote: "Vijil holds a SOC 2 Type II attestation." }
 last_reviewed: 2026-10-31
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Vijil website and documentation.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]

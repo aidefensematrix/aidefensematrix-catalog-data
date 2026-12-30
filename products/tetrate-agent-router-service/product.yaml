@@ -14,6 +14,9 @@ deployment:
 status:
   value: active
   source: { url: https://tetrate.io/agent-router-product, tier: official, title: Tetrate Agent Router product, accessed: 2026-07-16, origin: agent, quote: "Tetrate-hosted. Fastest way to get started. No infrastructure to manage." }
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001]
+  source: { url: https://tetrate.io/trust, tier: official, title: "Tetrate Trust Center", accessed: 2026-12-30, origin: agent, quote: "Certified to ISO 27001 standards for information security management systems." }
 last_reviewed: 2026-07-16
 changelog:
   - date: 2026-07-05
@@ -22,6 +25,8 @@ changelog:
     summary: "Corrected the status source quote (erratum) to the current page wording."
   - date: 2026-09-22
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-traffic
     functions: [identify, protect]

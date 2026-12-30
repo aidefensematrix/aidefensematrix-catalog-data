@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://github.com/superagent-ai/superagent, tier: official, title: Superagent SDK repository, accessed: 2026-10-31, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 1]
+  source: { url: https://trust.superagent.sh/, tier: official, title: "Superagent Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type 1 Compliant" }
 last_reviewed: 2026-10-31
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Superagent GitHub repository and documentation.
   - date: 2026-11-09
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]

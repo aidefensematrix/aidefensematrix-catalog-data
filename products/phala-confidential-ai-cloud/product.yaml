@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://phala.com/, tier: official, title: Phala Confidential AI Cloud, accessed: 2026-07-05, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://phala.com/trust, tier: official, title: "Phala Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type II report on Hashforest Technology LLC’s controls relevant to Security" }
 last_reviewed: 2026-12-29
 changelog:
   - date: 2026-07-05
     summary: Added to the catalog from the Phala documentation.
   - date: 2026-12-29
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-workload-platforms
     functions: [protect]

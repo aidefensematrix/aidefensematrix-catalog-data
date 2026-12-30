@@ -7,19 +7,24 @@ aliases: [Continuum AI]
 url: https://www.orcarouter.ai/
 description:
   value: "OrcaRouter: OpenAI-compatible AI gateway that routes prompts across many model providers through one endpoint, with fallback chains and a risk-scored firewall gating agent tool and MCP calls."
-  source: { url: https://docs.orcarouter.ai/introduction, tier: official, title: Welcome to OrcaRouter, accessed: 2026-09-22, origin: agent, quote: "Fallback chains via extra_body.models, named routers, and orcarouter/auto for cheapest-live-model selection." }
+  source: { url: https://docs.orcarouter.ai/introduction, tier: official, title: Welcome to OrcaRouter, accessed: 2026-12-30, origin: agent, quote: "OrcaRouter is an OpenAI-compatible API gateway." }
 deployment:
   value: [saas, self-hosted]
   source: { url: https://www.orcarouter.ai/, tier: official, title: OrcaRouter AI gateway, accessed: 2026-07-05, origin: agent }
 status:
   value: active
   source: { url: https://www.orcarouter.ai/, tier: official, title: OrcaRouter AI gateway, accessed: 2026-07-05, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://www.orcarouter.ai/trust, tier: official, title: "OrcaRouter Trust Center", accessed: 2026-12-30, origin: agent, quote: "The controls our SOC 2 Type II examination tested, in brief." }
 last_reviewed: 2026-07-05
 changelog:
   - date: 2026-07-05
     summary: Added to the catalog from the OrcaRouter documentation.
   - date: 2026-09-22
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added compliance attestations and refreshed source quotes.
 matrix_coverage:
   - asset: ai-traffic
     functions: [protect, detect]
