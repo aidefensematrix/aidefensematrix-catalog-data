@@ -23,6 +23,8 @@ changelog:
     summary: Added to the catalog from the Golf Gateway documentation.
   - date: 2026-12-30
     summary: Added hybrid deployment.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
@@ -35,8 +37,8 @@ matrix_coverage:
     note: Agents authenticate once to the gateway, which injects the upstream API keys and OAuth tokens for each MCP server on their behalf, so long-lived credentials are not distributed into local agent configuration files.
     source: { url: https://docs.golf.dev/gateway/overview/golf-gateway, tier: official, title: Golf Gateway overview, accessed: 2026-07-29, origin: agent, quote: "Centralized RBAC for non-human identities." }
   - asset: runtime-ai-data
-    functions: [protect]
+    functions: [protect, detect]
     maturity: secondary
-    note: Responses returned by MCP servers are matched against configurable sensitive field lists and entity recognizers, and matching values are replaced before the response reaches the calling agent or the audit log.
-    source: { url: https://docs.golf.dev/gateway/guides/security/configure-pii-scrubbing, tier: official, title: Configure PII Scrubbing, accessed: 2026-07-29, origin: agent, quote: "automatically redact sensitive information from MCP responses" }
+    note: "Responses returned by MCP servers are matched against configurable sensitive field lists and entity recognizers, and matching values are replaced before the response reaches the calling agent or the audit log. Redaction events appear in a security incidents view for investigation."
+    source: { url: https://docs.golf.dev/gateway/guides/security/configure-pii-scrubbing, tier: official, title: Configure PII Scrubbing, accessed: 2026-12-30, origin: agent, quote: "automatically redact sensitive information from MCP responses" }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

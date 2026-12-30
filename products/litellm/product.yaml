@@ -28,12 +28,14 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [identify, protect]
+    functions: [identify, protect, detect]
     maturity: primary
-    note: Routes 100+ LLM providers behind virtual keys with per-team and per-key budgets, rate limits, and RBAC. The enterprise tier adds SSO, audit logs, secret management, and key rotation.
-    source: { url: https://www.litellm.ai/enterprise, tier: official, title: Enterprise AI Gateway for Secure LLM Access LiteLLM, accessed: 2026-09-22, origin: agent, quote: "Deploy the open-source gateway in an afternoon, with spend tracked and capped on every request." }
+    note: "Routes 100+ LLM providers behind virtual keys with per-team and per-key budgets, rate limits, and RBAC. Lens, a beta feature, flags runs that match conditions such as prompt injection and can notify Slack. The enterprise tier adds SSO, audit logs, secret management, and key rotation."
+    source: { url: https://www.litellm.ai/enterprise, tier: official, title: Enterprise AI Gateway for Secure LLM Access LiteLLM, accessed: 2026-12-30, origin: agent, quote: "Deploy the open-source gateway in an afternoon, with spend tracked and capped on every request." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

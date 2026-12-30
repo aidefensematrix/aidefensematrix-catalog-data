@@ -25,6 +25,8 @@ changelog:
     summary: "Corrected a coverage source quote (erratum) to the current page wording."
   - date: 2026-10-26
     summary: Refreshed source links and quotes against the current vendor pages, and updated the compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -32,8 +34,8 @@ matrix_coverage:
     note: Detects PII, PHI, PCI, and organization-specific data in prompts before submission to any model, masks or redacts it per policy, and rehydrates protected terms in returned outputs.
     source: { url: https://www.liminal.ai/platform, tier: official, title: Liminal platform page, accessed: 2026-10-26, origin: agent, quote: "Sensitive data is protected before it reaches a model and restored in the response." }
   - asset: ai-traffic
-    functions: [protect]
+    functions: [protect, detect]
     maturity: secondary
-    note: Acts as a centralized multi-model gateway routing employee AI traffic and enforcing data-security policy and access privileges on every interaction.
-    source: { url: https://www.liminal.ai/platform, tier: official, title: Liminal platform page, accessed: 2026-10-26, origin: agent, quote: "Fine-tune rules and policies, with auditable logs and custom alerts" }
+    note: "Acts as a centralized multi-model gateway routing employee AI traffic and enforcing data-security policy and access privileges on every interaction. It sends email alerts when chosen types of sensitive data appear in prompts."
+    source: { url: https://www.liminal.ai/platform, tier: official, title: Liminal platform page, accessed: 2026-12-30, origin: agent, quote: "Fine-tune rules and policies, with auditable logs and custom alerts" }
 primary_cell: { asset: runtime-ai-data, function: protect }

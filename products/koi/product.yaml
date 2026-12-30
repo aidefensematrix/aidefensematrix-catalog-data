@@ -30,10 +30,12 @@ changelog:
     summary: "Corrected matrix coverage (erratum): removed the AI Model row and updated the remaining note to the current product page."
   - date: 2026-09-22
     summary: "Updated the post-acquisition status: Koi is now sold as Cortex Agentic Endpoint Security."
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
-    note: Discovers and inventories MCP servers, AI agents, and extensions across endpoints, applies out-of-the-box policies to agent interactions, and removes insecure packages, extensions, and AI tools in one click.
-    source: { url: https://www.paloaltonetworks.com/cortex/agentic-endpoint-security, tier: official, title: "Cortex Agentic Endpoint Security, Palo Alto Networks", accessed: 2026-09-22, origin: agent, quote: "Deploy out-of-the-box policies that govern agent interactions and allow one-click removal of insecure packages, extensions, and AI tools." }
+    note: "Discovers and inventories MCP servers, AI agents, and extensions across endpoints, scores the risk of each item and version, and can alert on risky ones. Applies out-of-the-box policies to agent interactions and removes insecure packages, extensions, and AI tools in one click."
+    source: { url: https://www.paloaltonetworks.com/cortex/agentic-endpoint-security, tier: official, title: "Cortex Agentic Endpoint Security, Palo Alto Networks", accessed: 2026-12-30, origin: agent, quote: "Deploy out-of-the-box policies that govern agent interactions and allow one-click removal of insecure packages, extensions, and AI tools." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

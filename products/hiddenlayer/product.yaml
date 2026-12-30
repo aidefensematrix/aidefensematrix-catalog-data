@@ -22,6 +22,8 @@ changelog:
     summary: Verified details from primary sources and replaced the seed stub.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, protect]
@@ -33,14 +35,9 @@ matrix_coverage:
     maturity: primary
     note: Real-time input and output monitoring that can block prompts to the model or responses to the user.
     source: { url: https://docs.hiddenlayer.ai/, tier: official, title: "HiddenLayer documentation: AI Runtime Security", accessed: 2026-06-07, origin: reviewed, quote: "AI Runtime Security detects malicious input prompts and undesired output, and can block content from being sent to the LLM or returned to the user." }
-  - asset: ai-agent-identities
-    functions: [protect, detect]
-    maturity: secondary
-    note: Agentic and MCP protection within the runtime module.
-    source: { url: https://docs.hiddenlayer.ai/, tier: official, title: "HiddenLayer documentation: AI Runtime Security", accessed: 2026-06-07, origin: reviewed, quote: "AI Runtime Security detects malicious input prompts and undesired output, and can block content from being sent to the LLM or returned to the user." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify]
+    functions: [identify, protect, detect]
     maturity: secondary
-    note: Automated discovery and inventory of AI assets, applications, datasets, and dependencies.
-    source: { url: https://docs.hiddenlayer.ai/, tier: official, title: "HiddenLayer documentation: AI Discovery", accessed: 2026-06-07, origin: reviewed, quote: "AI Discovery enables automatic model scanning as models are discovered, as well as displaying asset relationships that maps how assets are connected to each other in a top down hierarchical view." }
+    note: "Inventories AI assets, applications, and their dependencies. At coding agent hooks such as those in Claude Code, it inspects prompts, tool calls, and results, and detects, blocks, or redacts risky activity."
+    source: { url: https://www.hiddenlayer.com/, tier: official, title: "HiddenLayer homepage", accessed: 2026-12-30, origin: agent, quote: "Protect AI coding agents with runtime visibility, threat detection, and inline enforcement." }
 primary_cell: { asset: ai-model, function: protect }

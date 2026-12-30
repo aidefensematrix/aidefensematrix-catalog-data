@@ -20,6 +20,8 @@ changelog:
     summary: Added to the catalog from the Datawiza product page, documentation, and launch announcement.
   - date: 2026-12-15
     summary: Refreshed coverage quotes against the current vendor page.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect]
@@ -27,10 +29,10 @@ matrix_coverage:
     note: Evaluates each agent request against the agent identity and the real user identity from Entra ID, Okta, or another OIDC or SAML provider, scopes access to tools, actions, and resources with deny by default, and exchanges or injects downstream credentials so the agent never holds them.
     source: { url: https://docs.datawiza.com/agent-gateway/introduction.html, tier: official, title: Datawiza Agent Gateway documentation introduction, accessed: 2026-10-31, origin: agent, quote: "Control what each agent can do at the tool, action, endpoint, or resource level." }
   - asset: ai-traffic
-    functions: [protect]
+    functions: [protect, detect]
     maturity: primary
-    note: Routes agent API, MCP, and A2A traffic through one enforcement point that allows, denies, limits, or holds requests for approval, including tool-level policy across MCP servers.
-    source: { url: https://www.datawiza.com/products/agent-gateway, tier: official, title: Datawiza Agent Gateway product page, accessed: 2026-12-15, origin: agent, quote: "Decide which systems each agent can reach, what it can do, and what data it can share. Enforce those rules across MCP, APIs, and agent-to-agent connections." }
+    note: "Routes agent API, MCP, and A2A traffic through one enforcement point that allows, denies, limits, or holds requests for approval, including tool-level policy across MCP servers. It identifies personal data and credentials in requests and tool results."
+    source: { url: https://www.datawiza.com/products/agent-gateway, tier: official, title: Datawiza Agent Gateway product page, accessed: 2026-12-30, origin: agent, quote: "Decide which systems each agent can reach, what it can do, and what data it can share. Enforce those rules across MCP, APIs, and agent-to-agent connections." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

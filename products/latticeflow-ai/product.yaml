@@ -22,11 +22,13 @@ changelog:
     summary: Added to the catalog from the LatticeFlow AI documentation.
   - date: 2026-12-30
     summary: Updated the compliance attestation to SOC 2 Type 2 and the framework count to 40+, added identify and detect coverage for agents, and added detect coverage for runtime AI data.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-model
     functions: [govern, identify, detect]
     maturity: primary
-    note: Discovers AI assets, assesses models against controls drawn from frameworks such as the EU AI Act and NIST AI RMF, red-teams models for vulnerabilities, and reassesses risk on a recurring basis for audit-ready governance evidence.
+    note: "Discovers AI assets, assesses models against controls drawn from frameworks such as the EU AI Act and NIST AI RMF, red-teams models for vulnerabilities, and reassesses risk on a recurring basis for audit-ready governance evidence. Failed risk thresholds raise an alert with the technical finding."
     source: { url: https://latticeflow.ai/solutions, tier: official, title: LatticeFlow AI solutions page, accessed: 2026-12-30, origin: agent, quote: "LatticeFlow AI independently evaluates frontier and foundation models for capabilities, safety, security and regulatory alignment." }
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, detect]

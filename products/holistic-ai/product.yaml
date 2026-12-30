@@ -23,12 +23,14 @@ changelog:
     summary: Enriched from the Holistic AI documentation.
   - date: 2026-12-30
     summary: Added runtime AI data, agent tooling, and shadow AI discovery coverage, and ISO 27001 and SOC 2 Type 2 attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect, govern]
     maturity: primary
-    note: Discovers and inventories AI systems including shadow AI, audits models and LLMs for bias, hallucination, data leakage, toxicity, and robustness, and enforces continuous compliance with audit trails.
-    source: { url: https://www.holisticai.com/ai-governance-platform, tier: official, title: Holistic AI Governance Platform, accessed: 2026-06-09, origin: reviewed, quote: "Identify risk and bias, enforce regulatory compliance, and monitor continuously." }
+    note: "Discovers and inventories AI systems including shadow AI, audits models and LLMs for bias, hallucination, data leakage, toxicity, and robustness, and enforces continuous compliance. Monitors deployed systems for drift and anomalies and sends alerts when risk thresholds are exceeded."
+    source: { url: https://www.holisticai.com/ai-governance-platform, tier: official, title: Holistic AI Governance Platform, accessed: 2026-12-30, origin: agent, quote: "Identify risk and bias, enforce regulatory compliance, and monitor continuously." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary
