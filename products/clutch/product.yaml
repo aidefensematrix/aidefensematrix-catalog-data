@@ -11,17 +11,26 @@ deployment:
   value: [saas]
   source: { url: https://www.clutch.security/platform, tier: official, title: Clutch platform architecture, accessed: 2026-06-07, origin: reviewed }
 status:
-  value: active
-  source: { url: https://www.securityweek.com/clutch-security-raises-20-million-for-non-human-identity-protection-platform/, tier: press, title: Clutch Security raises 20 million Series A, accessed: 2026-06-07, origin: reviewed }
+  value: acquired
+  source: { url: https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise, tier: official, title: Palo Alto Networks to acquire Clutch Security (press release), accessed: 2026-12-29, origin: agent, quote: "Subject to customary closing conditions, the transaction is expected to close in Palo Alto Networks fiscal third quarter of 2027." }
+acquisition:
+  acquirer: Palo Alto Networks
+  acquirer_slug: prisma-airs
+  announced: 2026-12-17
+  post_acquisition_status: standalone
+  pending_close: true
+  source: { url: https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise, tier: official, title: Palo Alto Networks to acquire Clutch Security (press release), accessed: 2026-12-29, origin: agent, quote: "Subject to customary closing conditions, the transaction is expected to close in Palo Alto Networks fiscal third quarter of 2027." }
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001]
   source: { url: https://www.clutch.security/trust-center, tier: official, title: Clutch Security Trust Center, accessed: 2026-06-13, origin: reviewed, quote: "Our certifications include: SOC 2 Type II and ISO 27001" }
-last_reviewed: 2026-07-16
+last_reviewed: 2026-12-29
 changelog:
   - date: 2026-06-07
     summary: Verified details from primary and press sources and recorded the Series A funding and founding.
   - date: 2026-06-12
     summary: Refined matrix coverage.
+  - date: 2026-12-29
+    summary: Recorded the pending acquisition by Palo Alto Networks, announced 2026-12-17.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect, respond]
