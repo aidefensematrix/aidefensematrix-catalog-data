@@ -17,10 +17,12 @@ status:
 compliance_attestations:
   value: [SOC 2]
   source: { url: https://ironcorelabs.com/trust-center/, tier: official, title: IronCore Labs trust center, accessed: 2026-06-25, origin: reviewed, quote: "we are SOC 2 certified" }
-last_reviewed: 2026-06-25
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-25
     summary: Added to the catalog from the IronCore Labs documentation.
+  - date: 2026-12-30
+    summary: Updated the training data coverage note and its source quote.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect]
@@ -30,6 +32,6 @@ matrix_coverage:
   - asset: training-data
     functions: [protect]
     maturity: secondary
-    note: Encrypts the embedded source data converted into vectors so the sensitive data feeding AI and RAG workflows is protected against embedding-inversion attacks.
-    source: { url: https://ironcorelabs.com/products/cloaked-ai/, tier: official, title: Cloaked AI product page, accessed: 2026-06-25, origin: reviewed, quote: "Protects your AI data while allowing GenAI workflows" }
+    note: Encrypts vector embeddings used as training data, so a model trained on them works only with inputs encrypted under the same key.
+    source: { url: https://ironcorelabs.com/products/cloaked-ai/, tier: official, title: Cloaked AI product page, accessed: 2026-12-30, origin: agent, quote: "Vector encryption can be used to encrypt training data." }
 primary_cell: { asset: runtime-ai-data, function: protect }

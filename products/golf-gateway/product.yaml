@@ -9,18 +9,20 @@ description:
   value: "Golf Gateway: Protocol-aware proxy between AI agents and MCP servers that brokers upstream credentials, applies role-based tool access, redacts PII, and logs every call."
   source: { url: https://docs.golf.dev/gateway/overview/golf-gateway, tier: official, title: Golf Gateway overview, accessed: 2026-07-29, origin: agent }
 deployment:
-  value: [saas, self-hosted]
-  source: { url: https://docs.golf.dev/gateway/overview/golf-gateway, tier: official, title: Golf Gateway overview, accessed: 2026-07-29, origin: agent }
+  value: [saas, self-hosted, hybrid]
+  source: { url: https://www.golf.dev/for-security, tier: official, title: Golf for security teams, accessed: 2026-12-30, origin: agent }
 status:
   value: active
   source: { url: https://docs.golf.dev/gateway/overview/golf-gateway, tier: official, title: Golf Gateway overview, accessed: 2026-07-29, origin: agent }
 compliance_attestations:
   value: [SOC 2 Type II]
   source: { url: https://golf.dev/, tier: official, title: Golf, accessed: 2026-07-29, origin: agent, quote: "SOC 2 Type II" }
-last_reviewed: 2026-07-29
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-29
     summary: Added to the catalog from the Golf Gateway documentation.
+  - date: 2026-12-30
+    summary: Added hybrid deployment.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]

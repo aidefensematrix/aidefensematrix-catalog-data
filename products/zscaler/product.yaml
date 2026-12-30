@@ -33,6 +33,8 @@ changelog:
     summary: Added AI-Workload Platforms detection from the GenAI decoys in Zscaler Deception.
   - date: 2026-12-19
     summary: Recorded the pending acquisition by CrowdStrike, announced 2026-11-23.
+  - date: 2026-12-30
+    summary: Added AI Coding and Orchestration Tools coverage for Endpoint AI Security.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [identify, protect, detect]
@@ -54,4 +56,9 @@ matrix_coverage:
     maturity: secondary
     note: Zscaler Deception deploys decoy chatbots, decoy LLM APIs, and decoy agents alongside GenAI infrastructure and alerts when an attacker interacts with one.
     source: { url: https://www.zscaler.com/products-and-solutions/deception-technology, tier: official, title: Zscaler Deception, accessed: 2026-11-05, origin: agent, quote: "Use decoy chatbots, decoys LLM APIs, adaptive decoys, and decoy agents to detect attackers targeting GenAI infrastructure in your environment." }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect, detect, respond]
+    maturity: secondary
+    note: Endpoint AI Security inventories agents, assistants, and IDE extensions on user devices, servers, and containers, applies policy to their actions, detects and stops malicious ones, and replays agent sessions for investigation.
+    source: { url: https://www.zscaler.com/blogs/product-insights/new-innovations-securing-ai-agents-everywhere, tier: official, title: Zscaler innovations for securing AI agents, accessed: 2026-12-30, origin: agent, quote: "It discovers the agents, assistants and extensions on a device, sets policy over what they are allowed to do, detects threats that target them, and stops malicious actions." }
 primary_cell: { asset: runtime-ai-data, function: protect }

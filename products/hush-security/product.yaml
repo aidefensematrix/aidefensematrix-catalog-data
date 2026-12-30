@@ -8,26 +8,31 @@ description:
   value: "Hush Security: Discovers AI agents and MCP servers at runtime and replaces their static credentials with just-in-time identity-based access."
   source: { url: https://www.hush.security/solutions/discover-every-agent-understand-every-action-control-what-happens-next/, tier: official, title: Hush Security agentic AI governance solution page, accessed: 2026-06-10, origin: reviewed }
 deployment:
-  value: [saas, self-hosted, hybrid]
-  source: { url: https://www.hush.security/platform/, tier: official, title: Hush Security platform page, accessed: 2026-06-10, origin: reviewed }
+  value: [saas, hybrid]
+  source: { url: https://docs.hush.security/knowledgebase/docs/connections/deployments/agentic-gateway-deployment, tier: official, title: Hush Agentic Gateway Deployment, accessed: 2026-12-30, origin: agent }
 status:
   value: active
   source: { url: https://www.hush.security/, tier: official, title: Hush Security homepage, accessed: 2026-06-10, origin: reviewed }
-last_reviewed: 2026-06-10
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001, ISO 42001]
+  source: { url: https://www.hush.security/trust-center/, tier: official, title: Hush Security Trust Center, accessed: 2026-12-30, origin: agent, quote: "Hush is also certified to ISO/IEC 27001:2022 and ISO/IEC 42001" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Hush Security documentation.
   - date: 2026-06-12
     summary: Refined matrix coverage.
+  - date: 2026-12-30
+    summary: Added access gateway enforcement and agent revocation to coverage, added SOC 2 Type 2, ISO 27001, and ISO 42001 attestations, and changed deployment to SaaS and hybrid.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: Continuously discovers AI agents, maps the tools and systems each agent can reach, and enforces just-in-time identity-based policy-controlled access for agents in place of static keys and embedded credentials, with runtime control of over-privileged or orphaned agents.
-    source: { url: https://www.hush.security/solutions/discover-every-agent-understand-every-action-control-what-happens-next/, tier: official, title: Hush Security agentic AI governance solution page, accessed: 2026-06-10, origin: reviewed, quote: "We automatically find AI agents, map the tools and systems they can access, and surface the risky combinations that create real exposure." }
+    note: Discovers AI agents, registers each one with its own identity and a named owner, and issues task-scoped credentials just in time in place of standing keys. Each request is recorded with the agent, its owner, and the decision, and a kill switch revokes the identity and tokens of an agent.
+    source: { url: https://www.hush.security/hush-for-ai-agents/, tier: official, title: Hush Security for AI agents, accessed: 2026-12-30, origin: agent, quote: "grants only what the task needs within your permissions" }
   - asset: ai-coding-orchestration-tools
-    functions: [identify]
+    functions: [identify, protect]
     maturity: secondary
-    note: Discovers MCP servers, tool connectors, and agent-to-tool integrations across cloud, SaaS, and on-prem environments, and controls risky toolchain combinations and blind agent-to-tool access at runtime.
-    source: { url: https://www.hush.security/solutions/discover-every-agent-understand-every-action-control-what-happens-next/, tier: official, title: Hush Security agentic AI governance solution page, accessed: 2026-06-10, origin: reviewed, quote: "We automatically find AI agents, map the tools and systems they can access, and surface the risky combinations that create real exposure." }
+    note: Inventories MCP servers and coding agents, including unregistered ones, and routes agent tool calls through a gateway that allows, restricts, or denies each call by policy.
+    source: { url: https://www.hush.security/platform/, tier: official, title: Hush Security platform page, accessed: 2026-12-30, origin: agent, quote: "Surface every agent and MCP in your environment, including the shadow ones nobody provisioned" }
 primary_cell: { asset: ai-agent-identities, function: protect }

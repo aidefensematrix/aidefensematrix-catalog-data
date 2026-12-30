@@ -14,10 +14,12 @@ deployment:
 status:
   value: active
   source: { url: https://www.eqtylab.io/, tier: official, title: EQTY Lab homepage, accessed: 2026-07-03, origin: reviewed }
-last_reviewed: 2026-07-03
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-03
     summary: Added to the catalog from the EQTY Lab AI Integrity Suite documentation.
+  - date: 2026-12-30
+    summary: Added Identify, Protect, and Detect to the agent tooling row, and added training data lineage and AI workload platform coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect, detect]
@@ -25,13 +27,23 @@ matrix_coverage:
     note: AI Guardian binds unified controls to AI agents, detecting agent vulnerabilities and enforcing compliance on how each agent operates.
     source: { url: https://www.eqtylab.io/guardian, tier: official, title: EQTY Lab AI Guardian, accessed: 2026-07-03, origin: reviewed, quote: "Detect vulnerabilities and enforce compliance for all your AI agents." }
   - asset: ai-coding-orchestration-tools
-    functions: [govern]
+    functions: [identify, protect, detect, govern]
     maturity: secondary
-    note: Governance Studio provides a policy engine that enforces rules and collects compliance evidence mapped to AI regulatory frameworks.
-    source: { url: https://www.eqtylab.io/, tier: official, title: EQTY Lab governance, accessed: 2026-07-03, origin: reviewed, quote: "Enforce policies and collect evidence across 10+ AI compliance frameworks or set your own low-code rules." }
+    note: AI Guardian maps the components of agent workflows, scans tools and configurations for security threats before release, and enforces component policies and gates at runtime. Governance Studio binds policies to agents and produces compliance evidence mapped to AI regulatory frameworks.
+    source: { url: https://www.eqtylab.io/guardian, tier: official, title: EQTY Lab AI Guardian, accessed: 2026-12-30, origin: agent, quote: "Enforce gates and guardrails in your multi-agent workflow that are verifiable and auditable at runtime." }
   - asset: ai-model
     functions: [identify]
     maturity: secondary
     note: Lineage Explorer maintains and audits an inventory of AI agents, models, and data with verifiable provenance.
     source: { url: https://www.eqtylab.io/ai-integrity-suite, tier: official, title: EQTY Lab AI Integrity Suite, accessed: 2026-07-03, origin: reviewed, quote: "Maintain and audit your AI agents, models, and data in a simple interface." }
+  - asset: training-data
+    functions: [identify]
+    maturity: secondary
+    note: Lineage Explorer records the datasets behind an AI system, including where the data came from and how it was transformed, in a tamper-evident lineage graph.
+    source: { url: https://www.eqtylab.io/lineage-explorer, tier: official, title: EQTY Lab Lineage Explorer, accessed: 2026-12-30, origin: agent, quote: "the data sources that trained it, the transformations they underwent" }
+  - asset: ai-workload-platforms
+    functions: [protect]
+    maturity: secondary
+    note: Verifiable Compute runs training and inference inside a trusted execution environment spanning CPU and GPU, records signed evidence of the inputs and outputs, and applies governance controls at runtime.
+    source: { url: https://www.eqtylab.io/ai-integrity-suite, tier: official, title: EQTY Lab AI Integrity Suite, accessed: 2026-12-30, origin: agent, quote: "Authenticate and protect AI training, inference, and benchmarking." }
 primary_cell: { asset: ai-agent-identities, function: protect }

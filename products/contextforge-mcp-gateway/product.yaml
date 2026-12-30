@@ -1,6 +1,6 @@
 schema_version: 2
 name: ContextForge MCP Gateway
-aliases: [ContextForge, MCP Context Forge]
+aliases: [ContextForge, ContextForge AI Gateway, MCP Context Forge]
 vendor:
   value: IBM
   source: { url: https://github.com/IBM/mcp-context-forge, tier: official, title: ContextForge MCP Gateway repository, accessed: 2026-06-10, origin: reviewed }
@@ -14,18 +14,20 @@ deployment:
 status:
   value: active
   source: { url: https://github.com/IBM/mcp-context-forge, tier: official, title: ContextForge MCP Gateway repository, accessed: 2026-06-10, origin: reviewed }
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the IBM ContextForge documentation.
   - date: 2026-06-13
     summary: Refined matrix coverage.
+  - date: 2026-12-30
+    summary: Added identify and detect coverage for AI coding and orchestration tools, and an alias.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [protect]
+    functions: [identify, protect, detect]
     maturity: primary
-    note: Federates MCP, A2A, and REST tool servers behind one authenticated endpoint with JWT and OAuth controls, role-based access control across global, team, and personal scopes, resource visibility flags, scoped API tokens, and rate limits. Permission checks default to deny on error.
-    source: { url: https://ibm.github.io/mcp-context-forge/architecture/security-features/, tier: official, title: ContextForge security features documentation, accessed: 2026-06-10, origin: reviewed, quote: "applies the validator to tool names, URLs, resource URIs, descriptions, prompts, and JSON payloads, trimming or rejecting unsafe values before they hit business logic." }
+    note: Registers MCP servers, A2A agents, and REST or gRPC tools in one registry, fronts them with an authenticated endpoint that applies JWT and OAuth controls, role-based access, and rate limits, and traces tool, prompt, and resource calls through OpenTelemetry.
+    source: { url: https://github.com/IBM/mcp-context-forge, tier: official, title: ContextForge MCP Gateway repository, accessed: 2026-12-30, origin: agent, quote: "An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

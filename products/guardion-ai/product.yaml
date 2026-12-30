@@ -1,6 +1,6 @@
 schema_version: 2
 name: Guardion AI
-aliases: []
+aliases: [GuardionAI]
 url: https://guardion.ai/
 vendor:
   value: Guardion AI
@@ -14,10 +14,12 @@ deployment:
 status:
   value: active
   source: { url: https://guardion.ai/, tier: official, title: Guardion AI homepage, accessed: 2026-06-24, origin: reviewed }
-last_reviewed: 2026-06-24
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-24
     summary: Added to the catalog from the Guardion AI documentation.
+  - date: 2026-12-30
+    summary: Added the respond function to the agent tooling row, and added the GuardionAI alias.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -30,8 +32,8 @@ matrix_coverage:
     note: An inline security gateway enforces guardrails, PII redaction, and policy on every LLM and MCP call, deployable inline or through a guard API.
     source: { url: https://guardion.ai/, tier: official, title: Guardion AI homepage, accessed: 2026-06-24, origin: reviewed, quote: "Run it inline as a Security Gateway in front of your models, agents, and MCP servers, or call the Guard API directly from your code." }
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect]
+    functions: [protect, detect, respond]
     maturity: secondary
-    note: Observes, enforces, and responds on every AI agent and MCP action, allowing, blocking, or redacting agent behavior across multi-agent frameworks.
-    source: { url: https://guardion.ai/product, tier: official, title: Guardion AI product page, accessed: 2026-06-24, origin: reviewed, quote: "Observe, enforce, and respond on every AI agent and MCP action" }
+    note: Checks AI agent and MCP actions through a gateway or a coding agent plugin and allows, blocks, or redacts them, and gives teams a central place to investigate and respond to agent incidents.
+    source: { url: https://guardion.ai/product, tier: official, title: Guardion AI product page, accessed: 2026-12-30, origin: agent, quote: "Observe, enforce, and respond on every AI agent and MCP action" }
 primary_cell: { asset: runtime-ai-data, function: protect }

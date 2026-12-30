@@ -10,16 +10,21 @@ description:
   source: { url: https://www.fortanix.com/platform/confidential-ai, tier: official, title: Fortanix Confidential AI, accessed: 2026-07-17, origin: agent, quote: "Fortanix Confidential AI secures sensitive data, proprietary frontier models, and agents across the full AI lifecycle." }
 deployment:
   value: [self-hosted]
-  source: { url: https://www.fortanix.com/platform/confidential-ai, tier: official, title: Fortanix Confidential AI, accessed: 2026-07-05, origin: agent }
+  source: { url: https://www.fortanix.com/platform/confidential-ai, tier: official, title: Fortanix Confidential AI, accessed: 2026-12-30, origin: agent }
 status:
   value: active
   source: { url: https://www.fortanix.com/platform/confidential-ai, tier: official, title: Fortanix Confidential AI, accessed: 2026-07-05, origin: agent }
-last_reviewed: 2026-07-05
+compliance_attestations:
+  value: [ISO 27001]
+  source: { url: https://www.fortanix.com/legal/fortanix-cloud-tos/toms, tier: official, title: Fortanix technical and organizational measures, accessed: 2026-12-30, origin: agent, quote: "Fortanix also maintains ISO 27001 certification." }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-05
     summary: Added to the catalog from the Fortanix Confidential AI documentation.
   - date: 2026-07-17
     summary: Refreshed source quotes against the updated vendor page.
+  - date: 2026-12-30
+    summary: Added AI workload platform and training data coverage and an ISO 27001 attestation.
 matrix_coverage:
   - asset: ai-model
     functions: [protect]
@@ -31,4 +36,14 @@ matrix_coverage:
     maturity: secondary
     note: Protects sensitive data and inference in use across the AI lifecycle by keeping it encrypted inside the trusted execution environment.
     source: { url: https://www.fortanix.com/platform/confidential-ai, tier: official, title: Fortanix inference data protection, accessed: 2026-07-17, origin: agent, quote: "keeping sensitive data, model weights, and inference protected, even from privileged insiders" }
+  - asset: ai-workload-platforms
+    functions: [protect]
+    maturity: secondary
+    note: Runs AI workloads in confidential VMs or confidential containers on Kubernetes, attests the CPU and GPU, and releases decryption keys only after the environment passes verification.
+    source: { url: https://www.fortanix.com/platform/confidential-ai, tier: official, title: Fortanix workload attestation, accessed: 2026-12-30, origin: agent, quote: "Fortanix attests every workload and releases keys only to verified environments" }
+  - asset: training-data
+    functions: [protect]
+    maturity: secondary
+    note: Keeps datasets encrypted and grants a workload access to them only after its environment passes attestation.
+    source: { url: https://www.fortanix.com/platform/confidential-ai, tier: official, title: Fortanix dataset protection, accessed: 2026-12-30, origin: agent, quote: "Access to datasets and model artifacts is allowed only after verified attestation" }
 primary_cell: { asset: ai-model, function: protect }
