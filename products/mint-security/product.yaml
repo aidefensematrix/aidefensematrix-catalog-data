@@ -1,0 +1,47 @@
+schema_version: 2
+name: Mint Security
+aliases: [Mint]
+url: https://www.mint.security/
+vendor:
+  value: Mint Security
+  source: { url: https://www.mint.security/platform/discover, tier: official, title: Mint Security Discover page, accessed: 2026-12-30, origin: agent }
+description:
+  value: "Mint Security: Inventories AI agents, MCP servers, and skills across endpoints, SaaS, and cloud, then checks agent actions against policy to block, escalate, or record risky ones."
+  source: { url: https://www.mint.security/solution/agent, tier: official, title: Mint Security agent solutions page, accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [unknown]
+  source: { url: https://www.mint.security/platform/discover, tier: official, title: Mint Security Discover page, accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://www.mint.security/blog/introducing-mint-security, tier: official, title: Introducing Mint Security, accessed: 2026-12-30, origin: agent }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Mint Security product and solution pages.
+matrix_coverage:
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect, detect, respond]
+    maturity: primary
+    note: "Lists agents, MCP servers, skills, and plugins on machines and in SaaS and cloud accounts, analyzes skills for risk, and evaluates agent actions against policy. Teams can allow or block individual servers and tools, and can switch an agent off for a person on every machine."
+    source: { url: https://www.mint.security/solution/agent, tier: official, title: Mint Security agent solutions page, accessed: 2026-12-30, origin: agent, quote: "Mint checks actions against policy in real time, allowing safe steps to proceed while risky ones are blocked, escalated or recorded" }
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: secondary
+    note: "Inspects prompts on supported AI chat sites before they are sent and can redact or block sensitive data. For agents, it detects prompt injection and can remove malicious instructions from tool output."
+    source: { url: https://www.mint.security/solution/saas, tier: official, title: Mint Security SaaS solution page, accessed: 2026-12-30, origin: agent, quote: "Mint checks prompts on supported AI chat sites before submission, detecting sensitive data and allowing teams to redact, block or request confirmation." }
+  - asset: ai-traffic
+    functions: [identify, protect]
+    maturity: secondary
+    note: "Finds the AI apps and browser-based AI tools employees use, separates personal accounts from corporate ones, and can require company sign-in where the app supports it."
+    source: { url: https://www.mint.security/solution/saas, tier: official, title: Mint Security SaaS solution page, accessed: 2026-12-30, origin: agent, quote: "Mint distinguishes personal from corporate AI accounts, enforces enterprise sign-in where supported and flags excessive access." }
+  - asset: ai-agent-identities
+    functions: [identify, protect]
+    maturity: secondary
+    note: "Links each agent to its owner, the account it acts under, and the permissions it holds or inherits, and can require company sign-in for agents where they support it."
+    source: { url: https://www.mint.security/solution/agent, tier: official, title: Mint Security agent solutions page, accessed: 2026-12-30, origin: agent, quote: "Mint connects agents to people, accounts and permissions, so security teams can see who owns each agent and the access they have or inherit." }
+  - asset: ai-model
+    functions: [identify, protect]
+    maturity: secondary
+    note: "Shows which models agents use and can block models or model families that an organization does not allow."
+    source: { url: https://www.mint.security/solution/agent, tier: official, title: Mint Security agent solutions page, accessed: 2026-12-30, origin: agent, quote: "It also shows models in use, flags disallowed models and can block model families." }
+primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

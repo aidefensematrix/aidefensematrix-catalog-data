@@ -1,0 +1,32 @@
+schema_version: 2
+name: AuthPlane
+aliases: [AuthPlane authserver]
+url: https://authplane.ai/
+vendor:
+  value: AuthPlane
+  source: { url: https://github.com/AuthPlane/authserver, tier: official, title: AuthPlane authserver repository, accessed: 2026-12-30, origin: agent }
+description:
+  value: "AuthPlane: Open-source, self-hosted OAuth 2.1 authorization server for MCP servers that issues scoped agent tokens, records delegation chains, and brokers upstream credentials."
+  source: { url: https://github.com/AuthPlane/authserver, tier: official, title: AuthPlane authserver repository, accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [self-hosted]
+  source: { url: https://github.com/AuthPlane/authserver, tier: official, title: AuthPlane authserver repository, accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://github.com/AuthPlane/authserver, tier: official, title: AuthPlane authserver repository, accessed: 2026-12-30, origin: agent }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the AuthPlane documentation.
+matrix_coverage:
+  - asset: ai-agent-identities
+    functions: [protect, detect]
+    maturity: primary
+    note: "Issues short-lived, audience-bound tokens that carry the identity of the agent and the chain of agents acting for a user. A vault holds upstream refresh tokens and gives out fresh access tokens with consent enforced per user, agent, and resource, and an audit log records each delegation."
+    source: { url: https://authplane.ai/, tier: official, title: AuthPlane homepage, accessed: 2026-12-30, origin: agent, quote: "agents authenticate with OAuth 2.1 and mandatory PKCE, using short-lived, audience-bound tokens rather than static API keys." }
+  - asset: ai-coding-orchestration-tools
+    functions: [protect]
+    maturity: secondary
+    note: "Adds the authorization layer in front of MCP servers. SDKs in several languages let each server validate tokens and enforce scopes on its tools."
+    source: { url: https://authplane.ai/, tier: official, title: AuthPlane homepage, accessed: 2026-12-30, origin: agent, quote: "AuthPlane is an open-source, self-hosted OAuth 2.1 authorization server purpose-built for MCP servers." }
+primary_cell: { asset: ai-agent-identities, function: protect }

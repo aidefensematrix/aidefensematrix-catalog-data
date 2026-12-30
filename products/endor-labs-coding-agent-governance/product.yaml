@@ -21,15 +21,27 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the Endor Labs documentation.
+  - date: 2026-12-30
+    summary: Added runtime AI data and AI model coverage and expanded two coverage notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
-    note: Hooks on developer machines and in supported cloud agents report the coding agents, MCP servers, models, and skills in use, and apply policies that block, ask about, or record shell commands, file access, and MCP tool calls.
+    note: Hooks on developer machines and in supported cloud agents report the coding agents, MCP servers, models, and skills in use, and apply policies that block, ask about, or record shell commands, file access, and MCP tool calls. An action proceeds if a hook cannot run.
     source: { url: https://docs.endorlabs.com/agent-governance, tier: official, title: Endor Labs Coding Agent Governance documentation, accessed: 2026-12-30, origin: agent, quote: "It monitors agent actions such as commands, file access, and tool calls, and enforces policies to block, alert on, or require approval for risky behavior before it executes." }
   - asset: ai-generated-code
     functions: [protect, detect]
     maturity: secondary
-    note: Secure coding checks look up packages an agent installs against a malware feed, scan the content it writes for secrets, and flag new dependencies with known vulnerabilities.
+    note: Secure coding checks look up packages an agent installs against a malware feed, scan the content it writes for secrets, and flag new dependencies with known vulnerabilities. Policies can block a malicious install before its code runs.
     source: { url: https://docs.endorlabs.com/agent-governance, tier: official, title: Endor Labs Coding Agent Governance documentation, accessed: 2026-12-30, origin: agent, quote: "The malware check looks up packages in the Endor Labs malware feed, and the secrets check scans content the agent writes or reads." }
+  - asset: runtime-ai-data
+    functions: [detect]
+    maturity: secondary
+    note: An optional prompt injection policy sends redacted excerpts of prompts, tool outputs, and file reads to a language model that judges whether they carry injected instructions.
+    source: { url: https://docs.endorlabs.com/agent-governance/how-it-works, tier: official, title: How Coding Agent Governance works, accessed: 2026-12-30, origin: agent, quote: "A prompt injection policy that runs the LLM verdict also sends text excerpts, apart from the hook event." }
+  - asset: ai-model
+    functions: [identify]
+    maturity: adjacent
+    note: Lists the models that coding agents use as part of the agent inventory.
+    source: { url: https://docs.endorlabs.com/agent-governance, tier: official, title: Endor Labs Coding Agent Governance documentation, accessed: 2026-12-30, origin: agent, quote: "It inventories the agents, models, MCP servers, and skills in use." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

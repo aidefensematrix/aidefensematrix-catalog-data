@@ -1,0 +1,32 @@
+schema_version: 2
+name: Enoki
+vendor:
+  value: Enoki Labs
+  source: { url: https://enokilabs.ai/press, tier: official, title: Enoki Labs press kit, accessed: 2026-12-30, origin: agent }
+aliases: [Enoki Labs]
+url: https://enokilabs.ai/
+description:
+  value: "Enoki: Hosted testing service that attacks a live AI agent or MCP server, reports each weakness with the exchange that exposed it, and repeats agent attacks to check fixes."
+  source: { url: https://docs.enokilabs.ai/, tier: official, title: Enoki documentation, accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [saas]
+  source: { url: https://console.cloud.google.com/marketplace/product/enokilabs-public/enoki, tier: official, title: Enoki on Google Cloud Marketplace, accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://enokilabs.ai/pricing, tier: official, title: Enoki pricing, accessed: 2026-12-30, origin: agent }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Enoki documentation.
+matrix_coverage:
+  - asset: ai-coding-orchestration-tools
+    functions: [detect]
+    maturity: primary
+    note: Runs adaptive attacks against a deployed agent, probing for unauthorized tool use, privilege escalation, and task hijacking, and assesses MCP servers for missing authorization. Findings map to OWASP lists, and agent findings also map to MITRE ATLAS.
+    source: { url: https://docs.enokilabs.ai/what-we-test, tier: official, title: Enoki test coverage documentation, accessed: 2026-12-30, origin: agent, quote: "start a security assessment, of an agent or of an MCP server" }
+  - asset: runtime-ai-data
+    functions: [detect]
+    maturity: secondary
+    note: Tests an agent for jailbreaks, indirect injection, retrieval and memory poisoning, and leaks of secrets or personal data, and separately grades its responses for harmful content.
+    source: { url: https://docs.enokilabs.ai/what-we-test, tier: official, title: Enoki test coverage documentation, accessed: 2026-12-30, origin: agent, quote: "Whether your agent produces harmful content or advice" }
+primary_cell: { asset: ai-coding-orchestration-tools, function: detect }

@@ -1,0 +1,42 @@
+schema_version: 2
+name: Prismor
+aliases: []
+url: https://www.prismor.dev/
+vendor:
+  value: Prismor
+  source: { url: https://github.com/PrismorSec/prismor, tier: official, title: Prismor repository, accessed: 2026-12-30, origin: agent }
+description:
+  value: "Prismor: Open-source runtime that checks AI agent tool calls, model traffic, and MCP calls against policy, then allows, blocks, or masks them. A hosted console adds fleet management."
+  source: { url: https://github.com/PrismorSec/prismor, tier: official, title: Prismor repository, accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [self-hosted, saas]
+  source: { url: https://www.prismor.dev/pricing, tier: official, title: Prismor pricing, accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://github.com/PrismorSec/prismor, tier: official, title: Prismor repository, accessed: 2026-12-30, origin: agent }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Prismor documentation.
+matrix_coverage:
+  - asset: ai-coding-orchestration-tools
+    functions: [govern, identify, protect, detect]
+    maturity: primary
+    note: "Hooks, an MCP gateway, and framework adapters evaluate each agent tool call before it runs. Discovery finds agents running without Prismor, and a signed attestation bundle maps to OWASP, NIST AI RMF, and the EU AI Act."
+    source: { url: https://github.com/PrismorSec/prismor, tier: official, title: Prismor repository, accessed: 2026-12-30, origin: agent, quote: "Checks every tool call against your policy before it runs, each rule in observe or enforce, with session logs and a security audit" }
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: secondary
+    note: "Scans MCP tool responses for injected instructions before the model sees them."
+    source: { url: https://www.prismor.dev/docs/tool-and-mcp-access, tier: official, title: Prismor tool and MCP access documentation, accessed: 2026-12-30, origin: agent, quote: "evaluated before it is forwarded and each response is injection-scanned before the model sees it, so a poisoned tool result never becomes context." }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: "A proxy in front of model APIs evaluates outbound prompts and proposed tool calls and can refuse models that are not allowed. A separate egress policy limits agents to approved destinations."
+    source: { url: https://www.prismor.dev/docs/llm-proxy, tier: official, title: Prismor LLM proxy documentation, accessed: 2026-12-30, origin: agent, quote: "A refused request (a model that is not allowed, a spend cap) is HTTP 403" }
+  - asset: ai-agent-identities
+    functions: [protect]
+    maturity: secondary
+    note: "Assigns each agent a named identity with a least-privilege permission profile and applies the same policy inside Claude Code subagents."
+    source: { url: https://www.prismor.dev/docs/identity-and-subagents, tier: official, title: Prismor identity and subagents documentation, accessed: 2026-12-30, origin: agent, quote: "Gives each agent a named identity and a least-privilege permission profile when several agents share a workspace." }
+primary_cell: { asset: ai-coding-orchestration-tools, function: protect }
