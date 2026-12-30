@@ -17,18 +17,20 @@ status:
 compliance_attestations:
   value: [SOC 2 Type II]
   source: { url: https://www.permit.io/ai-access-control, tier: official, title: Permit.io AI Access Control page, accessed: 2026-06-24, origin: reviewed, quote: "SOC 2 Type II" }
-last_reviewed: 2026-06-24
+last_reviewed: 2026-12-29
 changelog:
   - date: 2026-06-24
     summary: Added to the catalog from the Permit.io documentation.
   - date: 2026-09-22
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-29
+    summary: Refreshed source quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect]
     maturity: primary
     note: Assigns machine identities to AI agents and enforces per-agent authorization and consent over their access to tools and resources, with humans delegating bounded authority.
-    source: { url: https://www.permit.io/ai-access-control, tier: official, title: Permit.io AI Access Control page, accessed: 2026-06-24, origin: reviewed, quote: "Assign machine identities to AI agents to track and manage their access to external tools and resources." }
+    source: { url: https://www.permit.io/ai-access-control, tier: official, title: Permit.io AI Access Control page, accessed: 2026-12-29, origin: agent, quote: "Give each agent an identity, so its access can be seen and removed." }
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]
     maturity: secondary
@@ -38,5 +40,5 @@ matrix_coverage:
     functions: [protect]
     maturity: secondary
     note: Applies attribute-based access control to RAG queries with pre-query and post-query filtering to prevent unauthorized AI access to retrieved data.
-    source: { url: https://www.permit.io/ai-access-control, tier: official, title: Permit.io AI Access Control page, accessed: 2026-06-24, origin: reviewed, quote: "Prevent unauthorized AI data access by applying attribute-based access control (ABAC) on RAG queries." }
+    source: { url: https://www.permit.io/ai-access-control, tier: official, title: Permit.io AI Access Control page, accessed: 2026-12-29, origin: agent, quote: "Decide who can retrieve which document from a vector database or knowledge base." }
 primary_cell: { asset: ai-agent-identities, function: protect }
