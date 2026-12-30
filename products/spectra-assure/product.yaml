@@ -3,24 +3,34 @@ name: Spectra Assure
 vendor:
   value: ReversingLabs
   source: { url: https://www.reversinglabs.com/products/spectra-assure, tier: official, title: Spectra Assure product page, accessed: 2026-06-10, origin: reviewed }
-url: https://www.reversinglabs.com/products/spectra-assure
+url: https://www.reversinglabs.com/products/software-supply-chain-security
 description:
   value: "Spectra Assure: Scans AI and ML model files for malicious code as part of software supply chain analysis and lists detected models in an ML-BOM."
   source: { url: https://docs.secure.software/concepts/model-testing, tier: official, title: Spectra Assure AI model scanning documentation, accessed: 2026-06-10, origin: reviewed }
 deployment:
-  value: [saas]
-  source: { url: https://docs.secure.software/portal/, tier: official, title: Spectra Assure Portal documentation, accessed: 2026-06-10, origin: reviewed }
+  value: [saas, self-hosted]
+  source: { url: https://docs.secure.software/, tier: official, title: Spectra Assure documentation, accessed: 2026-12-30, origin: agent }
 status:
   value: active
   source: { url: https://www.reversinglabs.com/products/spectra-assure, tier: official, title: Spectra Assure product page, accessed: 2026-06-10, origin: reviewed }
-last_reviewed: 2026-06-10
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://trust.reversinglabs.com/, tier: official, title: ReversingLabs Trust Center, accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type 2" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the ReversingLabs documentation.
+  - date: 2026-12-30
+    summary: Updated the product URL, added self-hosted deployment, added Protect to the AI model row, added orchestration tools coverage, and recorded SOC 2 Type 2.
 matrix_coverage:
   - asset: ai-model
-    functions: [detect, identify]
+    functions: [detect, identify, protect]
     maturity: primary
-    note: Identifies AI and ML model files in analyzed software by format signature, scans them with malware analysis to assess whether models are safe to use, and lists discovered models as components in an ML-BOM within the SAFE report.
-    source: { url: https://docs.secure.software/concepts/model-testing, tier: official, title: Spectra Assure AI model scanning documentation, accessed: 2026-06-10, origin: reviewed, quote: "In addition to malware scanning, the enhanced SAFE report captures results from simulated attacks, edge-case scenarios, and adversarial prompts, showing how the model performs under stress." }
+    note: Identifies AI and ML model files in analyzed software and lists them in an ML-BOM, scans them for malware, backdoors, and unsafe serialization, and applies policy gates that stop risky models before adoption or release. Reports include red-team scores for selected public models.
+    source: { url: https://www.reversinglabs.com/solutions/ai-supply-chain-security, tier: official, title: Spectra Assure AI supply chain security, accessed: 2026-12-30, origin: agent, quote: "Detect malware, backdoors, data poisoning, and supply chain risks in models, dependencies, agent artifacts, and APIs." }
+  - asset: ai-coding-orchestration-tools
+    functions: [detect]
+    maturity: secondary
+    note: Recognizes agent skill files and their bundled scripts in scanned software and checks them against threat hunting policies for malicious behavior.
+    source: { url: https://docs.secure.software/cli/release-notes, tier: official, title: Spectra Assure CLI release notes, accessed: 2026-12-30, origin: agent, quote: "Spectra Assure can now identify standardized SKILL.md files and bundled scripts, scanning them against dedicated Threat Hunting policies to detect and flag malicious behaviors." }
 primary_cell: { asset: ai-model, function: detect }

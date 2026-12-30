@@ -5,34 +5,44 @@ vendor:
   source: { url: https://www.runlayer.com/security, tier: official, title: Runlayer MCP security page, accessed: 2026-06-10, origin: reviewed }
 url: https://www.runlayer.com/
 description:
-  value: "Runlayer: MCP security gateway that vets servers and skills, screens each tool call for threats, and ties agent access to enterprise SSO with audit logs."
-  source: { url: https://www.runlayer.com/security, tier: official, title: Runlayer MCP security page, accessed: 2026-06-10, origin: reviewed }
+  value: "Runlayer: Gateway and control layer for MCP servers, skills, and agents that finds unmanaged AI tools, screens tool calls for threats, and applies identity-based access policy with audit logs."
+  source: { url: https://www.runlayer.com/platform, tier: official, title: Runlayer platform overview, accessed: 2026-12-30, origin: agent }
 deployment:
   value: [saas, self-hosted]
-  source: { url: https://www.runlayer.com/security, tier: official, title: Runlayer MCP security page, accessed: 2026-06-10, origin: reviewed }
+  source: { url: https://docs.runlayer.com/deployment/overview, tier: official, title: Runlayer deployment overview documentation, accessed: 2026-12-30, origin: agent }
 status:
   value: active
   source: { url: https://www.runlayer.com/security, tier: official, title: Runlayer MCP security page, accessed: 2026-06-10, origin: reviewed }
-last_reviewed: 2026-06-10
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://trust.runlayer.com/, tier: official, title: Runlayer Trust Center, accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type 2" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Runlayer documentation.
   - date: 2026-07-04
     summary: Added verbatim source quotes to coverage and compliance citations.
+  - date: 2026-12-30
+    summary: Updated the description, sources, and agent identity note, added Identify to orchestration tools, added AI traffic coverage, and recorded SOC 2 Type 2.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect]
+    functions: [identify, protect, detect]
     maturity: primary
-    note: Gateway and private registry for MCP servers, skills, and agents. Scans each server release for vulnerabilities and permission drift before approval, screens calls in real time for tool poisoning, rug pulls, and command injection, and keeps complete audit trails.
-    source: { url: https://www.runlayer.com/security, tier: official, title: Runlayer MCP security page, accessed: 2026-07-04, origin: agent, quote: "Publish useful capabilities with identity, policy, runtime security, and audit attached." }
+    note: Scans managed devices for unapproved AI clients, MCP servers, skills, plugins, and agents, rates the risk of each finding, and blocks shadow MCP requests in supported clients. Approved tools run through a gateway with policy and audit trails.
+    source: { url: https://www.runlayer.com/watch, tier: official, title: Runlayer shadow AI discovery and control page, accessed: 2026-12-30, origin: agent, quote: "For supported clients, Runlayer evaluates requests to shadow MCP servers against configured policy before they run." }
   - asset: ai-agent-identities
     functions: [protect]
     maturity: secondary
-    note: Replaces personal API keys with SSO, SCIM, and group sync through Okta or Entra, applying conditional access, revocation, and fine-grained permissions to user, team, and agent connections to MCP servers.
-    source: { url: https://www.runlayer.com/security, tier: official, title: Runlayer MCP security page, accessed: 2026-07-04, origin: agent, quote: "Control what users and agents can reach by identity, OAuth grant, client, tool, system, and runtime context, with usage and spend visible." }
+    note: Gives each agent its own account with credentials and policies, separates autonomous access from access delegated by a user, and limits delegated calls to what both the agent and the user are allowed to do.
+    source: { url: https://www.runlayer.com/identity-policy, tier: official, title: Runlayer agent IAM and governance page, accessed: 2026-12-30, origin: agent, quote: "For delegated calls, Runlayer enforces the intersection of the agent account’s policies, the user’s policies, and server-level policies." }
   - asset: runtime-ai-data
     functions: [detect, protect]
     maturity: secondary
     note: Multi-tier detectors inspect tool-call traffic in real time and flag policy, compliance, and data-leak risks before requests reach downstream tools.
     source: { url: https://www.runlayer.com/security, tier: official, title: Runlayer MCP security page, accessed: 2026-07-04, origin: agent, quote: "Security models scan requests to tools, outputs, intent signals, and sensitive data at runtime before risky actions reach company systems." }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: LLM gateway authenticates model calls, applies routing rules, blocks requests that exceed a spending limit, and logs each prompt, response, and cost by user and client.
+    source: { url: https://www.runlayer.com/llm-gateway, tier: official, title: Runlayer LLM Gateway page, accessed: 2026-12-30, origin: agent, quote: "Route people, agents, and apps through one LLM gateway with routing rules, spend controls, and a full record of every prompt and response." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

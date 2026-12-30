@@ -3,33 +3,50 @@ name: Palo Alto AI-SPM
 vendor:
   value: Palo Alto Networks
   source: { url: https://www.paloaltonetworks.com/prisma/cloud/ai-spm, tier: official, title: Prisma Cloud AI-SPM, accessed: 2026-06-09, origin: reviewed }
-aliases: [Prisma Cloud AI-SPM, AI Security Posture Management]
-url: https://www.paloaltonetworks.com/prisma/cloud/ai-spm
+aliases: [Cortex Cloud AI-SPM, Prisma Cloud AI-SPM, AI Security Posture Management]
+url: https://www.paloaltonetworks.com/cortex/cloud/ai-security-posture-management
 description:
-  value: AI security posture management in Prisma Cloud that discovers and inventories AI models and applications, classifies sensitive training and inference data, and flags data exposure and model risk.
-  source: { url: https://www.paloaltonetworks.com/prisma/cloud/ai-spm, tier: official, title: Prisma Cloud AI-SPM, accessed: 2026-06-09, origin: reviewed }
+  value: "Palo Alto AI-SPM: AI posture management in Cortex Cloud that inventories models, agents, and endpoints, classifies sensitive training and inference data, and flags misconfigurations and risks."
+  source: { url: https://cortex-docs.paloaltonetworks.com/data-security-documentation/data-security/ai-security-posture-management, tier: official, title: Cortex AI Security Posture Management documentation, accessed: 2026-12-30, origin: agent }
 deployment:
   value: [saas]
   source: { url: https://www.paloaltonetworks.com/prisma/cloud/ai-spm, tier: official, title: Prisma Cloud AI-SPM, accessed: 2026-06-09, origin: reviewed }
 status:
   value: active
-  source: { url: https://www.paloaltonetworks.com/prisma/cloud/ai-spm, tier: official, title: Prisma Cloud AI-SPM, accessed: 2026-06-09, origin: reviewed }
+  source: { url: https://www.paloaltonetworks.com/cortex/cloud/ai-security-posture-management, tier: official, title: Cortex Cloud AI-SPM, accessed: 2026-12-30, origin: agent }
 compliance_attestations:
   value: [SOC 2, ISO 27001, PCI DSS, ENS High]
   source: { url: https://www.paloaltonetworks.com/legal-notices/trust-center/compliance, tier: official, title: Palo Alto Networks Trust Center compliance, accessed: 2026-06-13, origin: reviewed, quote: "Palo Alto Networks is Esquema Nacional de Seguridad (ENS) High certified." }
-last_reviewed: 2026-06-09
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Prisma Cloud AI-SPM documentation.
+  - date: 2026-12-30
+    summary: Updated the URL, description, and sources to Cortex Cloud AI-SPM, and added AI workload platforms, orchestration tools, and AI agent identities coverage.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect]
     maturity: primary
-    note: Discovers and inventories deployed AI models and their cloud resources, surfaces shadow and unauthorized models, and flags misconfigured or overprivileged models and supply-chain vulnerabilities.
-    source: { url: https://www.paloaltonetworks.com/prisma/cloud/ai-spm, tier: official, title: Prisma Cloud AI-SPM, accessed: 2026-06-09, origin: reviewed, quote: "Discover all AI applications, models and associated resources." }
+    note: Inventories managed and unmanaged AI models across cloud environments, and flags misconfigurations, risky access paths, model poisoning, and supply chain risks.
+    source: { url: https://www.paloaltonetworks.com/cortex/cloud/ai-security-posture-management, tier: official, title: Cortex Cloud AI-SPM, accessed: 2026-12-30, origin: agent, quote: "See all AI models in your cloud environment" }
   - asset: training-data
     functions: [identify, detect]
     maturity: secondary
-    note: Classifies where sensitive data lives in training and reference data and monitors data flows for exposure and poisoning risk.
-    source: { url: https://www.paloaltonetworks.com/blog/cloud-security/ai-spm/, tier: official, title: AI-SPM now generally available, accessed: 2026-06-09, origin: reviewed, quote: "AI-SPM tools provide visibility into the AI model lifecycle, from data ingestion and training to deployment." }
+    note: Finds and classifies sensitive data used for model training and embeddings, and detects data poisoning risk.
+    source: { url: https://www.paloaltonetworks.com/cortex/cloud/ai-security-posture-management, tier: official, title: Cortex Cloud AI-SPM, accessed: 2026-12-30, origin: agent, quote: "Detect and classify sensitive data used for model training, embeddings and retrieval-augmented generation (RAG)." }
+  - asset: ai-workload-platforms
+    functions: [identify, detect]
+    maturity: secondary
+    note: Discovers assets in managed AI platforms such as Amazon SageMaker, Bedrock AgentCore, and the Gemini Enterprise Agent Platform, and assesses their security posture.
+    source: { url: https://cortex-docs.paloaltonetworks.com/cloud-posture-management-rn/cortex-cloud-posture-management-release-information/features-introduced-in-2026-cloud/november-2026/feature-enhancements, tier: official, title: Cortex Cloud November 2026 feature enhancements, accessed: 2026-12-30, origin: agent, quote: "Cortex Cloud discovers and assesses assets in AWS Bedrock AgentCore, AWS SageMaker, and the Google Cloud Gemini Enterprise Agent Platform." }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, detect]
+    maturity: secondary
+    note: Inventories MCP servers and shows where each one runs, and applies detection rules to MCP posture issues and risks.
+    source: { url: https://cortex-docs.paloaltonetworks.com/cloud-posture-management-rn/cortex-cloud-posture-management-release-information/features-introduced-in-2026-cloud/november-2026/feature-enhancements, tier: official, title: Cortex Cloud November 2026 feature enhancements, accessed: 2026-12-30, origin: agent, quote: "Cortex Cloud discovers Model Context Protocol (MCP) servers and lists them in one inventory, showing where each server runs." }
+  - asset: ai-agent-identities
+    functions: [detect]
+    maturity: secondary
+    note: Flags cloud and SaaS agents that hold excessive privileges by monitoring their access to sensitive data and tools.
+    source: { url: https://cortex-docs.paloaltonetworks.com/data-security-documentation/data-security/ai-security-posture-management, tier: official, title: Cortex AI Security Posture Management documentation, accessed: 2026-12-30, origin: agent, quote: "Identify over-privileged or high-risk AI agents, including both cloud and SaaS-based agents, by monitoring their access to sensitive data and tools." }
 primary_cell: { asset: ai-model, function: identify }

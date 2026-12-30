@@ -15,12 +15,14 @@ status:
   value: active
   source: { url: https://www.sonarsource.com/solutions/ai/ai-code-assurance/, tier: official, title: AI Code Assurance, accessed: 2026-06-23, origin: reviewed }
 compliance_attestations:
-  value: [SOC 2 Type 2]
-  source: { url: https://www.sonarsource.com/company/press-releases/sonar-achieves-soc-2-type-ii-compliance/, tier: official, title: Sonar Achieves SOC 2 Type II Compliance, accessed: 2026-06-23, origin: reviewed, quote: "today announced that it has achieved Service and Organization Controls (SOC) 2 Type II compliance, a gold standard in data security and operational excellence" }
-last_reviewed: 2026-06-23
+  value: [SOC 2 Type 2, ISO 27001]
+  source: { url: https://www.sonarsource.com/trust-center/, tier: official, title: Sonar Trust Center, accessed: 2026-12-30, origin: agent, quote: "Sonar maintains both ISO 27001:2022 certification and SOC 2 Type II attestation for all products and services" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-23
     summary: Added to the catalog from the Sonar AI Code Assurance documentation.
+  - date: 2026-12-30
+    summary: Added ISO 27001 to the compliance attestations.
 matrix_coverage:
   - asset: ai-generated-code
     functions: [protect, detect]

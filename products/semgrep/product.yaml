@@ -6,22 +6,27 @@ vendor:
 aliases: [Semgrep Code, Semgrep Multimodal, Semgrep Guardian]
 url: https://semgrep.dev/products/semgrep-code/
 description:
-  value: Static analysis platform that scans code regardless of who or what wrote it, with a Guardian mode and Multimodal AI that find and help fix vulnerabilities in AI-generated code as it lands.
-  source: { url: https://semgrep.dev/products/semgrep-code/, tier: official, title: Semgrep Code, accessed: 2026-06-09, origin: reviewed }
+  value: "Semgrep: Code scanning platform whose Guardian plugin checks code as AI coding agents write it, catching vulnerable patterns and hardcoded secrets and blocking malicious dependencies before install."
+  source: { url: https://semgrep.dev/products/semgrep-guardian/, tier: official, title: Semgrep Guardian, accessed: 2026-12-30, origin: agent }
 deployment:
   value: [saas, self-hosted]
   source: { url: https://semgrep.dev/products/semgrep-code/, tier: official, title: Semgrep Code, accessed: 2026-06-09, origin: reviewed }
 status:
   value: active
   source: { url: https://semgrep.dev/products/semgrep-code/, tier: official, title: Semgrep Code, accessed: 2026-06-09, origin: reviewed }
-last_reviewed: 2026-06-09
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://trust.semgrep.dev/, tier: official, title: Semgrep Trust Portal, accessed: 2026-12-30, origin: agent, quote: "Semgrep Inc. is thrilled to announce our latest SOC 2 Type II report" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Semgrep Code documentation.
+  - date: 2026-12-30
+    summary: Updated the description and AI-generated code coverage to describe the Guardian plugin, and recorded SOC 2 Type 2.
 matrix_coverage:
   - asset: ai-generated-code
     functions: [detect, protect]
     maturity: primary
-    note: Scans AI-generated code as it is written and combines static analysis with AI reasoning (Multimodal) to find vulnerabilities and suggest fixes in pull requests, with Cursor and Claude Code plugins.
-    source: { url: https://semgrep.dev/products/semgrep-code/, tier: official, title: Semgrep Code, accessed: 2026-06-09, origin: reviewed, quote: "Unique organizational context is applied to both rule-based and AI-powered scans, delivering high-signal findings for classic security flaws and complex logic issues alike." }
+    note: The Guardian plugin for Claude Code, Cursor, and Windsurf scans each file an agent writes for vulnerable patterns and hardcoded secrets, and blocks malicious packages before they install. Security teams set the rules it enforces.
+    source: { url: https://semgrep.dev/products/semgrep-guardian/, tier: official, title: Semgrep Guardian, accessed: 2026-12-30, origin: agent, quote: "Reviews agent-generated code at the point of creation" }
 primary_cell: { asset: ai-generated-code, function: detect }

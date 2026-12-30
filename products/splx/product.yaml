@@ -9,8 +9,8 @@ description:
   value: "SPLX: End-to-end platform to test, protect, and govern AI systems that discovers AI assets into an AI-BOM, runs automated red teaming, and applies runtime security across the AI lifecycle."
   source: { url: https://splx.ai/, tier: official, title: SPLX, accessed: 2026-06-14, origin: reviewed }
 deployment:
-  value: [saas]
-  source: { url: https://splx.ai/, tier: official, title: SPLX, accessed: 2026-06-14, origin: reviewed }
+  value: [saas, self-hosted, hybrid]
+  source: { url: https://splx.ai/pricing, tier: official, title: SPLX pricing and plans, accessed: 2026-12-30, origin: agent }
 status:
   value: acquired
   source: { url: https://www.zscaler.com/press/zscaler-secures-enterprise-ai-lifecycle-acquisition-innovative-ai-security-pioneer-splx, tier: official, title: Zscaler acquires SPLX, accessed: 2026-06-14, origin: reviewed }
@@ -20,10 +20,15 @@ acquisition:
   announced: 2025-11-03
   post_acquisition_status: standalone
   source: { url: https://www.zscaler.com/press/zscaler-secures-enterprise-ai-lifecycle-acquisition-innovative-ai-security-pioneer-splx, tier: official, title: Zscaler acquires SPLX, accessed: 2026-06-14, origin: reviewed }
-last_reviewed: 2026-06-14
+compliance_attestations:
+  value: [ISO 27001, SOC 2]
+  source: { url: https://splx.ai/trust-center, tier: official, title: SPLX Security and Trust, accessed: 2026-12-30, origin: agent, quote: "ISO 27001 Certified" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-14
     summary: Added to the catalog from the SPLX documentation; recorded the Zscaler acquisition announced 2025-11-03 with SPLX operating as a standalone offering.
+  - date: 2026-12-30
+    summary: Added self-hosted and hybrid deployment, added Detect to orchestration tools, added runtime AI data coverage, and recorded compliance attestations.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect, protect]
@@ -31,8 +36,13 @@ matrix_coverage:
     note: Discovers AI models, workflows, and MCP servers into an AI-BOM, continuously red-teams AI systems for vulnerabilities, and applies runtime security and governance across the AI lifecycle.
     source: { url: https://splx.ai/, tier: official, title: SPLX, accessed: 2026-06-14, origin: reviewed, quote: "From red teaming and runtime security to governance and remediation, SPLX delivers full-stack security tooling needed to safely build, deploy, and scale AI systems." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify]
+    functions: [identify, detect]
     maturity: secondary
-    note: Discovers and inventories AI models, workflows, MCP servers, and guardrails into a complete AI-BOM.
-    source: { url: https://splx.ai/platform, tier: official, title: SPLX Platform, accessed: 2026-06-14, origin: reviewed, quote: "Unify discovery of models, AI workflows, MCP servers, and guardrails into a complete AI-BOM" }
+    note: Inventories agents, tools, AI workflows, and MCP servers from code repositories and connected platforms, and scans workflows and MCP servers for misconfigurations and vulnerabilities.
+    source: { url: https://splx.ai/platform/ai-asset-management, tier: official, title: SPLX AI Asset Management, accessed: 2026-12-30, origin: agent, quote: "Automatically discover MCP servers in your environments and scan for exploitable vulnerabilities in orchestration layers." }
+  - asset: runtime-ai-data
+    functions: [detect, protect]
+    maturity: secondary
+    note: Inline guardrails filter prompts and outputs of deployed AI apps to detect and block jailbreaks, prompt injection, data leaks, and off-topic use, with logs of blocked prompts.
+    source: { url: https://splx.ai/platform/ai-runtime-protection, tier: official, title: SPLX AI Runtime Protection, accessed: 2026-12-30, origin: agent, quote: "Detect and stop jailbreaks, prompt injections, and data leaks as they happen" }
 primary_cell: { asset: ai-model, function: detect }

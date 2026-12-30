@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://www.operant.ai/art-kubed/announcing-ai-gatekeeper, tier: official, title: Operant AI Gatekeeper announcement, accessed: 2026-06-10, origin: reviewed }
-last_reviewed: 2026-06-10
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://www.operant.ai/platform/ai-gatekeeper, tier: official, title: Operant AI Gatekeeper product page, accessed: 2026-12-30, origin: agent, quote: "Operant is SOC 2, Type II Compliant." }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Operant AI documentation.
   - date: 2026-07-04
     summary: Added verbatim source quotes to coverage and compliance citations.
+  - date: 2026-12-30
+    summary: Added a compliance attestation, added AI traffic and AI model coverage, and added the Identify function to the orchestration row.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -27,13 +32,23 @@ matrix_coverage:
     note: Detects and blocks prompt injections and unauthenticated or unauthorized AI behavior in real time across live AI applications and agents, with in-line enforcement and auto-redaction rather than offline scoring.
     source: { url: https://www.operant.ai/platform/ai-gatekeeper, tier: official, title: Operant AI Gatekeeper product page, accessed: 2026-07-04, origin: agent, quote: "Block prompt injections that take many shapes and forms, stop lateral movement and reduce the blast radius of compromised AI interfaces" }
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect]
+    functions: [identify, protect, detect]
     maturity: primary
-    note: Covers Model Context Protocol tooling with detection and access control, defending agent tools built on MCP frameworks across both the runtime and API access layers.
-    source: { url: https://www.operant.ai/platform/ai-gatekeeper, tier: official, title: Operant AI Gatekeeper product page, accessed: 2026-07-04, origin: agent, quote: "comprehensive support for Model Context Protocol (MCP), and AI Non-Human Identities (NHIs) with detection and access control to defend across both the runtime and API access layers of agent tools built using MCP frameworks" }
+    note: Discovers AI agents across deployment environments, and covers Model Context Protocol tooling with detection and access control, defending agent tools built on MCP frameworks across both the runtime and API access layers.
+    source: { url: https://www.operant.ai/platform/ai-gatekeeper, tier: official, title: Operant AI Gatekeeper product page, accessed: 2026-12-30, origin: agent, quote: "comprehensive support for Model Context Protocol (MCP), and AI Non-Human Identities (NHIs) with detection and access control to defend across both the runtime and API access layers of agent tools built using MCP frameworks" }
   - asset: ai-agent-identities
     functions: [protect, detect]
     maturity: secondary
     note: Applies trust scoring and fine-grained, identity-aware enforcement to AI non-human identities so only verified entities operate within agentic systems.
     source: { url: https://www.operant.ai/platform/ai-gatekeeper, tier: official, title: Operant AI Gatekeeper product page, accessed: 2026-07-04, origin: agent, quote: "Map trust scores and enforce trust boundaries, ensuring only verified entities operate within your AI agent supply chain" }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: Works as an LLM gateway that routes requests to multiple model providers, inspects each request with a built-in firewall, redacts sensitive data inline, and applies usage controls per team.
+    source: { url: https://www.operant.ai/platform/pricing, tier: official, title: Operant pricing page, accessed: 2026-12-30, origin: agent, quote: "multi-provider routing, request inspection, and traffic security for every AI application" }
+  - asset: ai-model
+    functions: [identify]
+    maturity: secondary
+    note: Discovers AI models along with the workloads and APIs that use them across public and private clouds, including those that use hosted model providers.
+    source: { url: https://www.operant.ai/platform/ai-gatekeeper, tier: official, title: Operant AI Gatekeeper product page, accessed: 2026-12-30, origin: agent, quote: "live discovery of every AI workload, model, API, and agent, regardless of where they are deployed" }
 primary_cell: { asset: runtime-ai-data, function: protect }
