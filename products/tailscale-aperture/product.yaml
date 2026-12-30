@@ -17,26 +17,33 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://tailscale.com/security, tier: official, title: Tailscale Security, accessed: 2026-06-13, origin: reviewed, quote: "Tailscale has completed a SOC 2 Type II audit" }
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Tailscale documentation.
   - date: 2026-06-12
     summary: Refined matrix coverage.
+  - date: 2026-12-30
+    summary: Expanded coverage for AI traffic and runtime AI data, and added coverage for AI coding and orchestration tools.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [protect]
+    functions: [identify, protect, detect]
     maturity: primary
-    note: Centralized AI gateway that secures, monitors, and routes LLM requests to providers such as OpenAI, Anthropic, and Google. Tailscale identity authenticates users in place of distributed API keys, with controls over reachable models and per-user spending limits.
-    source: { url: https://tailscale.com/docs/aperture, tier: official, title: Tailscale Aperture documentation, accessed: 2026-06-10, origin: reviewed, quote: "Aperture by Tailscale is a centralized AI gateway that secures, monitors, and routes LLM requests across your organization." }
+    note: Routes LLM requests to providers through one gateway that logs the caller, model, provider, and token count of each request. Policies tied to Tailscale identity limit which users, teams, and agents can call which models, at what rate, and at what cost.
+    source: { url: https://tailscale.com/use-cases/securing-ai, tier: official, title: Tailscale securing AI use case, accessed: 2026-12-30, origin: agent, quote: "Define it once to control which users, teams, or automated systems can call which models, at what rate, and with what controls." }
   - asset: runtime-ai-data
-    functions: [detect]
+    functions: [protect, detect]
     maturity: secondary
-    note: Dashboards and session logs provide visibility into LLM requests and token usage across the organization, with usage data export, including S3 log export, for monitoring and review.
-    source: { url: https://tailscale.com/docs/aperture, tier: official, title: Tailscale Aperture documentation, accessed: 2026-06-10, origin: reviewed, quote: "Aperture by Tailscale is a centralized AI gateway that secures, monitors, and routes LLM requests across your organization." }
+    note: Guardrails at the gateway inspect, change, or block requests and responses. Session logs and captures let administrators review LLM requests and token usage.
+    source: { url: https://tailscale.com/docs/aperture/what-is-aperture, tier: official, title: What is Aperture, accessed: 2026-12-30, origin: agent, quote: "Guardrails inspect, modify, or block requests at the gateway level before they leave your network, and responses before they reach the client." }
   - asset: ai-agent-identities
     functions: [protect]
     maturity: secondary
     note: Identifies connecting users and coding agents such as Claude Code, Codex, and Gemini CLI through Tailscale identities, tying LLM usage to the identity that generated each request rather than shared API keys.
     source: { url: https://tailscale.com/use-cases/securing-ai, tier: official, title: Tailscale securing AI use case, accessed: 2026-06-10, origin: reviewed, quote: "Access by identity, not shared credentials Authenticate with Tailscale's network identity, not credentials you need to distribute and manually rotate that may leak." }
+  - asset: ai-coding-orchestration-tools
+    functions: [protect]
+    maturity: secondary
+    note: Proxies remote MCP servers through one endpoint and denies access to their tools and resources unless a grant tied to Tailscale identity allows it.
+    source: { url: https://tailscale.com/docs/aperture/mcp-server, tier: official, title: Aperture MCP server proxying, accessed: 2026-12-30, origin: agent, quote: "Control which users can access which MCP tools and resources using the same Tailscale identity and grants system used for LLM providers." }
 primary_cell: { asset: ai-traffic, function: protect }

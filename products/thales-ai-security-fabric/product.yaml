@@ -13,10 +13,12 @@ deployment:
 status:
   value: active
   source: { url: https://cpl.thalesgroup.com/data-security/ai-cybersecurity-solutions, tier: official, title: Thales AI Security Fabric product page, accessed: 2026-07-29, origin: agent }
-last_reviewed: 2026-07-29
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-29
     summary: Added to the catalog from the Thales AI Security Fabric product page and launch announcement.
+  - date: 2026-12-30
+    summary: Added coverage for AI coding and orchestration tools.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -33,4 +35,9 @@ matrix_coverage:
     maturity: secondary
     note: Runtime controls are aimed at model-layer abuse as well as application-layer abuse, covering data poisoning and model manipulation alongside denial-of-service attacks directed at the model.
     source: { url: https://cpl.thalesgroup.com/data-security/ai-cybersecurity-solutions, tier: official, title: Thales AI Security Fabric product page, accessed: 2026-07-29, origin: agent, quote: "From reducing the risk of data poisoning and model manipulation" }
+  - asset: ai-coding-orchestration-tools
+    functions: [protect, detect]
+    maturity: secondary
+    note: Applies controls around AI agents that limit the data they can reach, block actions outside their authorized scope, and give visibility into their behavior, including through an integration with Google Cloud.
+    source: { url: https://cpl.thalesgroup.com/about-us/newsroom/thales-expands-collaboration-with-google-cloud-to-help-secure-agentic-ai-workflows, tier: official, title: Thales Expands Collaboration with Google Cloud, accessed: 2026-12-30, origin: agent, quote: "Thales AI Security Fabric applies controls around agents to keep them within authorized boundaries, limit data access, and block inappropriate actions in real time." }
 primary_cell: { asset: runtime-ai-data, function: protect }

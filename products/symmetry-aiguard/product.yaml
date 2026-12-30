@@ -9,8 +9,8 @@ description:
   value: "Symmetry AIGuard: Treats AI agent identities as first-class security principals, inventorying each agent, mapping the sensitive data it can reach, and enforcing access policy on it."
   source: { url: https://www.symmetry-systems.com/news/symmetry-systems-launches-symmetry-aiguard/, tier: official, title: Symmetry Systems launches AIGuard, accessed: 2026-07-03, origin: reviewed }
 deployment:
-  value: [hybrid]
-  source: { url: https://www.symmetry-systems.com/news/symmetry-systems-launches-symmetry-aiguard/, tier: official, title: Symmetry Systems launches AIGuard, accessed: 2026-07-03, origin: reviewed }
+  value: [saas, self-hosted, hybrid]
+  source: { url: https://www.symmetry-systems.com/product/, tier: official, title: Symmetry Systems platform page, accessed: 2026-12-30, origin: agent }
 status:
   value: acquired
   source: { url: https://www.zscaler.com/press/ai-announcement, tier: official, title: Zscaler to acquire Symmetry Systems, accessed: 2026-07-03, origin: reviewed }
@@ -19,14 +19,26 @@ acquisition:
   announced: 2026-05-21
   post_acquisition_status: folded
   source: { url: https://www.zscaler.com/press/ai-announcement, tier: official, title: Zscaler to acquire Symmetry Systems, accessed: 2026-07-03, origin: reviewed, quote: "Symmetry Systems gives Zscaler the foundational visibility required to govern AI agent communication at scale and unlock the next phase of Zero Trust" }
-last_reviewed: 2026-07-03
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-03
     summary: Added to the catalog from the Symmetry AIGuard launch announcement, in public preview since 2026-02-25; Zscaler announced a definitive agreement to acquire Symmetry Systems on 2026-05-21.
+  - date: 2026-12-30
+    summary: Updated deployment options and added coverage for AI traffic and runtime AI data.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
     maturity: primary
     note: Inventories every AI agent with type classification and registry, maps each agent permissions, data scope, and blast radius and enforces its policy, and surfaces high-risk agents.
     source: { url: https://www.symmetry-systems.com/news/symmetry-systems-launches-symmetry-aiguard/, tier: official, title: Symmetry Systems launches AIGuard, accessed: 2026-07-03, origin: reviewed, quote: "For every agent, Symmetry AIGuard maps its permissions, data scope, and blast radius and enforces its policy." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: Finds approved and unapproved use of external LLM services through proxy integrations, showing which models employees use and who uses them.
+    source: { url: https://www.symmetry-systems.com/news/symmetry-systems-launches-symmetry-aiguard/, tier: official, title: Symmetry Systems launches AIGuard, accessed: 2026-12-30, origin: agent, quote: "Symmetry AIGuard identifies which models are in use, who is using them, what data is being shared in prompts, and whether usage violates corporate policy." }
+  - asset: runtime-ai-data
+    functions: [detect]
+    maturity: secondary
+    note: Monitors prompts and responses exchanged with external LLMs as they occur and flags policy violations, including sensitive data shared in prompts.
+    source: { url: https://www.symmetry-systems.com/news/symmetry-systems-launches-symmetry-aiguard/, tier: official, title: Symmetry Systems launches AIGuard, accessed: 2026-12-30, origin: agent, quote: "Real-time prompt and response monitoring surfaces violations as they happen." }
 primary_cell: { asset: ai-agent-identities, function: protect }

@@ -2,26 +2,38 @@ schema_version: 2
 name: Obot MCP Gateway
 vendor:
   value: Obot
-  source: { url: https://obot.ai/mcp-gateway-platform/, tier: official, title: Obot MCP Gateway, accessed: 2026-07-05, origin: agent }
+  source: { url: https://obot.ai/mcp-gateway/, tier: official, title: Obot MCP Gateway, accessed: 2026-12-30, origin: agent }
 aliases: [Obot]
-url: https://obot.ai/mcp-gateway-platform/
+url: https://obot.ai/mcp-gateway/
 description:
-  value: "Obot MCP Gateway: Open-source MCP gateway between AI clients and any MCP server that enforces OAuth and access policies, audits every tool call, and offers a curated catalog of trusted servers."
-  source: { url: https://obot.ai/mcp-gateway-platform/, tier: official, title: Obot MCP Gateway, accessed: 2026-07-05, origin: agent, quote: "Centralize OAuth, govern access, audit every tool call, and ship a curated catalog of MCP servers your enterprise can actually trust." }
+  value: "Obot MCP Gateway: Open-source gateway that controls access to MCP servers, tools, and AI models, checks prompts and tool calls with guardrails, and logs activity for audit."
+  source: { url: https://obot.ai/ai-gateway/, tier: official, title: Obot AI Gateway, accessed: 2026-12-30, origin: agent, quote: "Every model request and every tool call passes through one place you control." }
 deployment:
   value: [self-hosted, saas]
-  source: { url: https://github.com/obot-platform/obot, tier: official, title: obot-platform/obot, accessed: 2026-07-05, origin: agent }
+  source: { url: https://obot.ai/pricing/, tier: official, title: Obot pricing, accessed: 2026-12-30, origin: agent }
 status:
   value: active
-  source: { url: https://obot.ai/mcp-gateway-platform/, tier: official, title: Obot MCP Gateway, accessed: 2026-07-05, origin: agent }
-last_reviewed: 2026-07-05
+  source: { url: https://github.com/obot-platform/obot, tier: official, title: obot-platform/obot, accessed: 2026-12-30, origin: agent }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-05
     summary: Added to the catalog from the Obot documentation; open source under MIT, with a managed cloud option.
+  - date: 2026-12-30
+    summary: Updated the product URL, sources, and description, and added AI traffic and runtime AI data coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
-    note: Sits between AI clients and any MCP server, enforcing OAuth and access policies on tool access, auditing every call, and curating a catalog of trusted MCP servers and skills.
-    source: { url: https://obot.ai/mcp-gateway-platform/, tier: official, title: Obot MCP gateway controls, accessed: 2026-07-05, origin: agent, quote: "It enforces OAuth, applies access policies, audits every call, and gives users a curated catalog of safe MCP servers and skills." }
+    note: Controls which users and groups can reach each MCP server, tool, and skill, publishes an approved catalog, and logs tool calls. The Sentry component, in beta, inventories AI clients, MCP servers, skills, and plugins on managed devices and can block unapproved local tool calls.
+    source: { url: https://docs.obot.ai/, tier: official, title: What is Obot?, accessed: 2026-12-30, origin: agent, quote: "Control access to MCP servers, MCP tools, skills, models, and administrative APIs." }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: Routes requests to multiple model providers through one endpoint, limits which models each team can call, stops requests at budget limits, and records each request with user attribution.
+    source: { url: https://obot.ai/llm-gateway/, tier: official, title: Obot LLM Gateway, accessed: 2026-12-30, origin: agent, quote: "Route Claude, GPT, Gemini and your own models through one endpoint" }
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: secondary
+    note: Guardrails inspect prompts, model responses, and tool calls for secrets and personal data, then block, redact, or log what they find, using built-in checks or connected third-party services.
+    source: { url: https://obot.ai/guardrails/, tier: official, title: Obot Guardrails, accessed: 2026-12-30, origin: agent, quote: "Detect, block, redact, or log sensitive content across LLM requests, model responses, and MCP tool calls using built-in guardrails or your existing security tools." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

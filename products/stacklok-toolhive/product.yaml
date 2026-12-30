@@ -1,27 +1,44 @@
 schema_version: 2
 name: Stacklok ToolHive
-aliases: []
+aliases: [ToolHive, Stacklok Enterprise]
 url: https://stacklok.com/platform
 vendor:
   value: Stacklok
   source: { url: https://stacklok.com/toolhive, tier: official, title: Stacklok ToolHive MCP platform, accessed: 2026-06-13, origin: reviewed }
 description:
-  value: "Stacklok ToolHive: Enterprise MCP platform deployed in your private cloud that adds back-end authentication, authorization, network isolation, and encrypted secrets for MCP servers."
-  source: { url: https://stacklok.com/toolhive, tier: official, title: Stacklok ToolHive MCP platform, accessed: 2026-06-13, origin: reviewed }
+  value: "Stacklok ToolHive: Open source platform for running MCP servers with authentication and policy control, with a self-hosted enterprise edition that adds central audit visibility and an LLM gateway."
+  source: { url: https://docs.stacklok.com/enterprise/compare-editions, tier: official, title: ToolHive Community and Stacklok Enterprise comparison, accessed: 2026-12-30, origin: agent }
 deployment:
   value: [self-hosted]
   source: { url: https://stacklok.com/toolhive, tier: official, title: Stacklok ToolHive MCP platform, accessed: 2026-06-13, origin: reviewed }
 status:
   value: active
   source: { url: https://stacklok.com/toolhive, tier: official, title: Stacklok ToolHive MCP platform, accessed: 2026-06-13, origin: reviewed }
-last_reviewed: 2026-06-13
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-13
     summary: Added to the catalog from the Stacklok ToolHive documentation.
+  - date: 2026-12-30
+    summary: Updated the description and aliases, and added AI traffic, agent identity, and runtime AI data coverage for the enterprise edition.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
     note: Adds back-end authentication, authorization, network isolation, and token exchanges to MCP, lets admins permission and pre-configure servers, and manages secrets in an encrypted vault.
     source: { url: https://stacklok.com/toolhive, tier: official, title: Stacklok ToolHive MCP platform, accessed: 2026-06-13, origin: reviewed, quote: "an MCP platform also addresses back-end authentication, authorization, network isolation, token exchanges and other advanced features" }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: The enterprise edition includes a self-hosted gateway between AI clients and LLM providers that authenticates callers, limits which models each user or service account can call, enforces budgets, and records audit events.
+    source: { url: https://docs.stacklok.com/enterprise/ai-gateway, tier: official, title: Stacklok Enterprise AI Gateway documentation, accessed: 2026-12-30, origin: agent, quote: "It authenticates each caller, routes the request to the provider that serves the model, and applies identity, budget, data protection, and audit policies on the way through." }
+  - asset: ai-agent-identities
+    functions: [protect]
+    maturity: secondary
+    note: Role-based permissions decide which MCP servers and skills each person or agent can see, and agent actions are audited and can be tied to a responsible user or team.
+    source: { url: https://stacklok.com/solutions/registry/, tier: official, title: Stacklok MCP registry, accessed: 2026-12-30, origin: agent, quote: "Your curated registry has its own access controls, so you decide which MCP servers and skills each person or agent can see." }
+  - asset: runtime-ai-data
+    functions: [detect, protect]
+    maturity: secondary
+    note: The enterprise gateway scans prompts for injection attempts, payment data, and personal information, and denies requests by default when screening fails.
+    source: { url: https://docs.stacklok.com/enterprise/ai-gateway, tier: official, title: Stacklok Enterprise AI Gateway documentation, accessed: 2026-12-30, origin: agent, quote: "Screen requests for prompt injection, payment card data, and personally identifiable information (PII)." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

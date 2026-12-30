@@ -3,7 +3,7 @@ name: Securiti
 vendor:
   value: Securiti
   source: { url: https://securiti.ai/, tier: official, title: Securiti Data and AI security, accessed: 2026-06-09, origin: reviewed }
-aliases: [Securiti AI, Securiti Data Command Center]
+aliases: [Securiti AI, Securiti Data Command Center, Securiti DataAI Command Platform]
 url: https://securiti.ai/
 description:
   value: Data and AI security command center that discovers and classifies sensitive data across the enterprise and runs context-aware LLM firewalls over AI prompts, retrieval, and responses.
@@ -22,7 +22,7 @@ acquisition:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001, ISO 27701]
   source: { url: https://securiti.ai/security/, tier: official, title: Securiti Security and Compliance, accessed: 2026-06-13, origin: reviewed, quote: "Securiti is SOC2 Type II certified." }
-last_reviewed: 2026-07-16
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the Securiti documentation.
@@ -30,6 +30,8 @@ changelog:
     summary: Added verbatim source quotes to coverage and compliance citations.
   - date: 2026-07-16
     summary: Recorded the Veeam acquisition, announced 2025-10-21 and closed 2025-12-11.
+  - date: 2026-12-30
+    summary: Added AI model coverage and the DataAI Command Platform alias.
 matrix_coverage:
   - asset: training-data
     functions: [identify, protect]
@@ -41,4 +43,9 @@ matrix_coverage:
     maturity: secondary
     note: Context-aware LLM firewalls inspect prompts, retrieval, and responses to protect AI interactions.
     source: { url: https://securiti.ai/, tier: official, title: Securiti Data and AI security, accessed: 2026-07-04, origin: agent, quote: "Context-aware LLM Firewalls Protect AI interactions with intelligent retrieval, response, and prompt firewalls" }
+  - asset: ai-model
+    functions: [identify, govern]
+    maturity: secondary
+    note: Discovers and catalogs AI models across public clouds, private clouds, and SaaS, including shadow AI, then assesses them against the NIST AI RMF, the EU AI Act, and other regulations and generates compliance reports.
+    source: { url: https://securiti.ai/products/ai-security-governance/, tier: official, title: Securiti AI Security and Governance, accessed: 2026-12-30, origin: agent, quote: "Discover and catalog AI models in use across public clouds, private clouds, and SaaS applications." }
 primary_cell: { asset: training-data, function: protect }

@@ -20,12 +20,17 @@ acquisition:
   announced: 2026-01-26
   post_acquisition_status: standalone
   source: { url: https://www.globenewswire.com/news-release/2026/01/26/3225432/0/en/radware-acquires-pynt-to-strengthen-full-lifecycle-api-security.html, tier: official, title: Radware Acquires Pynt to Strengthen Full-Lifecycle API Security, accessed: 2026-07-16, origin: agent }
-last_reviewed: 2026-07-16
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://www.pynt.io/trust-center, tier: official, title: Pynt Trust Center, accessed: 2026-12-30, origin: agent, quote: "complies with world-class standards, including SOC 2 Type II" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-24
     summary: Added to the catalog from the Pynt documentation.
   - date: 2026-07-16
     summary: Recorded the Radware acquisition, announced as completed 2026-01-26.
+  - date: 2026-12-30
+    summary: Added a compliance attestation.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect]
