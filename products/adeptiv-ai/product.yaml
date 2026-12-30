@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://adeptiv.ai/pricing/, tier: official, title: Adeptiv AI pricing, accessed: 2026-12-29, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://adeptiv.ai/shadow-ai/, tier: official, title: "Adeptiv AI shadow AI page", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type II Certified" }
 last_reviewed: 2026-12-29
 changelog:
   - date: 2026-12-29
     summary: Added to the catalog from the Adeptiv AI product and pricing pages.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, detect]

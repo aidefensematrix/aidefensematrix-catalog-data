@@ -18,12 +18,17 @@ renamed_from:
   name: ActiveFence
   date: 2026-01-14
   source: { url: https://www.prnewswire.com/news-releases/the-secret-sauce-protecting-the-internet-is-now-securing-ai-activefence-is-now-alice-302660532.html, tier: official, title: ActiveFence is now Alice, accessed: 2026-07-03, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2, ISO 27001]
+  source: { url: https://alice.io/llm, tier: official, title: "Alice LLM guardrails page", accessed: 2026-12-30, origin: agent, quote: "Alice is certified to SOC 2 and ISO 27001." }
 last_reviewed: 2026-07-03
 changelog:
   - date: 2026-07-03
     summary: Added to the catalog from the Alice WonderSuite documentation; the company rebranded from ActiveFence on 2026-01-14.
   - date: 2026-12-15
     summary: Refreshed coverage sources and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]

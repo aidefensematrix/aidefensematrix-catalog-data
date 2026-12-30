@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://www.modelop.com, tier: official, title: "ModelOp", accessed: 2026-08-31, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://www.modelop.com/blog/modelop-is-joining-forces-with-the-coalition-for-health-ai-chai, tier: official, title: "ModelOp joins the Coalition for Health AI", accessed: 2026-12-30, origin: agent, quote: "backed by our SOC2 Type II certification" }
 last_reviewed: 2026-08-31
 changelog:
   - date: 2026-08-31
     summary: "Added to the catalog from the ModelOp product documentation."
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, protect, detect]

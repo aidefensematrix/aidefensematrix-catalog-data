@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://www.firetail.ai/, tier: official, title: FireTail homepage, accessed: 2026-06-24, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2, SOC 3]
+  source: { url: https://www.firetail.ai/blog/firetail-completes-hipaa-compliance-program-and-self-attestation, tier: official, title: "FireTail completes HIPAA compliance program and self-attestation", accessed: 2026-12-30, origin: agent, quote: "Our SOC 3 report is available on request. Our SOC 2 Type 2 report is available under NDA." }
 last_reviewed: 2026-06-24
 changelog:
   - date: 2026-06-24
     summary: Added to the catalog from the FireTail documentation.
   - date: 2026-11-02
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect]

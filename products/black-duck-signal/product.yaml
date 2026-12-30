@@ -13,12 +13,17 @@ deployment:
 status:
   value: active
   source: { url: https://news.blackduck.com/2026-03-23-Black-Duck-Signal-Sets-a-New-Standard-for-Securing-AI-Generated-Code, tier: official, title: Black Duck Signal general availability announcement, accessed: 2026-06-10, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2, SOC 3, ISO 27001, ISO 27017, TISAX]
+  source: { url: https://www.blackduck.com/company/legal/security-commitments.html, tier: official, title: "Security Commitments", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type 2 Covering security, availability, and confidentiality" }
 last_reviewed: 2026-06-10
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Black Duck documentation.
   - date: 2026-11-02
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-generated-code
     functions: [detect, protect]

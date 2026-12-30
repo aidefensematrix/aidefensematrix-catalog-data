@@ -14,10 +14,15 @@ deployment:
 status:
   value: active
   source: { url: https://docs.beyondtrust.com/bt-docs/docs/ai-agent-security, tier: official, title: BeyondTrust AI Agent Security documentation, accessed: 2026-10-31, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001, ISO 27017, ISO 27018, ISO 27701, PCI DSS, IRAP]
+  source: { url: https://trustportal.beyondtrust.com/, tier: official, title: "BeyondTrust Trust Portal", accessed: 2026-12-30, origin: agent, quote: "SOC 2 ISO/IEC 27001:2022 ISO/IEC 27001 SoA ISO/IEC 27017:2015 ISO/IEC 27018:2019 ISO/IEC 27701" }
 last_reviewed: 2026-10-31
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the BeyondTrust AI Agent Security documentation.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]

@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://accuknox.com/platform/ai-security, tier: official, title: AccuKnox AI Security platform page, accessed: 2026-09-23, origin: agent }
+compliance_attestations:
+  value: [SOC 2]
+  source: { url: https://help.accuknox.com/faqs/general/, tier: official, title: "AccuKnox FAQ", accessed: 2026-12-30, origin: agent, quote: "Certifications: Kubernetes Certified Service Provider, SOC 2, Cloud Native Computing Foundation Silver Member" }
 last_reviewed: 2026-09-23
 changelog:
   - date: 2026-09-23
     summary: Added at the request of a contributor affiliated with AccuKnox, from the AccuKnox product pages and help documentation.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-workload-platforms
     functions: [identify, protect, detect, respond]

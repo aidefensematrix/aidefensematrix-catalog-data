@@ -14,6 +14,9 @@ deployment:
 status:
   value: active
   source: { url: https://www.realmlabs.ai/resources/realm-labs-rsac-innovation-sandbox-finalist, tier: official, title: Realm Labs RSAC Innovation Sandbox finalist announcement, accessed: 2026-06-10, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2]
+  source: { url: https://www.realmlabs.ai/resources, tier: official, title: "Realm Labs resources", accessed: 2026-12-30, origin: agent, quote: "Yes. Realm Labs is SOC 2 certified." }
 last_reviewed: 2026-06-10
 changelog:
   - date: 2026-06-10
@@ -24,6 +27,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-09-22
     summary: "Updated a coverage note against the current vendor page."
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-model
     functions: [detect]

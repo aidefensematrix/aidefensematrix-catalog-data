@@ -14,10 +14,15 @@ deployment:
 status:
   value: active
   source: { url: https://www.sysdig.com/press-releases/sysdig-launches-sysdig-ai-defense-bringing-runtime-security-to-every-action-ai-agents-take, tier: official, title: "Sysdig: Sysdig Launches Sysdig AI Defense", accessed: 2026-11-24, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001, ISO 27701]
+  source: { url: https://www.sysdig.com/legal/customerdpa, tier: official, title: "Sysdig Customer Data Processing Addendum", accessed: 2026-12-30, origin: agent, quote: "in accordance with SOC2 Type 2, and ISO 27001 and 27701 certification requirements" }
 last_reviewed: 2026-11-24
 changelog:
   - date: 2026-11-24
     summary: Added to the catalog from the Sysdig AI Defense documentation.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, protect, detect, respond]

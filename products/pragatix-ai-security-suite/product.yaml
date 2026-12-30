@@ -14,6 +14,9 @@ deployment:
 status:
   value: active
   source: { url: https://agatsoftware.com/ai-security-suite/, tier: official, title: Pragatix AI Security Suite, accessed: 2026-08-20, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://agatsoftware.com/legal/privacy-policy/, tier: official, title: "Privacy Policy", accessed: 2026-12-30, origin: agent, quote: "AGAT Software Development LTD has SOC 2 Type II security certification." }
 last_reviewed: 2026-10-03
 changelog:
   - date: 2026-08-20
@@ -26,6 +29,8 @@ changelog:
     summary: Refreshed two source quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [identify, protect, detect]
