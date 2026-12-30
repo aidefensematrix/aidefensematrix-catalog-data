@@ -19,16 +19,21 @@ acquisition:
   announced: 2026-01-14
   post_acquisition_status: standalone
   source: { url: https://usercentrics.com/press/usercentrics-acquires-mcp-manager/, tier: official, title: Usercentrics acquires MCP Manager, accessed: 2026-07-15, origin: agent }
-last_reviewed: 2026-07-15
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001, ISO 27701, TISAX, HIPAA]
+  source: { url: https://docs.mcpmanager.ai/enterprise/security-and-compliance, tier: official, title: MCP Manager security and compliance documentation, accessed: 2026-12-30, origin: agent, quote: "ISO 27001:2022 & ISO 27701:2019 certificates" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-15
     summary: Added to the catalog from the MCP Manager documentation.
+  - date: 2026-12-30
+    summary: Added MCP server inventory coverage and compliance attestations, and updated the source for the orchestration tools row.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect]
+    functions: [identify, protect, detect]
     maturity: primary
-    note: Governed gateway sits between AI clients and MCP servers, deciding which servers and tools each caller may reach, running configurable rules on every request, and writing an audit-log entry at each hop.
-    source: { url: https://docs.mcpmanager.ai/, tier: official, title: MCP Manager documentation introduction, accessed: 2026-07-15, origin: agent, quote: "Governance happens synchronously, in the path of every call." }
+    note: An internal registry lists the MCP servers an organization has added. The gateway decides which servers and tools each caller may reach, runs configurable rules on every request, blocks changed tool definitions until an admin approves them, and logs each hop.
+    source: { url: https://mcpmanager.ai/solutions/deployment/, tier: official, title: MCP Manager registry and server deployment page, accessed: 2026-12-30, origin: agent, quote: "If a server updates its tool definitions after that, the gateway flags the change and blocks the updated tools until you review and re-approve them." }
   - asset: ai-agent-identities
     functions: [protect]
     maturity: secondary

@@ -15,23 +15,35 @@ status:
   value: active
   source: { url: https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-365-e7-and-agent-365-are-now-generally-available/4516295, tier: official, title: Microsoft 365 E7 and Agent 365 general availability announcement, accessed: 2026-06-10, origin: reviewed }
 compliance_attestations:
-  value: [SOC 2 Type 2, ISO 27001, ISO 27017, ISO 27018, ISO 27701]
-  source: { url: https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-soc-2, tier: official, title: Microsoft Azure SOC 2 compliance offering, accessed: 2026-06-13, origin: reviewed, quote: "see the Azure SOC 2 Type 2 attestation report or Cloud services in audit scope" }
-last_reviewed: 2026-06-10
+  value: [SOC 2, ISO 27001, ISO 27017, ISO 27018, ISO 27701]
+  source: { url: https://learn.microsoft.com/en-us/compliance/regulatory/offering-home, tier: official, title: Microsoft compliance offerings, accessed: 2026-12-30, origin: agent, quote: "ISO 27017 ISO 27018 ISO 27701" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Microsoft documentation.
   - date: 2026-06-13
     summary: Refined primary function.
+  - date: 2026-12-30
+    summary: Added agent inventory, runtime AI data, and AI traffic coverage, and updated sources for the coverage rows and compliance attestations.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect]
     maturity: primary
     note: Visibility into all agent identities, including shadow agents; Entra Agent ID extends conditional access and identity protection from users to agents, ensuring agents have responsible sponsors and that access does not persist longer than needed.
-    source: { url: https://learn.microsoft.com/en-us/security/security-for-ai/agent-365-security, tier: official, title: Microsoft Learn on securing AI agents with Agent 365, accessed: 2026-06-10, origin: reviewed, quote: "Identify and remediate agent misconfigurations and exposure risks." }
+    source: { url: https://learn.microsoft.com/en-us/security/security-for-ai/agent-365-security, tier: official, title: Microsoft Learn on securing AI agents with Agent 365, accessed: 2026-12-30, origin: agent, quote: "Get the complete view of all agents in your organization, including agents with an Entra Agent ID, agents you register yourself, and shadow agents." }
   - asset: ai-coding-orchestration-tools
-    functions: [detect, protect]
+    functions: [identify, detect, protect]
     maturity: secondary
-    note: Microsoft Defender provides agent security posture management to find misconfigurations, detects suspicious agent activity, blocks malicious tool invocations in real time, and collects agent observability logs for threat hunting.
-    source: { url: https://learn.microsoft.com/en-us/security/security-for-ai/agent-365-security, tier: official, title: Microsoft Learn on securing AI agents with Agent 365, accessed: 2026-06-10, origin: reviewed, quote: "Secure Access Service Edge (SASE) - Monitor and block malicious and non-compliant network traffic from agents running on user devices, including Copilot Studio agents." }
+    note: A registry inventories registered and shadow agents. Microsoft Defender finds agent misconfigurations, detects suspicious agent activity, blocks malicious tool invocations in real time, and collects agent logs for threat hunting.
+    source: { url: https://learn.microsoft.com/en-us/security/security-for-ai/agent-365-security, tier: official, title: Microsoft Learn on securing AI agents with Agent 365, accessed: 2026-12-30, origin: agent, quote: "Detect suspicious agent activity, receive alerts, and block malicious tool invocations in real-time." }
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: secondary
+    note: Microsoft Purview controls apply data loss prevention to the content agents access and share, audit agent interactions, and flag risky activity and policy violations.
+    source: { url: https://learn.microsoft.com/en-us/security/security-for-ai/agent-365-security, tier: official, title: Microsoft Learn on securing AI agents with Agent 365, accessed: 2026-12-30, origin: agent, quote: "Block agents from accessing and sharing sensitive content based on data security labels and policies." }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: Network controls monitor traffic from agents on user devices and block malicious or noncompliant connections.
+    source: { url: https://learn.microsoft.com/en-us/security/security-for-ai/agent-365-security, tier: official, title: Microsoft Learn on securing AI agents with Agent 365, accessed: 2026-12-30, origin: agent, quote: "Monitor and block malicious and non-compliant network traffic from agents running on user devices." }
 primary_cell: { asset: ai-agent-identities, function: identify }

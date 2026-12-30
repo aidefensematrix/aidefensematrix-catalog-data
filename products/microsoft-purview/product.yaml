@@ -6,8 +6,8 @@ vendor:
 aliases: [Purview, Microsoft Purview DSPM for AI]
 url: https://www.microsoft.com/en-us/security/business/microsoft-purview
 description:
-  value: Data security posture management for AI in Microsoft Purview that discovers sensitive data in AI prompts and responses, enforces data-loss policies on generative AI use, and flags risky AI activity.
-  source: { url: https://learn.microsoft.com/en-us/purview/ai-microsoft-purview, tier: official, title: Microsoft Purview data security for AI, accessed: 2026-06-09, origin: reviewed }
+  value: "Microsoft Purview: Data security suite that inventories AI apps and agents, finds sensitive data in prompts and responses, blocks risky sharing with AI sites, and flags unsafe AI use."
+  source: { url: https://learn.microsoft.com/en-us/purview/ai-microsoft-purview, tier: official, title: Microsoft Purview data security for AI, accessed: 2026-12-30, origin: agent }
 deployment:
   value: [saas]
   source: { url: https://learn.microsoft.com/en-us/purview/ai-microsoft-purview, tier: official, title: Microsoft Purview data security for AI, accessed: 2026-06-09, origin: reviewed }
@@ -15,23 +15,30 @@ status:
   value: active
   source: { url: https://learn.microsoft.com/en-us/purview/ai-microsoft-purview, tier: official, title: Microsoft Purview data security for AI, accessed: 2026-06-09, origin: reviewed }
 compliance_attestations:
-  value: [SOC 2 Type 2, ISO 27001, ISO 27017, ISO 27018, ISO 27701]
-  source: { url: https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-soc-2, tier: official, title: Microsoft Azure SOC 2 compliance offering, accessed: 2026-06-13, origin: reviewed, quote: "see the Azure SOC 2 Type 2 attestation report or Cloud services in audit scope" }
-last_reviewed: 2026-06-09
+  value: [SOC 2, ISO 27001, ISO 27017, ISO 27018, ISO 27701]
+  source: { url: https://learn.microsoft.com/en-us/compliance/regulatory/offering-home, tier: official, title: Microsoft compliance offerings, accessed: 2026-12-30, origin: agent, quote: "ISO 27017 ISO 27018 ISO 27701" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Microsoft Purview documentation.
   - date: 2026-06-10
     summary: Updated the official product URL after Microsoft retired the prior page path.
+  - date: 2026-12-30
+    summary: Updated the description for the current Data Security Posture Management release, added AI app and AI agent inventory coverage, moved oversharing assessments to the runtime AI data row, and updated compliance sources.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [identify, protect, detect]
     maturity: primary
-    note: Discovers sensitive data in AI prompts and responses, applies data-loss-prevention policies that warn or block sensitive content sent to generative AI apps, and detects risky AI interactions.
-    source: { url: https://learn.microsoft.com/en-us/purview/ai-microsoft-purview, tier: official, title: Microsoft Purview data security for AI, accessed: 2026-06-09, origin: reviewed, quote: "The solution helps identify and remediate inappropriate communications, such as sharing sensitive information, harassment, threats, and adult content." }
-  - asset: training-data
-    functions: [identify, protect]
+    note: Finds sensitive data in AI prompts and responses, assesses oversharing of organizational content that generative AI apps can surface, applies data loss policies that warn or block sharing with AI sites, and detects risky AI interactions.
+    source: { url: https://learn.microsoft.com/en-us/purview/ai-microsoft-purview, tier: official, title: Microsoft Purview data security for AI, accessed: 2026-12-30, origin: agent, quote: "Windows computers that are onboarded to Microsoft Purview can be configured for Endpoint data loss prevention (DLP) policies that warn or block users from sharing sensitive information with third-party generative AI sites that are accessed via a browser." }
+  - asset: ai-traffic
+    functions: [identify]
     maturity: secondary
-    note: Data risk assessments find and help remediate oversharing of the sensitive organizational content that generative AI apps can surface.
-    source: { url: https://learn.microsoft.com/en-us/purview/dspm-for-ai, tier: official, title: Microsoft Purview DSPM for AI, accessed: 2026-06-09, origin: reviewed, quote: "This scan identifies items as potentially overshared if they have a sharing link for external or anonymous users, and also shows any applied sensitivity label and the owner of each item." }
+    note: A dashboard shows the AI apps used across the organization, including third-party AI sites detected through browser activity.
+    source: { url: https://learn.microsoft.com/en-us/purview/data-security-posture-management-learn-about, tier: official, title: Microsoft Purview Data Security Posture Management overview, accessed: 2026-12-30, origin: agent, quote: "To view a dashboard of AI apps and their agents that have been used across your organization" }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, detect]
+    maturity: secondary
+    note: The AI observability page inventories cloud and local AI agents and shows which are high risk or have sensitive interactions, tracking oversharing, exfiltration, and unusual access patterns.
+    source: { url: https://learn.microsoft.com/en-us/purview/data-security-posture-management-learn-about, tier: official, title: Microsoft Purview Data Security Posture Management overview, accessed: 2026-12-30, origin: agent, quote: "An inventory of AI agents, including cloud agents and local agents, with activity in the last 30 days." }
 primary_cell: { asset: runtime-ai-data, function: protect }

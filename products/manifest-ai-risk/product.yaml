@@ -9,21 +9,26 @@ description:
   value: "Manifest AI Risk: AI bill-of-materials platform that discovers models and datasets across the enterprise, tracks their provenance, and continuously monitors them for vulnerabilities."
   source: { url: https://www.manifestcyber.com/aibom, tier: official, title: Manifest AI Bill of Materials, accessed: 2026-06-13, origin: reviewed }
 deployment:
-  value: [saas]
-  source: { url: https://www.manifestcyber.com/aibom, tier: official, title: Manifest AI Bill of Materials, accessed: 2026-06-13, origin: reviewed }
+  value: [saas, self-hosted]
+  source: { url: https://docs.manifestcyber.com/docs/self-hosted-deployments, tier: official, title: Manifest self-hosted deployments documentation, accessed: 2026-12-30, origin: agent }
 status:
   value: active
   source: { url: https://www.manifestcyber.com/aibom, tier: official, title: Manifest AI Bill of Materials, accessed: 2026-06-13, origin: reviewed }
-last_reviewed: 2026-06-13
+compliance_attestations:
+  value: [FedRAMP High]
+  source: { url: https://www.manifestcyber.com/security, tier: official, title: Security at Manifest Cyber, accessed: 2026-12-30, origin: agent, quote: "FedRAMP ® High Authorization" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-13
     summary: Added to the catalog from the Manifest AI Bill of Materials documentation.
+  - date: 2026-12-30
+    summary: Added self-hosted deployment, the FedRAMP High authorization, and govern coverage for AI model selection policies.
 matrix_coverage:
   - asset: ai-model
-    functions: [identify, detect]
+    functions: [identify, detect, govern]
     maturity: primary
-    note: Discovers and inventories models and dependencies with provenance, including shadow AI, and continuously monitors them for vulnerabilities.
-    source: { url: https://www.manifestcyber.com/aibom, tier: official, title: Manifest AI Bill of Materials, accessed: 2026-06-13, origin: reviewed, quote: "Discover AI assets across the enterprise, including shadow AI." }
+    note: Discovers and inventories models and dependencies with provenance, including shadow AI, and monitors them for risk. Administrators author model selection policies covering model age, country of origin, training data disclosure, and license, and components that break them are flagged.
+    source: { url: https://www.manifestcyber.com/ai-risk, tier: official, title: Manifest AI Risk product page, accessed: 2026-12-30, origin: agent, quote: "Track every AI model, whether approved, in development, or under review, in a centralized dashboard." }
   - asset: training-data
     functions: [identify]
     maturity: secondary

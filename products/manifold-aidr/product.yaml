@@ -15,18 +15,20 @@ status:
   value: active
   source: { url: https://www.manifold.security/blog/agent-consent-enforcement, tier: official, title: Ask policy response for AI coding agents, accessed: 2026-10-03, origin: agent }
 compliance_attestations:
-  value: [SOC 2 Type 2]
-  source: { url: https://trust.manifold.security/, tier: official, title: Manifold Security Trust Center, accessed: 2026-10-03, origin: agent, quote: "Manifold SOC 2 Type II" }
+  value: [SOC 2 Type 2, ISO 27001]
+  source: { url: https://trust.manifold.security/, tier: official, title: Manifold Security Trust Center, accessed: 2026-12-30, origin: agent, quote: "Manifold SOC 2 Type II" }
 last_reviewed: 2026-11-23
 changelog:
   - date: 2026-10-03
     summary: Added to the catalog from the Manifold Security product pages.
   - date: 2026-11-23
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added Protect to the AI Coding and Orchestration Tools coverage and added the ISO 27001 attestation.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [identify, detect, respond]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: Inventories the coding agents running on endpoints along with the MCP servers, tools, and skills they use, detects active agent threats in real time, and supports remediating, quarantining, or terminating them.
-    source: { url: https://www.manifold.security/, tier: official, title: Manifold homepage, accessed: 2026-11-23, origin: agent, quote: "Enforce policies on every agent action, detect violations, and respond in proportion to the risk." }
+    note: Inventories the coding agents running on endpoints along with the MCP servers, tools, and skills they use, detects active agent threats in real time, and applies policies that alert, ask the user, or block an action or session.
+    source: { url: https://www.manifold.security/, tier: official, title: Manifold homepage, accessed: 2026-12-30, origin: agent, quote: "Enforce policies on every agent action, detect violations, and respond in proportion to the risk." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: detect }
