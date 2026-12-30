@@ -17,16 +17,18 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://arcjet.com/, tier: official, title: Arcjet homepage, accessed: 2026-10-31, origin: agent, quote: "SOC 2 Type II, unqualified opinion." }
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-29
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Arcjet website, documentation, and blog.
+  - date: 2026-12-29
+    summary: Refreshed source quotes against the current vendor pages.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: primary
     note: SDK guard calls placed before a model or tool call detect prompt injection in user input and tool output and detect or redact personal data before it enters model context or leaves in a tool call, returning a decision the code acts on.
-    source: { url: https://arcjet.com/, tier: official, title: Arcjet homepage, accessed: 2026-10-31, origin: agent, quote: "Catch hostile instructions in user input, API responses, and tool output, before either reaches the model." }
+    source: { url: https://arcjet.com/, tier: official, title: Arcjet homepage, accessed: 2026-12-29, origin: agent, quote: "Catch hostile instructions in user input, API responses, and tool output, before they reach the model." }
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
