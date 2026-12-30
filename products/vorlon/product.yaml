@@ -5,8 +5,8 @@ vendor:
   source: { url: https://vorlon.io/, tier: official, title: Vorlon agentic ecosystem security platform, accessed: 2026-06-10, origin: reviewed }
 url: https://vorlon.io/
 description:
-  value: "Vorlon: AI Agent Flight Recorder and Action Center capture a cross-application forensic audit trail of agent actions, surface behavioral anomaly findings, and route coordinated response."
-  source: { url: https://vorlon.io/ai-security/ai-agent-flight-recorder-action-center/, tier: official, title: Vorlon AI Agent Flight Recorder and Action Center announcement, accessed: 2026-06-10, origin: reviewed }
+  value: "Vorlon: Monitors AI agents and the SaaS apps they connect to, records each agent action for forensics, blocks risky transactions or masks data in transit, and routes findings for remediation."
+  source: { url: https://vorlon.io/platform, tier: official, title: Vorlon platform overview, accessed: 2026-12-30, origin: agent }
 deployment:
   value: [saas]
   source: { url: https://vorlon.io/, tier: official, title: Vorlon agentic ecosystem security platform, accessed: 2026-06-10, origin: reviewed }
@@ -16,21 +16,37 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://vorlon.io/trust, tier: official, title: Vorlon Trust, accessed: 2026-06-13, origin: reviewed, quote: "If you require a copy of our SOC 2 Type II audit report, please fill out the request form." }
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Vorlon documentation.
   - date: 2026-07-04
     summary: Added verbatim source quotes to coverage and compliance citations.
+  - date: 2026-12-30
+    summary: Updated the description to cover inline blocking and data masking.
+  - date: 2026-12-30
+    summary: Added identify and protect to the AI agent identities row and protect to the runtime AI data row.
+  - date: 2026-12-30
+    summary: Added coverage rows for AI coding and orchestration tools and for AI traffic.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [detect, respond]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: The Flight Recorder stitches each agent action across connected apps into a queryable forensic record; the Action Center flags behavioral anomalies against agent usage patterns, routes findings to owners, and tracks remediation through SIEM, SOAR, and ITSM workflows.
-    source: { url: https://vorlon.io/ai-security/ai-agent-flight-recorder-action-center/, tier: official, title: Vorlon AI Agent Flight Recorder and Action Center announcement, accessed: 2026-07-04, origin: agent, quote: "An immutable, query-able, forensically complete audit trail of every AI agent action across your entire agentic ecosystem." }
+    note: Inventories agents and other non-human identities, records and baselines what each agent does, blocks actions or limits agents to read-only access by policy, and lets teams revoke access or route findings through SIEM, SOAR, and ITSM.
+    source: { url: https://vorlon.io/platform, tier: official, title: Vorlon platform overview, accessed: 2026-12-30, origin: agent, quote: "Monitor every AI agent action, detect integration layer threats, and secure the data between agents and enterprise systems in real time." }
   - asset: runtime-ai-data
-    functions: [detect]
+    functions: [protect, detect]
     maturity: secondary
-    note: Monitors data-in-motion between AI agents, SaaS apps, and integrations, detecting anomalous access to sensitive data using data-layer context.
-    source: { url: https://vorlon.io/, tier: official, title: Vorlon agentic ecosystem security platform, accessed: 2026-06-10, origin: reviewed, quote: "AI Agentic Runtime Security Block threats, mask sensitive data in transit, and restrict agent access in real time." }
+    note: Classifies sensitive data moving between AI agents, SaaS apps, and integrations, flags anomalous access to it, and masks sensitive fields in transit.
+    source: { url: https://vorlon.io/, tier: official, title: Vorlon agentic ecosystem security platform, accessed: 2026-12-30, origin: agent, quote: "Block threats, mask sensitive data in transit, and restrict agent access before transactions complete." }
+  - asset: ai-coding-orchestration-tools
+    functions: [protect, detect]
+    maturity: secondary
+    note: Inspects the MCP tool calls agents make, logs each one, and stops calls that violate policy before they run.
+    source: { url: https://vorlon.io/ai-agent-runtime-security, tier: official, title: Vorlon AI Agent Runtime Security, accessed: 2026-12-30, origin: agent, quote: "Guardian monitors every MCP tool call in real time, classifying sensitive data at the MCP layer without content inspection." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: Discovers shadow AI tools and integrations that connect to enterprise SaaS apps and data.
+    source: { url: https://vorlon.io/platform, tier: official, title: Vorlon platform overview, accessed: 2026-12-30, origin: agent, quote: "Discovery of shadow AI tools, SaaS apps, and integrations" }
 primary_cell: { asset: ai-agent-identities, function: detect }

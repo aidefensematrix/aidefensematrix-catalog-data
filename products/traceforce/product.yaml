@@ -14,7 +14,7 @@ deployment:
 status:
   value: active
   source: { url: https://traceforce.ai/, tier: official, title: TraceForce, accessed: 2026-06-09, origin: reviewed }
-last_reviewed: 2026-06-09
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the Traceforce documentation.
@@ -34,6 +34,8 @@ changelog:
     summary: Refreshed the compliance attestation citation to the vendor legal and compliance page.
   - date: 2026-10-05
     summary: Removed the compliance attestations block.
+  - date: 2026-12-30
+    summary: Added an AI traffic coverage row for discovery of the AI apps employees use.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, detect, protect, respond]
@@ -45,4 +47,9 @@ matrix_coverage:
     maturity: secondary
     note: On-device policy rules inspect what employees send to AI apps and warn on or block an unsafe transfer, such as pasting a customer list into a chatbot, before it leaves the device.
     source: { url: "https://www.ycombinator.com/launches/RxE-traceforce-catch-risky-agent-actions-your-security-gateway-will-never-spot", tier: official, title: Traceforce launch post (Y Combinator), accessed: 2026-07-28, origin: agent, quote: "Real-time controls: warn and block unsafe actions (like uploading a client list to a chatbot) before they happen." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: Inventories the AI apps employees use on managed devices, covering desktop applications and AI used in the browser.
+    source: { url: https://traceforce.ai/, tier: official, title: Traceforce, accessed: 2026-12-30, origin: agent, quote: "Traceforce gives the entire inventory of what AI apps and MCPs each employee is using in under 30 min" }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

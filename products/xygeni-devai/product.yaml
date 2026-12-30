@@ -9,15 +9,20 @@ description:
   value: "Xygeni DevAI: In-IDE agentic AppSec copilot that scans AI-generated and human-written code in real time for vulnerabilities, secrets, and unsafe APIs, and delivers automated fixes."
   source: { url: https://xygeni.io/dev-ai/, tier: official, title: Xygeni DevAI, accessed: 2026-06-13, origin: reviewed }
 deployment:
-  value: [saas]
-  source: { url: https://xygeni.io/dev-ai/, tier: official, title: Xygeni DevAI, accessed: 2026-06-13, origin: reviewed }
+  value: [saas, self-hosted]
+  source: { url: https://xygeni.io/ide-plugins/, tier: official, title: Xygeni IDE Plugins, accessed: 2026-12-30, origin: agent }
 status:
   value: active
   source: { url: https://xygeni.io/dev-ai/, tier: official, title: Xygeni DevAI, accessed: 2026-06-13, origin: reviewed }
-last_reviewed: 2026-06-13
+compliance_attestations:
+  value: [ISO 27001]
+  source: { url: https://xygeni.io/security/, tier: official, title: Xygeni security and compliance, accessed: 2026-12-30, origin: agent, quote: "information security management system is certified to ISO 27001" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-13
     summary: Added to the catalog from the Xygeni DevAI documentation.
+  - date: 2026-12-30
+    summary: Added self-hosted deployment and the ISO 27001 attestation from the vendor pages.
 matrix_coverage:
   - asset: ai-generated-code
     functions: [protect, detect]

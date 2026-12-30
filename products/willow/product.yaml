@@ -6,21 +6,27 @@ vendor:
   value: Willow
   source: { url: https://withwillow.ai/, tier: official, title: Willow, accessed: 2026-06-14, origin: reviewed }
 description:
-  value: "Willow: Identity and access layer for AI agents that discovers every agent, tool, and MCP server, issues each a governed scoped credential tied to a real user, and logs and contains their activity."
-  source: { url: https://withwillow.ai/, tier: official, title: Willow, accessed: 2026-06-14, origin: reviewed }
+  value: "Willow: Identity and access layer for AI agents that discovers agents and MCP servers, ties each agent to a real user, and filters, blocks, and logs tool and model calls through its gateways."
+  source: { url: https://withwillow.ai/, tier: official, title: Willow, accessed: 2026-12-30, origin: agent }
 deployment:
-  value: [saas, self-hosted]
-  source: { url: https://withwillow.ai/blog/meet-willow-formerly-webrix, tier: official, title: Meet Willow (Formerly Webrix), accessed: 2026-06-14, origin: reviewed }
+  value: [saas, self-hosted, hybrid]
+  source: { url: https://withwillow.ai/, tier: official, title: Willow, accessed: 2026-12-30, origin: agent }
 status:
   value: active
   source: { url: https://withwillow.ai/, tier: official, title: Willow, accessed: 2026-06-14, origin: reviewed }
 compliance_attestations:
-  value: [SOC 2]
-  source: { url: https://withwillow.ai/blog/meet-willow-formerly-webrix, tier: official, title: Meet Willow (Formerly Webrix), accessed: 2026-06-14, origin: reviewed, quote: "SSO with Okta and Azure AD. RBAC. SCIM. SOC 2." }
-last_reviewed: 2026-06-14
+  value: [SOC 2 Type 2]
+  source: { url: https://withwillow.ai/platform/governance-compliance, tier: official, title: Willow Governance and Compliance, accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type II certified" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-14
     summary: Added to the catalog from the Willow documentation (formerly Webrix).
+  - date: 2026-12-30
+    summary: Updated the description to cover the tool and model gateways.
+  - date: 2026-12-30
+    summary: Added hybrid deployment and recorded the SOC 2 attestation as Type 2.
+  - date: 2026-12-30
+    summary: Added coverage rows for runtime AI data and AI traffic and extended the AI coding and orchestration tools row.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
@@ -28,8 +34,18 @@ matrix_coverage:
     note: Discovers every AI agent, tool, and MCP server including unapproved ones, issues each agent a governed scoped credential tied to a real user with role-based least-privilege, and logs and contains agent activity with an org-wide kill switch.
     source: { url: https://withwillow.ai/platform/identity-access, tier: official, title: Willow Identity and Access, accessed: 2026-06-14, origin: reviewed, quote: "Each agent receives a governed credential, scoped, time-bound, tied to a real user. Provision, suspend, and audit agents individually." }
   - asset: ai-coding-orchestration-tools
-    functions: [protect]
+    functions: [identify, protect, detect]
     maturity: secondary
-    note: Provides a governed MCP gateway that brokers a single approved connection between agents and the tools they use.
-    source: { url: https://withwillow.ai/, tier: official, title: Willow, accessed: 2026-06-14, origin: reviewed, quote: "One governed connection to any tool." }
+    note: Finds MCP servers, skills, and AI coding tools installed on employee devices, limits which MCP servers and tools each agent can reach, and scans and logs every tool call that passes through its MCP gateway.
+    source: { url: https://withwillow.ai/platform/mcp-gateway, tier: official, title: Willow MCP Gateway, accessed: 2026-12-30, origin: agent, quote: "Group membership decides which servers and tools this user and agent can see." }
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: secondary
+    note: Scans prompts for personal data, secrets, and prompt injection, then blocks, warns, redacts, or asks for approval, and masks sensitive data in responses.
+    source: { url: https://withwillow.ai/platform/ai-gateway, tier: official, title: Willow AI Gateway, accessed: 2026-12-30, origin: agent, quote: "Request guards scan the prompt for PII, secrets and prompt injection before it leaves your boundary." }
+  - asset: ai-traffic
+    functions: [identify, protect, detect]
+    maturity: secondary
+    note: Routes model calls through one endpoint that sets model access and spending limits by user group, logs each call, and shows which agents on managed devices bypass it.
+    source: { url: https://withwillow.ai/platform/ai-gateway, tier: official, title: Willow AI Gateway, accessed: 2026-12-30, origin: agent, quote: "Group membership decides which models and providers this person or agent can use, and how much they can spend." }
 primary_cell: { asset: ai-agent-identities, function: protect }
