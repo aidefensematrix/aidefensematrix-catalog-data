@@ -27,12 +27,14 @@ changelog:
     summary: Refreshed a coverage source and quote against the current vendor page and added the Cequence Agentic AI Security name as an alias.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-traffic
     functions: [protect, detect]
     maturity: primary
-    note: Enforces authorization policy inline on every agent tool call for the full session and provides real-time visibility into AI-API traffic with full audit logging.
-    source: { url: https://www.cequence.ai/products/ai-gateway/, tier: official, title: Cequence AI Gateway, accessed: 2026-10-26, origin: agent, quote: "The gateway enforces policy inline, for the full session, on every tool call." }
+    note: "Enforces authorization policy inline on every agent tool call for the full session. Detects prompt injection, sensitive data, and off-task agent behavior in AI traffic, and exports findings and audit logs to a SIEM."
+    source: { url: https://www.cequence.ai/products/ai-gateway/, tier: official, title: Cequence AI Gateway, accessed: 2026-12-30, origin: agent, quote: "The gateway enforces policy inline, for the full session, on every tool call." }
   - asset: ai-agent-identities
     functions: [protect]
     maturity: secondary

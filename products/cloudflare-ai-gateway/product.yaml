@@ -22,12 +22,14 @@ changelog:
     summary: Enriched from the Cloudflare AI Gateway documentation.
   - date: 2026-11-23
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-traffic
     functions: [identify, protect, detect]
     maturity: primary
-    note: Proxies AI traffic with guardrails, rate limiting, and usage analytics for visibility and control.
-    source: { url: https://developers.cloudflare.com/ai-gateway/, tier: official, title: Cloudflare AI Gateway overview, accessed: 2026-06-09, origin: reviewed, quote: "Observe and control your AI applications." }
+    note: "Proxies AI traffic with guardrails, rate limiting, and usage analytics for visibility and control. User Insights builds a baseline for each user and flags sessions that fall outside it."
+    source: { url: https://developers.cloudflare.com/ai-gateway/, tier: official, title: Cloudflare AI Gateway overview, accessed: 2026-12-30, origin: agent, quote: "Observe and control your AI applications." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

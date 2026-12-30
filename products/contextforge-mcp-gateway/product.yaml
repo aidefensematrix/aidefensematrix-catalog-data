@@ -22,11 +22,13 @@ changelog:
     summary: Refined matrix coverage.
   - date: 2026-12-30
     summary: Added identify and detect coverage for AI coding and orchestration tools, and an alias.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
-    note: Registers MCP servers, A2A agents, and REST or gRPC tools in one registry, fronts them with an authenticated endpoint that applies JWT and OAuth controls, role-based access, and rate limits, and traces tool, prompt, and resource calls through OpenTelemetry.
+    note: "Registers MCP servers, A2A agents, and REST or gRPC tools in one registry and fronts them with an authenticated endpoint that applies JWT and OAuth controls, role-based access, and rate limits. Optional plugins detect secrets, personal data, and unsafe code in tool inputs and outputs."
     source: { url: https://github.com/IBM/mcp-context-forge, tier: official, title: ContextForge MCP Gateway repository, accessed: 2026-12-30, origin: agent, quote: "An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management." }
   - asset: runtime-ai-data
     functions: [protect, detect]

@@ -28,12 +28,14 @@ changelog:
     summary: Refreshed source citations.
   - date: 2026-11-23
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
-    note: Runs MCP servers in isolated Kubernetes containers with audit trails, applies deterministic guardrails against data exfiltration and prompt injection, and inventories approved servers in a private registry.
-    source: { url: https://archestra.ai/, tier: official, title: Archestra homepage, accessed: 2026-11-23, origin: agent, quote: "Archestra puts self-hosted, in-house and third-party MCP servers behind a single gateway" }
+    note: "Runs MCP servers in isolated Kubernetes containers with audit trails, applies deterministic guardrails against data exfiltration and prompt injection, and inventories approved servers in a private registry. Dashboards show how often agents are blocked and let teams investigate individual sessions."
+    source: { url: https://archestra.ai/, tier: official, title: Archestra homepage, accessed: 2026-12-30, origin: agent, quote: "Archestra puts self-hosted, in-house and third-party MCP servers behind a single gateway" }
   - asset: ai-agent-identities
     functions: [protect]
     maturity: secondary

@@ -21,12 +21,14 @@ last_reviewed: 2026-10-31
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Amazon Web Services documentation and announcements.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [protect]
+    functions: [protect, detect]
     maturity: primary
-    note: Policy engines attached to AgentCore Gateways intercept agent-to-tool traffic and permit or forbid each call against deterministic Cedar or Dogwood policies, including session-aware temporal rules and Bedrock Guardrails scores, with every decision logged to CloudWatch.
-    source: { url: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy.html, tier: official, title: Policy in Amazon Bedrock AgentCore documentation, accessed: 2026-10-31, origin: agent, quote: "Policy in AgentCore intercepts all agent traffic through Amazon Bedrock AgentCore Gateways and evaluates each request against defined policies in the policy engine before allowing tool access." }
+    note: "Policy engines attached to AgentCore Gateways permit or forbid each agent-to-tool call against deterministic Cedar or Dogwood policies, with every decision logged to CloudWatch. Policies can call Bedrock Guardrails to detect prompt injection, harmful content, and sensitive data in gateway calls."
+    source: { url: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy.html, tier: official, title: Policy in Amazon Bedrock AgentCore documentation, accessed: 2026-12-30, origin: agent, quote: "Policy in AgentCore intercepts all agent traffic through Amazon Bedrock AgentCore Gateways and evaluates each request against defined policies in the policy engine before allowing tool access." }
   - asset: ai-agent-identities
     functions: [protect]
     maturity: secondary

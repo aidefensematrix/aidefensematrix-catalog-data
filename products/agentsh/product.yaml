@@ -18,12 +18,14 @@ last_reviewed: 2026-10-31
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the agentsh documentation, GitHub repository, and Canyon Road website.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]
     maturity: primary
-    note: Runs under an agent or harness and intercepts file I/O, network connections, process spawning, and signals, including subprocess trees. Applies YAML or JSON policy with allow, deny, approve, redirect, and soft-delete decisions and emits structured audit events and session reports.
-    source: { url: https://www.agentsh.org/docs/, tier: official, title: agentsh documentation, accessed: 2026-10-31, origin: agent, quote: "The agent never sees the enforcement; it simply cannot perform operations that policy does not permit." }
+    note: "Intercepts file I/O, network connections, process spawning, and signals from an agent or harness, and applies YAML or JSON policy with allow, deny, approve, redirect, and soft-delete decisions. Detects poisoned tool definitions and suspicious MCP call patterns, and lists findings in session reports."
+    source: { url: https://www.agentsh.org/docs/, tier: official, title: agentsh documentation, accessed: 2026-12-30, origin: agent, quote: "The agent never sees the enforcement; it simply cannot perform operations that policy does not permit." }
   - asset: ai-traffic
     functions: [protect, detect]
     maturity: secondary

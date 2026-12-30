@@ -18,6 +18,8 @@ last_reviewed: 2026-12-29
 changelog:
   - date: 2026-12-29
     summary: Added to the catalog from the Adeptiv AI product and pricing pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, detect]
@@ -25,10 +27,10 @@ matrix_coverage:
     note: Registers AI agents and use cases with their owners, maps each one to regulations and policy controls with audit evidence, and evaluates agents for prompt injection and behavioral drift.
     source: { url: https://adeptiv.ai/llm-agent-risks-evaluation/, tier: official, title: Adeptiv AI agent risk evaluation, accessed: 2026-12-29, origin: agent, quote: "Map agent deployments to 40+ global AI regulations. Generate audit-ready compliance reports with evidence trails linked directly to platform controls." }
   - asset: ai-traffic
-    functions: [identify, protect, respond]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: Gateway sits in the path of agent model and tool calls and allows, escalates, or denies each one by runtime rule, and can pause a model route mid-execution. Discovery covers unsanctioned AI tools and vendor AI across cloud, SaaS, and code repositories.
-    source: { url: https://adeptiv.ai/, tier: official, title: Adeptiv AI homepage, accessed: 2026-12-29, origin: agent, quote: "The gateway intercepts model and tool calls to allow, escalate or deny them through runtime rules." }
+    note: "Gateway in the path of agent model and tool calls allows, escalates, or denies each one by runtime rule, detects injected instructions, and can pause a model route mid-execution. Monitoring raises alerts on anomalies. Discovery covers unsanctioned AI tools and vendor AI."
+    source: { url: https://adeptiv.ai/, tier: official, title: Adeptiv AI homepage, accessed: 2026-12-30, origin: agent, quote: "The gateway intercepts model and tool calls to allow, escalate or deny them through runtime rules." }
   - asset: ai-agent-identities
     functions: [identify, protect, detect, respond]
     maturity: secondary
