@@ -25,11 +25,13 @@ changelog:
     summary: Refined matrix coverage.
   - date: 2026-12-30
     summary: Expanded coverage for AI traffic and runtime AI data, and added coverage for AI coding and orchestration tools.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-traffic
     functions: [identify, protect, detect]
     maturity: primary
-    note: Routes LLM requests to providers through one gateway that logs the caller, model, provider, and token count of each request. Policies tied to Tailscale identity limit which users, teams, and agents can call which models, at what rate, and at what cost.
+    note: "Routes LLM requests to providers through one gateway. Admins can monitor activity across the organization and investigate requests grouped into sessions. Policies tied to Tailscale identity limit which users, teams, and agents can call which models, at what rate, and at what cost."
     source: { url: https://tailscale.com/use-cases/securing-ai, tier: official, title: Tailscale securing AI use case, accessed: 2026-12-30, origin: agent, quote: "Define it once to control which users, teams, or automated systems can call which models, at what rate, and with what controls." }
   - asset: runtime-ai-data
     functions: [protect, detect]

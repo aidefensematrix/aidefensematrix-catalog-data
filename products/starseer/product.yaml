@@ -21,6 +21,8 @@ last_reviewed: 2026-10-31
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Starseer website and pricing page.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect]
@@ -33,10 +35,10 @@ matrix_coverage:
     note: A gateway classifies each prompt before inference and blocks injection, jailbreak, and exfiltration attempts against rules the customer writes, logging each decision as a trace sent to the SIEM.
     source: { url: https://starseer.ai/ai-gateway, tier: official, title: Starseer AI Gateway, accessed: 2026-10-31, origin: agent, quote: "Injection, jailbreak, and exfiltration attempts stop here rather than in the response." }
   - asset: ai-traffic
-    functions: [protect]
+    functions: [protect, detect]
     maturity: secondary
-    note: The gateway sends model calls only to approved endpoints across frontier, open-weight, and self-hosted models, applies one policy to every provider, and routes each request to a model sized for the task.
-    source: { url: https://starseer.ai/ai-gateway, tier: official, title: Starseer AI Gateway, accessed: 2026-10-31, origin: agent, quote: "Only endpoints you have approved receive traffic, so a team cannot quietly point production at a model nobody reviewed." }
+    note: "The gateway sends model calls only to approved endpoints across frontier, open-weight, and self-hosted models, applies one policy to every provider, and routes each request to a model sized for the task. It classifies each prompt to identify injection, jailbreak, and exfiltration attempts."
+    source: { url: https://starseer.ai/ai-gateway, tier: official, title: Starseer AI Gateway, accessed: 2026-12-30, origin: agent, quote: "Only endpoints you have approved receive traffic, so a team cannot quietly point production at a model nobody reviewed." }
   - asset: ai-coding-orchestration-tools
     functions: [identify, detect, respond]
     maturity: secondary

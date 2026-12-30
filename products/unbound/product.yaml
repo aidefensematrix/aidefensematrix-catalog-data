@@ -25,15 +25,17 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-11-16
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
-    note: Discovers and inventories AI coding tools, MCP servers, and sub-agents across the organization, and enforces policy to audit, warn, block, or require approval on agent commands and tool calls.
-    source: { url: https://getunbound.ai/product, tier: official, title: Unbound product page, accessed: 2026-11-16, origin: agent, quote: "When an agent drifts from the task, Unbound stops it in the terminal and says why in plain words." }
+    note: "Discovers and inventories AI coding tools, MCP servers, and sub-agents across the organization, and enforces policy to audit, warn, block, or require approval on agent commands and tool calls. A dashboard gives commands and MCP calls risk scores and shows unsanctioned MCP use."
+    source: { url: https://getunbound.ai/product, tier: official, title: Unbound product page, accessed: 2026-12-30, origin: agent, quote: "When an agent drifts from the task, Unbound stops it in the terminal and says why in plain words." }
   - asset: runtime-ai-data
-    functions: [protect]
+    functions: [protect, detect]
     maturity: secondary
-    note: Guardrails detect PII and secrets such as API keys, connection strings, and cryptographic keys in requests from AI coding tools and can block a request before its content reaches the model provider.
-    source: { url: https://docs.getunbound.ai/policies/security-policies, tier: official, title: Unbound security policies documentation, accessed: 2026-11-16, origin: agent, quote: "Protect sensitive data with guardrails that detect and block PII and secrets before they reach a model" }
+    note: "Guardrails detect PII and secrets such as API keys, connection strings, and cryptographic keys in requests from AI coding tools and can block a request before it goes to the model provider. Each detection is listed in a dashboard for review."
+    source: { url: https://docs.getunbound.ai/policies/security-policies, tier: official, title: Unbound security policies documentation, accessed: 2026-12-30, origin: agent, quote: "Protect sensitive data with guardrails that detect and block PII and secrets before they reach a model" }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

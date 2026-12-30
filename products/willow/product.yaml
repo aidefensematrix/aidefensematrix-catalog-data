@@ -27,12 +27,14 @@ changelog:
     summary: Added hybrid deployment and recorded the SOC 2 attestation as Type 2.
   - date: 2026-12-30
     summary: Added coverage rows for runtime AI data and AI traffic and extended the AI coding and orchestration tools row.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
     maturity: primary
-    note: Discovers every AI agent, tool, and MCP server including unapproved ones, issues each agent a governed scoped credential tied to a real user with role-based least-privilege, and logs and contains agent activity with an org-wide kill switch.
-    source: { url: https://withwillow.ai/platform/identity-access, tier: official, title: Willow Identity and Access, accessed: 2026-06-14, origin: reviewed, quote: "Each agent receives a governed credential, scoped, time-bound, tied to a real user. Provision, suspend, and audit agents individually." }
+    note: "Discovers every AI agent, tool, and MCP server including unapproved ones, and issues each agent a scoped credential tied to a real user with role-based least-privilege. Alerts surface suspicious agent activity such as off-hours access or new permission requests, and an org-wide kill switch stops it."
+    source: { url: https://withwillow.ai/platform/identity-access, tier: official, title: Willow Identity and Access, accessed: 2026-12-30, origin: agent, quote: "Each agent receives a governed credential, scoped, time-bound, tied to a real user. Provision, suspend, and audit agents individually." }
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: secondary
@@ -46,6 +48,6 @@ matrix_coverage:
   - asset: ai-traffic
     functions: [identify, protect, detect]
     maturity: secondary
-    note: Routes model calls through one endpoint that sets model access and spending limits by user group, logs each call, and shows which agents on managed devices bypass it.
+    note: "Routes model calls through one endpoint that sets model access and spending limits by user group, detects personal data, secrets, and prompt injection in each call, logs it, and shows which agents on managed devices bypass the gateway."
     source: { url: https://withwillow.ai/platform/ai-gateway, tier: official, title: Willow AI Gateway, accessed: 2026-12-30, origin: agent, quote: "Group membership decides which models and providers this person or agent can use, and how much they can spend." }
 primary_cell: { asset: ai-agent-identities, function: protect }

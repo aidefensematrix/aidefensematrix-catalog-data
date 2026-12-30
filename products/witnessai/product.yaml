@@ -23,6 +23,8 @@ changelog:
     summary: Added to the catalog from the WitnessAI documentation.
   - date: 2026-12-19
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -32,6 +34,6 @@ matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, detect]
     maturity: secondary
-    note: Discovers AI apps, agents, and MCP servers across the network without endpoint agents, and logs all AI activity for governance.
-    source: { url: https://witness.ai/workforce-protection/, tier: official, title: WitnessAI Workforce Protection, accessed: 2026-12-19, origin: agent, quote: "AI Discovery shows 340 AI apps and MCP servers in use across the company, including engineers using external AI assistants and coding agents with personal accounts." }
+    note: "Discovers AI apps, agents, and MCP servers across the network without endpoint agents, and logs all AI activity for governance. It inspects prompts, tool calls, and shell commands in supported coding agents to detect secrets and proprietary code."
+    source: { url: https://witness.ai/workforce-protection/, tier: official, title: WitnessAI Workforce Protection, accessed: 2026-12-30, origin: agent, quote: "AI Discovery shows 340 AI apps and MCP servers in use across the company, including engineers using external AI assistants and coding agents with personal accounts." }
 primary_cell: { asset: runtime-ai-data, function: protect }

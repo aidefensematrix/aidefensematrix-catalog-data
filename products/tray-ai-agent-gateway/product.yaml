@@ -27,15 +27,17 @@ changelog:
     summary: Updated the product link and source links to the current vendor page, and refreshed the matrix coverage quote. Added AI Traffic coverage.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [identify, protect]
     maturity: primary
-    note: Spins up, versions, publishes, and deprecates MCP servers on a managed path, enforces access policies and permissions, and provides centralized visibility and audit across deployed MCP.
-    source: { url: https://tray.ai/platform/mcp-gateway/, tier: official, title: Tray.ai MCP Gateway, accessed: 2026-12-29, origin: agent, quote: "Spin up, version, publish, and deprecate MCP Servers on a governed path. IT approves what gets built, sets the policy, and retires servers nobody owns" }
+    note: "Spins up, versions, publishes, and deprecates MCP servers on a managed path, enforces access policies and permissions, and keeps audit records across deployed MCP servers."
+    source: { url: https://tray.ai/platform/mcp-gateway/, tier: official, title: Tray.ai MCP Gateway, accessed: 2026-12-30, origin: agent, quote: "Spin up, version, publish, and deprecate MCP Servers on a governed path. IT approves what gets built, sets the policy, and retires servers nobody owns" }
   - asset: ai-traffic
     functions: [protect, detect]
     maturity: secondary
-    note: Sits between agents and the tools they call over MCP, exposes only the permitted tools, holds the credentials those tools use, and logs every tool call with errors and outcomes for streaming to a SIEM.
-    source: { url: https://tray.ai/platform/mcp-gateway/, tier: official, title: Tray.ai MCP Gateway, accessed: 2026-12-29, origin: agent, quote: "It decides which tools each agent can see, holds the credentials they run on and shows usage by tool and by user." }
+    note: "Sits between agents and the tools they call over MCP, exposes only the permitted tools, holds the credentials those tools use, and logs workflow tool calls for streaming to a SIEM. A Monitor tab shows tool runs by status, tool, and user."
+    source: { url: https://tray.ai/platform/mcp-gateway/, tier: official, title: Tray.ai MCP Gateway, accessed: 2026-12-30, origin: agent, quote: "It decides which tools each agent can see, holds the credentials they run on and shows usage by tool and by user." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }
