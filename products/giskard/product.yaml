@@ -6,8 +6,8 @@ vendor:
 aliases: []
 url: https://www.giskard.ai/
 description:
-  value: Open-source and commercial AI testing platform that red-teams LLMs and ML models with adversarial probes for prompt injection, hallucination, and sensitive-information disclosure.
-  source: { url: https://www.giskard.ai/, tier: official, title: Giskard AI red teaming and LLM security, accessed: 2026-06-09, origin: reviewed }
+  value: "Giskard: Tests LLM applications and agents for prompt injection, hallucination, and data disclosure, and screens live prompts, responses, and tool calls with configurable guardrails."
+  source: { url: https://www.giskard.ai/products/guards, tier: official, title: Giskard Guards, accessed: 2026-12-30, origin: agent }
 deployment:
   value: [saas, self-hosted]
   source: { url: https://www.giskard.ai/, tier: official, title: Giskard AI red teaming and LLM security, accessed: 2026-06-09, origin: reviewed }
@@ -17,14 +17,26 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.giskard.ai/, tier: official, title: Giskard, accessed: 2026-06-13, origin: reviewed, quote: "we offer native GDPR adherence alongside SOC 2 Type II and HIPAA compliance" }
-last_reviewed: 2026-06-09
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the Giskard documentation.
+  - date: 2026-12-30
+    summary: Added runtime AI data and agent tooling coverage for Giskard Guards, and updated the description and the AI model source quote.
 matrix_coverage:
   - asset: ai-model
     functions: [detect]
     maturity: primary
-    note: Red-teams LLMs and ML models with adversarial probes, detecting prompt injection, hallucination, and sensitive-information disclosure.
-    source: { url: https://www.giskard.ai/, tier: official, title: Giskard AI red teaming and LLM security, accessed: 2026-06-09, origin: reviewed, quote: "It provides an intuitive UI, powerful APIs, and seamless workflow integration for production-ready evaluation." }
+    note: Runs adversarial and quality tests against LLM-based applications before and after release, detecting prompt injection, hallucination, and sensitive-information disclosure.
+    source: { url: https://www.giskard.ai/, tier: official, title: Giskard AI red teaming and LLM security, accessed: 2026-12-30, origin: agent, quote: "Giskard not only tests your AI, but also automatically detects critical vulnerabilities such as hallucinations and security flaws." }
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: secondary
+    note: Giskard Guards evaluates prompts and responses against jailbreak, personal data, and custom policies, and returns an allow, monitor, or block action with an audit log of events.
+    source: { url: https://guards.giskard.cloud/, tier: official, title: Giskard Guards service page, accessed: 2026-12-30, origin: agent, quote: "It screens prompts and responses for jailbreaks, sensitive data, and custom policies, then returns allow, monitor, or block actions." }
+  - asset: ai-coding-orchestration-tools
+    functions: [protect, detect]
+    maturity: secondary
+    note: Giskard Guards inspects agent tool calls and their parameters against policy and blocks unsafe actions.
+    source: { url: https://www.giskard.ai/products/guards, tier: official, title: Giskard Guards, accessed: 2026-12-30, origin: agent, quote: "Giskard Guards inspects the full agentic flow: tool calls, parameters, user permissions, and multi-step reasoning chains." }
 primary_cell: { asset: ai-model, function: detect }

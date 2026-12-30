@@ -1,0 +1,35 @@
+schema_version: 2
+name: Endor Labs Coding Agent Governance
+aliases: [Endor Labs Agent Governance]
+url: https://www.endorlabs.com/use-case/coding-agent-governance
+vendor:
+  value: Endor Labs
+  source: { url: https://docs.endorlabs.com/agent-governance, tier: official, title: Endor Labs Coding Agent Governance documentation, accessed: 2026-12-30, origin: agent }
+description:
+  value: "Endor Labs Coding Agent Governance: Uses hooks in AI coding agents to inventory agents, models, MCP servers, and skills, and to block or flag risky commands, file access, and tool calls."
+  source: { url: https://docs.endorlabs.com/agent-governance, tier: official, title: Endor Labs Coding Agent Governance documentation, accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [saas]
+  source: { url: https://docs.endorlabs.com/agent-governance/how-it-works, tier: official, title: How Coding Agent Governance works, accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://docs.endorlabs.com/agent-governance, tier: official, title: Endor Labs Coding Agent Governance documentation, accessed: 2026-12-30, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://trust.endorlabs.com/, tier: official, title: Endor Labs trust center, accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type 2" }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Endor Labs documentation.
+matrix_coverage:
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: Hooks on developer machines and in supported cloud agents report the coding agents, MCP servers, models, and skills in use, and apply policies that block, ask about, or record shell commands, file access, and MCP tool calls.
+    source: { url: https://docs.endorlabs.com/agent-governance, tier: official, title: Endor Labs Coding Agent Governance documentation, accessed: 2026-12-30, origin: agent, quote: "It monitors agent actions such as commands, file access, and tool calls, and enforces policies to block, alert on, or require approval for risky behavior before it executes." }
+  - asset: ai-generated-code
+    functions: [protect, detect]
+    maturity: secondary
+    note: Secure coding checks look up packages an agent installs against a malware feed, scan the content it writes for secrets, and flag new dependencies with known vulnerabilities.
+    source: { url: https://docs.endorlabs.com/agent-governance, tier: official, title: Endor Labs Coding Agent Governance documentation, accessed: 2026-12-30, origin: agent, quote: "The malware check looks up packages in the Endor Labs malware feed, and the secrets check scans content the agent writes or reads." }
+primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

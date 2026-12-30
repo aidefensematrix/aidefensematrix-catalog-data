@@ -14,14 +14,34 @@ deployment:
 status:
   value: active
   source: { url: https://www.holisticai.com/ai-governance-platform, tier: official, title: Holistic AI Governance Platform, accessed: 2026-06-09, origin: reviewed }
-last_reviewed: 2026-06-09
+compliance_attestations:
+  value: [ISO 27001, SOC 2 Type 2]
+  source: { url: https://www.holisticai.com/trust-center, tier: official, title: Holistic AI Trust Center, accessed: 2026-12-30, origin: agent, quote: "Information security management system supporting the development and deployment of the Holistic AI platform." }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Holistic AI documentation.
+  - date: 2026-12-30
+    summary: Added runtime AI data, agent tooling, and shadow AI discovery coverage, and ISO 27001 and SOC 2 Type 2 attestations.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect, govern]
     maturity: primary
     note: Discovers and inventories AI systems including shadow AI, audits models and LLMs for bias, hallucination, data leakage, toxicity, and robustness, and enforces continuous compliance with audit trails.
     source: { url: https://www.holisticai.com/ai-governance-platform, tier: official, title: Holistic AI Governance Platform, accessed: 2026-06-09, origin: reviewed, quote: "Identify risk and bias, enforce regulatory compliance, and monitor continuously." }
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: secondary
+    note: Guardian Agents watch production AI interactions for prompt injection, jailbreaks, data leakage, and toxic output, and block unsafe requests when risk crosses a set threshold.
+    source: { url: https://www.holisticai.com/ai-governance-platform, tier: official, title: Holistic AI Guardian Agents, accessed: 2026-12-30, origin: agent, quote: "catching prompt injection, jailbreaks, data leakage, hallucination and toxicity without interrupting workflows" }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect, detect]
+    maturity: secondary
+    note: Inventories agents across cloud and code, red-teams agent workflows and tool use, and limits which tools an agent can call, what it can reach, and what it can spend at runtime.
+    source: { url: https://www.holisticai.com/ai-governance-platform, tier: official, title: Holistic AI Governance Platform, accessed: 2026-12-30, origin: agent, quote: "governing what your AI can do: which tools it calls, what it can access, and how much it can spend, in real time" }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: Scans cloud, code, and SaaS accounts for AI use that nobody approved, ranks each finding by risk, and moves it into the governed inventory.
+    source: { url: https://www.holisticai.com/shadow-ai-detection, tier: official, title: Holistic AI Shadow AI Detection, accessed: 2026-12-30, origin: agent, quote: "Automatically scan cloud, code & SaaS to surface every ungoverned AI use case across the organization." }
 primary_cell: { asset: ai-model, function: govern }

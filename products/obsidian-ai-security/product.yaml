@@ -23,6 +23,8 @@ changelog:
     summary: Added to the catalog from the Obsidian Security documentation.
   - date: 2026-10-03
     summary: "Corrected matrix coverage (erratum): moved AI app discovery to the AI Traffic row."
+  - date: 2026-12-30
+    summary: Added Protect to the AI Coding and Orchestration Tools coverage for the MCP Security Proxy.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
@@ -35,10 +37,10 @@ matrix_coverage:
     note: A browser extension inspects prompts and file uploads sent to generative AI tools, including personal accounts, and warns or blocks the user under configured policies, recording who submitted the prompt and which tool was used.
     source: { url: https://www.obsidiansecurity.com/prompt-security, tier: official, title: Obsidian prompt security page, accessed: 2026-10-03, origin: agent, quote: "Detect sensitive text in prompts and block it before it is submitted." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, detect]
+    functions: [identify, protect, detect]
     maturity: secondary
-    note: Inventories the MCP servers in use across agent platforms, traces each to the agents and users invoking it and the executions run through it, and alerts on agents connecting to risky or unauthenticated servers.
-    source: { url: https://www.obsidiansecurity.com/mcp-security, tier: official, title: Obsidian MCP security page, accessed: 2026-10-03, origin: agent, quote: "Get a complete, always-current inventory of every MCP server active in your environment, fully traced to the agents invoking them" }
+    note: Inventories the MCP servers in use across agent platforms and alerts on risky or unauthenticated ones, and the MCP Security Proxy allows or blocks each tool call before it reaches the connected app and records it with the user and tenant.
+    source: { url: https://www.obsidiansecurity.com/mcp-security, tier: official, title: Obsidian MCP security page, accessed: 2026-12-30, origin: agent, quote: "Stop unsafe agent actions on MCP servers that were never approved" }
   - asset: ai-traffic
     functions: [identify]
     maturity: secondary

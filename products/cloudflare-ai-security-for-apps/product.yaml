@@ -17,14 +17,21 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001, ISO 27701, PCI DSS]
   source: { url: https://www.cloudflare.com/trust-hub/, tier: official, title: Cloudflare Trust Hub, accessed: 2026-06-13, origin: reviewed, quote: "Explore our posture around ISO 27001, ISO 27701, PCI DSS, SOC 2 Type II, and others" }
-last_reviewed: 2026-06-13
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-13
     summary: Added to the catalog from the Cloudflare AI Security for Apps documentation; the product was formerly named Firewall for AI.
+  - date: 2026-12-30
+    summary: Added Runtime AI Data coverage for prompt scanning and blocking.
 matrix_coverage:
   - asset: ai-traffic
     functions: [identify, protect, detect]
     maturity: primary
     note: Built into the WAF in front of LLM-powered apps, discovering AI endpoints and detecting and mitigating prompt injection, sensitive-data exposure, and unbounded consumption. Threat detection is an Enterprise add-on.
     source: { url: https://www.cloudflare.com/application-services/products/ai-security-for-apps/, tier: official, title: Cloudflare AI Security for Apps, accessed: 2026-06-13, origin: reviewed, quote: "AI Security for Apps provides advanced detection and mitigation of threats such as prompt injections, PII exposure, and toxic topics." }
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: primary
+    note: Scans incoming prompts for personal data, prompt injection, and unsafe or custom topics, and exposes the results as fields that WAF rules use to log, challenge, or block a request. Prompt scanning covers requests only and is a paid Enterprise add-on.
+    source: { url: https://developers.cloudflare.com/waf/detections/ai-security-for-apps/, tier: official, title: AI Security for Apps documentation, accessed: 2026-12-30, origin: agent, quote: "scans incoming requests to endpoints labeled cf-llm for LLM prompts that may contain threats" }
 primary_cell: { asset: ai-traffic, function: protect }

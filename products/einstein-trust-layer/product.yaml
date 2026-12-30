@@ -1,5 +1,6 @@
 schema_version: 2
 name: Einstein Trust Layer
+aliases: [Salesforce Trust Layer]
 vendor:
   value: Salesforce
   source: { url: https://developer.salesforce.com/docs/einstein/genai/guide/trust.html, tier: official, title: Einstein Trust Layer in the Agentforce developer guide, accessed: 2026-06-10, origin: reviewed }
@@ -13,10 +14,12 @@ deployment:
 status:
   value: active
   source: { url: https://www.salesforce.com/artificial-intelligence/trusted-ai/, tier: official, title: Salesforce trusted AI page, accessed: 2026-06-10, origin: reviewed }
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Salesforce documentation.
+  - date: 2026-12-30
+    summary: Added the Salesforce Trust Layer alias.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]

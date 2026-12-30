@@ -14,10 +14,15 @@ deployment:
 status:
   value: active
   source: { url: https://curity.io/product/access-intelligence/, tier: official, title: Curity Access Intelligence, accessed: 2026-07-05, origin: agent }
-last_reviewed: 2026-07-05
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001]
+  source: { url: https://curity.io/product/conformance/, tier: official, title: Curity standards and conformance, accessed: 2026-12-30, origin: agent, quote: "Curity has achieved a Service Organization Control (SOC) 2 Type 2 certification, a voluntary cybersecurity attestation and audit." }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-05
     summary: Added to the catalog from the Curity Access Intelligence documentation.
+  - date: 2026-12-30
+    summary: Added the SOC 2 Type 2 and ISO 27001 attestations.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect]

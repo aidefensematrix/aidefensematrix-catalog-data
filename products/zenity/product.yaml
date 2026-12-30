@@ -32,6 +32,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-19
     summary: Recorded the pending acquisition by F5, announced 2026-12-03.
+  - date: 2026-12-30
+    summary: Added Identify and Respond to the AI Coding and Orchestration Tools coverage and updated its source to the MCP Gateway general availability announcement.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify]
@@ -44,8 +46,8 @@ matrix_coverage:
     note: AIDR monitors step-level agent execution at runtime, detects direct and indirect prompt injection, and blocks sensitive data leakage through agent conversations, tool calls, and memory.
     source: { url: https://zenity.io/platform/ai-security-platform/aidr, tier: official, title: Zenity AI detection and response, accessed: 2026-09-22, origin: agent, quote: "AIDR detects direct and indirect prompt injection and blocks execution before the agent acts on them." }
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: secondary
-    note: MCP security provides visibility into MCP connections, blocks unauthorized agent actions, and enforces security policies over MCP-enabled agents.
-    source: { url: https://zenity.io/use-cases/risk-type/mcp, tier: official, title: Zenity MCP security use case, accessed: 2026-09-22, origin: agent, quote: "See every server and tool, enforce policy with real context, and block risky calls in real time, with nothing to change on the agent side." }
+    note: MCP Gateway discovers MCP servers configured across the environment, ties each tool call to a user identity, blocks calls that break policy, records every call with its tool and arguments, and can cut off a compromised server for every user at once.
+    source: { url: https://zenity.io/blog/announcing-zenity-mcp-governance-gateway, tier: official, title: Zenity MCP Gateway general availability announcement, accessed: 2026-12-30, origin: agent, quote: "Boundaries evaluate every call to and from the MCP server, and block it when needed." }
 primary_cell: { asset: ai-agent-identities, function: identify }

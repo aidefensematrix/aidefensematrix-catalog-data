@@ -14,24 +14,34 @@ deployment:
 status:
   value: active
   source: { url: https://cycode.com/press/cycode-unveils-agentic-development-security-platform/, tier: official, title: Cycode agentic development security platform press release, accessed: 2026-06-10, origin: reviewed }
-last_reviewed: 2026-06-10
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001, ISO 42001, CSA STAR Level 1]
+  source: { url: https://cycode.com/trust/, tier: official, title: Cycode security and trust page, accessed: 2026-12-30, origin: agent, quote: "Cycode has completed a full third-party SOC 2 Type II audit." }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Cycode documentation.
+  - date: 2026-12-30
+    summary: Added Runtime AI Data coverage, protect and detect coverage for AI coding and orchestration tools, and compliance attestations, and updated the AI generated code source quote.
 matrix_coverage:
   - asset: ai-generated-code
     functions: [protect, detect]
     maturity: primary
-    note: AI Guardrails use AI hooks and a Cycode MCP server in the IDE and CLI to intercept prompts, file reads, and tool calls before sensitive data reaches external AI services, and validate coding agent outputs before commit.
-    source: { url: https://cycode.com/adlc-security/, tier: official, title: Cycode ADLC security product page, accessed: 2026-06-10, origin: reviewed, quote: "Protect every AI interaction across the ADLC with visibility, governance, and guardrails." }
+    note: AI Guardrails supply coding agents with security context through AI hooks and a Cycode MCP server in the IDE and CLI, and validate what the agents produce before it is committed.
+    source: { url: https://cycode.com/adlc-security/, tier: official, title: Cycode ADLC security product page, accessed: 2026-12-30, origin: agent, quote: "Enrich coding agents with security context and skills, and validate outputs before commit." }
   - asset: ai-model
     functions: [identify]
     maturity: primary
     note: The AI Bill of Materials inventories machine learning models detected in repositories, whether self-hosted or referenced from model hubs, as part of a continuously updated AI and ML inventory.
     source: { url: https://cycode.com/blog/mapping-shadow-ai-sdlc-visibility/, tier: official, title: Cycode blog on mapping AI tools in the SDLC, accessed: 2026-06-10, origin: reviewed, quote: "organizes every detected AI component into a continuously updated, categorized inventory." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify]
+    functions: [identify, protect, detect]
     maturity: secondary
-    note: AIBOM discovery also catalogs MCP integrations, AI code assistants, LLM gateways, and orchestration frameworks found across the software factory, mapped to repositories and Cycode Projects.
-    source: { url: https://cycode.com/blog/mapping-shadow-ai-sdlc-visibility/, tier: official, title: Cycode blog on mapping AI tools in the SDLC, accessed: 2026-06-10, origin: reviewed, quote: "Understand exactly how many AI entry points exist in your environment: how many MCPs are active, how many models are invoked" }
+    note: Inventories AI code assistants, MCP servers, rule files, and skills across repositories, flags use of tools that are not allowed, and blocks or warns on MCP tool calls that carry secrets or break policy.
+    source: { url: https://cycode.com/adlc-security/, tier: official, title: Cycode ADLC security product page, accessed: 2026-12-30, origin: agent, quote: "Block or warn on MCP tool calls that contain secrets or violate your security policies." }
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: secondary
+    note: Scans prompts leaving the IDE or CLI for secrets, sensitive data, and policy violations, and intercepts file reads that would pass credentials or personal data to external AI services.
+    source: { url: https://cycode.com/adlc-security/, tier: official, title: Cycode ADLC security product page, accessed: 2026-12-30, origin: agent, quote: "Scan outbound prompts for secrets, sensitive data patterns, and policy violations in real time." }
 primary_cell: { asset: ai-generated-code, function: protect }

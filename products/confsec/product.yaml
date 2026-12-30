@@ -14,10 +14,15 @@ deployment:
 status:
   value: active
   source: { url: https://confident.security/pricing, tier: official, title: Confident Security pricing, accessed: 2026-06-25, origin: reviewed }
-last_reviewed: 2026-06-25
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://confident.security/tech, tier: official, title: Confident Security technology page, accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type II Compliant" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-25
     summary: Added to the catalog from the Confident Security documentation.
+  - date: 2026-12-30
+    summary: Added the SOC 2 Type 2 attestation.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect]

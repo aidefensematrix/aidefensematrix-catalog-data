@@ -1,27 +1,32 @@
 schema_version: 2
 name: Endor Labs AI Model Discovery
 aliases: []
-url: https://docs.endorlabs.com/secure-ai-coding/
+url: https://docs.endorlabs.com/secure-ai-coding/ai-model-discovery
 vendor:
   value: Endor Labs
   source: { url: https://docs.endorlabs.com/ai/, tier: official, title: Endor Labs Secure AI Coding, accessed: 2026-06-13, origin: reviewed }
 description:
-  value: "Endor Labs AI Model Discovery: Discovers open-source AI models from Hugging Face and scores them across security, activity, popularity, and operational integrity for informed usage decisions."
-  source: { url: https://docs.endorlabs.com/ai/, tier: official, title: Endor Labs Secure AI Coding, accessed: 2026-06-13, origin: reviewed }
+  value: "Endor Labs AI Model Discovery: Detects AI models referenced in source code and in Hugging Face organizations, and scores popular Hugging Face models on security, activity, popularity, and operations."
+  source: { url: https://docs.endorlabs.com/secure-ai-coding/ai-model-discovery/ai-model-findings, tier: official, title: Endor Labs AI model findings documentation, accessed: 2026-12-30, origin: agent }
 deployment:
-  value: [saas]
-  source: { url: https://docs.endorlabs.com/ai/, tier: official, title: Endor Labs Secure AI Coding, accessed: 2026-06-13, origin: reviewed }
+  value: [saas, hybrid]
+  source: { url: https://docs.endorlabs.com/setup-deployment/outpost/index, tier: official, title: Endor Labs Outpost documentation, accessed: 2026-12-30, origin: agent, quote: "After you deploy Outpost, Endor Labs uses your Kubernetes cluster to run the monitoring scans." }
 status:
   value: active
   source: { url: https://docs.endorlabs.com/ai/, tier: official, title: Endor Labs Secure AI Coding, accessed: 2026-06-13, origin: reviewed }
-last_reviewed: 2026-06-13
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://trust.endorlabs.com/, tier: official, title: Endor Labs trust center, accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type 2" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-13
     summary: Added to the catalog from the Endor Labs AI documentation.
+  - date: 2026-12-30
+    summary: Updated the description, product link, and AI model coverage note, and added hybrid deployment and the SOC 2 Type 2 attestation.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect]
     maturity: primary
-    note: Discovers open-source AI models from Hugging Face and scores them across security, activity, popularity, and operational integrity to surface model risk.
-    source: { url: https://docs.endorlabs.com/ai/, tier: official, title: Endor Labs Secure AI Coding, accessed: 2026-07-05, origin: agent, quote: "Discover and evaluate AI models from Hugging Face with comprehensive scoring." }
+    note: Lists AI models found in source code from Hugging Face and commercial providers, scores widely used Hugging Face models on security, activity, popularity, and operational factors, and raises findings when a model scores low or is restricted by policy.
+    source: { url: https://docs.endorlabs.com/secure-ai-coding/ai-model-discovery/ai-model-findings, tier: official, title: Endor Labs AI model findings documentation, accessed: 2026-12-30, origin: agent, quote: "Endor Labs can detect AI models and list them as dependencies when you run a scan" }
 primary_cell: { asset: ai-model, function: identify }
