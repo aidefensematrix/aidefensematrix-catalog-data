@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://www.salesforce.com/artificial-intelligence/trusted-ai/, tier: official, title: Salesforce trusted AI page, accessed: 2026-06-10, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2, SOC 3, ISO 27001, ISO 27017, ISO 27018]
+  source: { url: https://help.salesforce.com/s/articleView?id=ai.copilot_trust.htm&type=5, tier: official, title: "Trust and Agentforce", accessed: 2026-12-30, origin: agent, quote: "Agentforce is included as a Covered Service in the Einstein Platform and Agentforce SOC 2 and SOC 3 reports." }
 last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Salesforce documentation.
   - date: 2026-12-30
     summary: Added the Salesforce Trust Layer alias.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]

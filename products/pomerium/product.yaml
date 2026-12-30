@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://www.pomerium.com/secure-ai-agent-access, tier: official, title: Pomerium Secure AI Agent Access, accessed: 2026-06-14, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://www.pomerium.com/blog/pomerium-soc2-compliance, tier: official, title: "Pomerium SOC 2 announcement", accessed: 2026-12-30, origin: agent, quote: "SOC2 type 2 certification is an indicator that Pomerium has effective baseline policies and procedures to keep your data safe" }
 last_reviewed: 2026-06-14
 changelog:
   - date: 2026-06-14
     summary: Added to the catalog from the Pomerium documentation.
   - date: 2026-10-12
     summary: Refreshed source citations.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect]

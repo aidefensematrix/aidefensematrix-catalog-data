@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://www.wallarm.com/product/ai-hypervisor, tier: official, title: Wallarm AI Hypervisor, accessed: 2026-09-22, origin: agent, quote: "AI Hypervisor deploys as a Kubernetes DaemonSet on EKS and instruments every labeled pod at the kernel using patented eBPF analysis." }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://www.wallarm.com/wallarm-soc-2-type-2-compliance, tier: official, title: "Wallarm", accessed: 2026-12-30, origin: agent, quote: "we have achieved SOC 2 Type 2 compliance, demonstrating our commitment to maintaining the highest standards of information security" }
 last_reviewed: 2026-07-05
 changelog:
   - date: 2026-07-05
     summary: Added to the catalog from the Wallarm AI Hypervisor documentation.
   - date: 2026-09-22
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, detect, protect]

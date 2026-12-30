@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://www.threatlocker.com/press-release/threatlocker-launches-zero-trust-ai-control-to-give-security-teams-command-over-ai-agents, tier: official, title: ThreatLocker launches Zero Trust AI Control, accessed: 2026-10-31, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://threatlocker.kb.help/threatlocker-security-and-privacy/, tier: official, title: "ThreatLocker Security and Privacy", accessed: 2026-12-30, origin: agent, quote: "audited at least once per year by an independent auditor certified by AICPA, and a SOC 2 Type II report is issued" }
 last_reviewed: 2026-10-31
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the ThreatLocker product page and press release.
   - date: 2026-12-19
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]

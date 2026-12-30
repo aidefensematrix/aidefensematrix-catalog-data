@@ -18,12 +18,17 @@ renamed_from:
   name: Private AI
   date: 2026-03-05
   source: { url: https://www.getlimina.ai/en/blog/private-ai-rebrands-limina-sensitive-data-privacy, tier: official, title: Private AI rebrands to Limina, accessed: 2026-06-25, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001]
+  source: { url: https://docs.getlimina.ai/configuration-and-operations/container-management/security, tier: official, title: "Security - Limina Docs", accessed: 2026-12-30, origin: agent, quote: "As a company, Limina is ISO 27001:2022 and SOC2 Type 2 certified and compliant for our internal operations and processes." }
 last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-25
     summary: Added to the catalog from the Limina documentation.
   - date: 2026-12-30
     summary: Added hybrid deployment and updated the deployment source.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: training-data
     functions: [protect]
