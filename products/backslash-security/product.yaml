@@ -13,6 +13,9 @@ deployment:
 status:
   value: active
   source: { url: https://www.backslash.security/, tier: official, title: Backslash Security homepage, accessed: 2026-06-10, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://www.backslash.security/, tier: official, title: "Backslash Security homepage", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type II Compliant & Attested" }
 last_reviewed: 2026-12-29
 changelog:
   - date: 2026-06-10
@@ -21,6 +24,8 @@ changelog:
     summary: Added verbatim source quotes and a quote waiver to coverage and compliance citations.
   - date: 2026-12-29
     summary: "Corrected matrix coverage and primary function (erratum): updated both rows, the description, and source quotes to match the current vendor pages."
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]

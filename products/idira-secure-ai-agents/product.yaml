@@ -14,10 +14,15 @@ deployment:
 status:
   value: active
   source: { url: https://www.paloaltonetworks.com/idira, tier: official, title: Idira identity security platform page, accessed: 2026-10-31, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2, SOC 3, ISO 27001, ISO 27017, ISO 27018, ISO 27701, PCI DSS, C5, IRAP, ISMAP, TISAX, Cyber Essentials Plus]
+  source: { url: https://trust.paloaltonetworks.com/, tier: official, title: "Palo Alto Networks Trust Center", accessed: 2026-12-30, origin: agent, quote: "ISO 22301:2019 ISO 27701 ISO 27032:2023 ISO 27001:2022 ISO 27017 ISO 27018:2019" }
 last_reviewed: 2026-10-31
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Palo Alto Networks Idira product pages and blog.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect, respond]

@@ -18,6 +18,9 @@ deployment:
 status:
   value: active
   source: { url: https://a16y.ai/blog/from-mcptotal-to-autonomous-security-a-name-for-the-ai-era, tier: official, title: Autonomous Security rebrand announcement, accessed: 2026-06-10, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://a16y.ai/legal/security, tier: official, title: "Autonomous Security security page", accessed: 2026-12-30, origin: agent, quote: "Autonomous Security is SOC 2 Type II compliant." }
 last_reviewed: 2026-07-16
 changelog:
   - date: 2026-06-10
@@ -30,6 +33,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-10-05
     summary: "Corrected matrix coverage (erratum): the AI agent identities row now records access control. Updated coverage source citations."
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]

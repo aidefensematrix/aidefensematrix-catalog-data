@@ -13,6 +13,9 @@ deployment:
 status:
   value: active
   source: { url: https://www.geordie.ai/, tier: official, title: Geordie AI homepage, accessed: 2026-06-10, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2, ISO 27001]
+  source: { url: https://trust.geordie.ai/, tier: official, title: "Geordie AI Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 ISO/IEC 27001:2022" }
 last_reviewed: 2026-06-10
 changelog:
   - date: 2026-06-10
@@ -27,6 +30,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-15
     summary: Refreshed coverage quotes and notes against the current vendor page.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify]

@@ -14,12 +14,17 @@ deployment:
 status:
   value: active
   source: { url: https://docs.datadoghq.com/llm_observability/, tier: official, title: Datadog LLM Observability documentation, accessed: 2026-06-09, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001, ISO 27017, ISO 27018, ISO 27701, ISO 42001, PCI DSS, TISAX, IRAP, Cyber Essentials Plus]
+  source: { url: https://trust.datadoghq.com/, tier: official, title: "Datadog Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type 2 ISO/IEC 27001 ISO/IEC 27701 ISO/IEC 42001:2023" }
 last_reviewed: 2026-06-09
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Datadog LLM Observability documentation.
   - date: 2026-07-04
     summary: Added verbatim source quotes to coverage and compliance citations.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [detect, protect]

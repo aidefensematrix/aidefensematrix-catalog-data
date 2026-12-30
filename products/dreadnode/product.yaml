@@ -19,6 +19,9 @@ acquisition:
   post_acquisition_status: standalone
   pending_close: true
   source: { url: https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-dreadnode-advance-ai-trust/, tier: official, title: CrowdStrike to acquire Dreadnode press release, accessed: 2026-12-19, origin: agent, quote: "today announced it has signed a definitive agreement to acquire Dreadnode" }
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001, ISO 27701]
+  source: { url: https://trust.dreadnode.io/, tier: official, title: "Dreadnode Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 ISO 27001:2022 ISO 27701" }
 last_reviewed: 2026-12-19
 changelog:
   - date: 2026-06-10
@@ -33,6 +36,8 @@ changelog:
     summary: Refreshed source links, quotes, and coverage notes against the current vendor pages.
   - date: 2026-12-19
     summary: Recorded the pending acquisition by CrowdStrike, announced 2026-11-03.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-model
     functions: [detect]

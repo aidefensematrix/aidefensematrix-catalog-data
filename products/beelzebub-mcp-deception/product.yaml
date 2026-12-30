@@ -14,10 +14,15 @@ deployment:
 status:
   value: active
   source: { url: https://github.com/beelzebub-labs/beelzebub, tier: official, title: Beelzebub repository, accessed: 2026-11-04, origin: agent }
+compliance_attestations:
+  value: [ISO 27001]
+  source: { url: https://beelzebub.ai/, tier: official, title: "Beelzebub homepage", accessed: 2026-12-30, origin: agent, quote: "Certifications ISO 9001:2015 ISO/IEC 27001:2022" }
 last_reviewed: 2026-11-04
 changelog:
   - date: 2026-11-04
     summary: Added to the catalog from the Beelzebub documentation and repository.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [detect]

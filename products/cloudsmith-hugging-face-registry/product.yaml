@@ -14,6 +14,9 @@ deployment:
 status:
   value: active
   source: { url: https://www.dbta.com/Editorial/News-Flashes/Cloudsmith-Releases-ML-Model-Registry-to-Support-Enterprise-Governance-and-Security-for-Models-and-Datasets-171320.aspx, tier: press, title: Cloudsmith releases ML Model Registry, accessed: 2026-06-13, origin: reviewed }
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001]
+  source: { url: https://cloudsmith.com/company/security, tier: official, title: "Security and Compliance at Cloudsmith", accessed: 2026-12-30, origin: agent, quote: "Cloudsmith maintains ISO 27001 certification, the international standard for information security management." }
 last_reviewed: 2026-06-13
 changelog:
   - date: 2026-06-13
@@ -24,6 +27,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-11-16
     summary: Updated the product link and refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added compliance attestations.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, protect]
