@@ -14,16 +14,18 @@ deployment:
 status:
   value: active
   source: { url: https://github.com/pipelab-org/pipelock, tier: official, title: Pipelock GitHub repository, accessed: 2026-10-31, origin: agent }
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-29
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the PipeLab website and the Pipelock repository.
+  - date: 2026-12-29
+    summary: Refreshed the AI Traffic coverage note and source quote against the current vendor page.
 matrix_coverage:
   - asset: ai-traffic
     functions: [protect, detect, respond]
     maturity: primary
-    note: Runs at the agent boundary as a mediator for MCP, HTTP, A2A, and WebSocket traffic, wraps stdio MCP servers, enforces egress policy, and signs receipts for each action. A kill switch flips an agent to deny-all. Apache-2.0 core with a paid fleet control plane.
-    source: { url: https://pipelab.org/, tier: official, title: PipeLab homepage, accessed: 2026-10-31, origin: agent, quote: "Pipelock mediates MCP, HTTP, and WebSocket traffic at the agent boundary, wraps stdio MCP servers, and emits signed action receipts any third party can verify offline when receipt signing is configured." }
+    note: Runs at the agent boundary as a mediator for MCP, HTTP, A2A, and WebSocket traffic, wraps stdio MCP servers, enforces egress policy, and can record signed receipts of its decisions. A kill switch flips an agent to deny-all. Apache-2.0 core with a paid fleet control plane.
+    source: { url: https://pipelab.org/pipelock/, tier: official, title: Pipelock product page, accessed: 2026-12-29, origin: agent, quote: "It sits between an AI agent and the internet as a local proxy and scans mediated HTTP, WebSocket, and MCP messages the agent sends or receives. Strict mode blocks traffic its checks flag." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

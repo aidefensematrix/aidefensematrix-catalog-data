@@ -3,8 +3,8 @@ name: Proofpoint Unified AI Security
 aliases: [Proofpoint AI Access Security, Proofpoint Agentic AI Security, Proofpoint AI MCP Security, Acuvity]
 vendor:
   value: Proofpoint
-  source: { url: https://www.proofpoint.com/us/platform/ai-security, tier: official, title: Proofpoint unified AI security platform page, accessed: 2026-06-10, origin: reviewed }
-url: https://www.proofpoint.com/us/platform/ai-security
+  source: { url: https://www.proofpoint.com/us/products/ai-security, tier: official, title: Proofpoint AI Security platform page, accessed: 2026-12-29, origin: agent }
+url: https://www.proofpoint.com/us/products/ai-security
 description:
   value: "Proofpoint Unified AI Security: Runtime visibility and policy enforcement for employee GenAI use, autonomous agents, and MCP servers, built on the acquired Acuvity technology."
   source: { url: https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-acquires-acuvity-deliver-ai-security-and-governance-across, tier: official, title: Proofpoint press release on the Acuvity acquisition, accessed: 2026-06-10, origin: reviewed }
@@ -13,25 +13,32 @@ deployment:
   source: { url: https://www.proofpoint.com/us/products/ai-mcp-security, tier: official, title: Proofpoint AI MCP security product page, accessed: 2026-06-10, origin: reviewed }
 status:
   value: active
-  source: { url: https://www.proofpoint.com/us/platform/ai-security, tier: official, title: Proofpoint unified AI security platform page, accessed: 2026-06-10, origin: reviewed }
+  source: { url: https://www.proofpoint.com/us/products/ai-security, tier: official, title: Proofpoint AI Security platform page, accessed: 2026-12-29, origin: agent }
 compliance_attestations:
   value: [SOC 2, ISO 27001, ISO 42001]
   source: { url: https://www.proofpoint.com/us/legal/trust/product-certifications, tier: official, title: Proofpoint Product Certifications, accessed: 2026-06-13, origin: reviewed, quote: "Proofpoint achieved ISO 42001 certification for its AIMS that supports the in-scope solutions identified in the certificate." }
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-29
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Proofpoint documentation.
   - date: 2026-10-12
     summary: Refreshed source citations.
+  - date: 2026-12-29
+    summary: "Updated the product link and source links to the current vendor pages, and refreshed matrix coverage notes and quotes. Corrected matrix coverage (erratum): added AI Traffic and moved AI tool discovery there from Runtime AI Data."
 matrix_coverage:
   - asset: runtime-ai-data
-    functions: [identify, protect, detect]
+    functions: [protect, detect]
     maturity: primary
-    note: AI Access Security discovers AI tools in use across the enterprise, inspects employee AI interactions at runtime, enforces context-aware policies on prompts and outputs, and records audit evidence of AI usage.
-    source: { url: https://www.proofpoint.com/us/platform/ai-security, tier: official, title: "Proofpoint unified AI security platform page", accessed: 2026-10-12, origin: agent, quote: "Proofpoint AI Access Security discovers every AI tool active in your environment. It inspects interactions at runtime, enforces context-aware policies, and produces audit-ready evidence of every employee interaction with AI." }
+    note: AI Access Security inspects employee AI interactions at runtime, enforces context-aware policies on prompts and outputs, and records audit evidence of AI usage.
+    source: { url: https://www.proofpoint.com/us/products/ai-access-security, tier: official, title: Proofpoint AI Access Security product page, accessed: 2026-12-29, origin: agent, quote: "Safeguard sensitive data as employees use AI with inline inspection and enforcement across prompts, uploads and responses." }
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
-    note: Agentic AI Security applies intent-based detection and behavioral anomaly detection to agent workflows; AI MCP Security discovers shadow MCP servers and enforces authentication and content inspection at the MCP boundary, backed by a registry of approved servers.
-    source: { url: https://www.proofpoint.com/us/platform/ai-security, tier: official, title: "Proofpoint unified AI security platform page", accessed: 2026-10-12, origin: agent, quote: "Proofpoint AI MCP Security enforces authentication and content inspection at the MCP boundary. It maintains a registry of approved servers and checks the security posture of every service in the AI supply chain." }
+    note: AI MCP Security discovers MCP servers across the enterprise, including unsanctioned ones, applies authentication and integrity checks to them, supplies a registry of vetted servers, and surfaces anomalies and privilege escalations in reconstructed transactions.
+    source: { url: https://www.proofpoint.com/us/products/ai-mcp-security, tier: official, title: Proofpoint AI MCP Security product page, accessed: 2026-12-29, origin: agent, quote: "Secure any MCP server with authentication, authorization, encryption, and integrity checks" }
+  - asset: ai-traffic
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: Inventories sanctioned and unsanctioned AI services and MCP servers, routes MCP traffic through a gateway that controls tool access and blocks or redacts requests, and surfaces anomalies in reconstructed MCP transactions.
+    source: { url: https://www.proofpoint.com/us/products/ai-mcp-security, tier: official, title: Proofpoint AI MCP Security product page, accessed: 2026-12-29, origin: agent, quote: "Route all MCP traffic through a central gateway that authenticates via OAuth 2.0, controls user and agent tool access, and inspects for sensitive data and policy violations." }
 primary_cell: { asset: runtime-ai-data, function: protect }

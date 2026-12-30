@@ -14,16 +14,18 @@ deployment:
 status:
   value: active
   source: { url: https://www.akto.io/ai-security, tier: official, title: Akto AI Security, accessed: 2026-06-14, origin: reviewed }
-last_reviewed: 2026-06-14
+last_reviewed: 2026-12-29
 changelog:
   - date: 2026-06-14
     summary: Added to the catalog from the Akto AI Security documentation.
+  - date: 2026-12-29
+    summary: Refreshed source quotes against the current vendor pages.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [detect, protect]
     maturity: primary
     note: Detects and prevents prompt injection, data leakage, and unsafe AI interactions across LLMs, agents, and GenAI applications.
-    source: { url: https://www.akto.io/ai-security, tier: official, title: Akto AI Security, accessed: 2026-06-14, origin: reviewed, quote: "Detect and prevent prompt injections, data leakage, and unsafe AI interactions across your entire AI stack" }
+    source: { url: https://www.akto.io/ai-agent-security, tier: official, title: Akto AI agent security, accessed: 2026-12-29, origin: agent, quote: "Detect and block threats as agents run, investigate alerts, and trace activity from prompts to tool calls and data access." }
   - asset: ai-agent-identities
     functions: [identify, detect]
     maturity: secondary

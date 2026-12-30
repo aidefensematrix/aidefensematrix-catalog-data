@@ -1,29 +1,36 @@
 schema_version: 2
 name: Tray.ai Agent Gateway
 aliases: [Agent Gateway for MCP]
-url: https://tray.ai/platform/agent-gateway/
+url: https://tray.ai/platform/mcp-gateway/
 vendor:
   value: Tray.ai
-  source: { url: https://tray.ai/platform/agent-gateway/, tier: official, title: Tray.ai Agent Gateway for MCP, accessed: 2026-06-13, origin: reviewed }
+  source: { url: https://tray.ai/platform/mcp-gateway/, tier: official, title: Tray.ai MCP Gateway, accessed: 2026-12-29, origin: agent }
 description:
   value: "Tray.ai Agent Gateway: Enterprise MCP gateway that versions and publishes MCP servers and tools on a governed path, enforces access policies and permissions, and audits every call."
-  source: { url: https://tray.ai/platform/agent-gateway/, tier: official, title: Tray.ai Agent Gateway for MCP, accessed: 2026-06-13, origin: reviewed }
+  source: { url: https://tray.ai/platform/mcp-gateway/, tier: official, title: Tray.ai MCP Gateway, accessed: 2026-12-29, origin: agent }
 deployment:
   value: [saas]
-  source: { url: https://tray.ai/platform/agent-gateway/, tier: official, title: Tray.ai Agent Gateway for MCP, accessed: 2026-06-13, origin: reviewed }
+  source: { url: https://tray.ai/platform/mcp-gateway/, tier: official, title: Tray.ai MCP Gateway, accessed: 2026-12-29, origin: agent }
 status:
   value: active
-  source: { url: https://tray.ai/platform/agent-gateway/, tier: official, title: Tray.ai Agent Gateway for MCP, accessed: 2026-06-13, origin: reviewed }
-last_reviewed: 2026-11-30
+  source: { url: https://tray.ai/platform/mcp-gateway/, tier: official, title: Tray.ai MCP Gateway, accessed: 2026-12-29, origin: agent }
+last_reviewed: 2026-12-29
 changelog:
   - date: 2026-06-13
     summary: Added to the catalog from the Tray.ai Agent Gateway documentation.
   - date: 2026-11-30
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-29
+    summary: Updated the product link and source links to the current vendor page, and refreshed the matrix coverage quote. Added AI Traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
     note: Spins up, versions, publishes, and deprecates MCP servers on a managed path, enforces access policies and permissions, and provides centralized visibility and audit across deployed MCP.
-    source: { url: https://tray.ai/platform/agent-gateway/, tier: official, title: Tray.ai Agent Gateway for MCP, accessed: 2026-11-30, origin: agent, quote: "It decides which tools each agent can see, holds the credentials those tools run on and records every call" }
+    source: { url: https://tray.ai/platform/mcp-gateway/, tier: official, title: Tray.ai MCP Gateway, accessed: 2026-12-29, origin: agent, quote: "Spin up, version, publish, and deprecate MCP Servers on a governed path. IT approves what gets built, sets the policy, and retires servers nobody owns" }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: Sits between agents and the tools they call over MCP, exposes only the permitted tools, holds the credentials those tools use, and logs every tool call with errors and outcomes for streaming to a SIEM.
+    source: { url: https://tray.ai/platform/mcp-gateway/, tier: official, title: Tray.ai MCP Gateway, accessed: 2026-12-29, origin: agent, quote: "It decides which tools each agent can see, holds the credentials they run on and shows usage by tool and by user." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

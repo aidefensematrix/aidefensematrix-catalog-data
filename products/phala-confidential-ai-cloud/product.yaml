@@ -14,10 +14,12 @@ deployment:
 status:
   value: active
   source: { url: https://phala.com/, tier: official, title: Phala Confidential AI Cloud, accessed: 2026-07-05, origin: agent }
-last_reviewed: 2026-07-05
+last_reviewed: 2026-12-29
 changelog:
   - date: 2026-07-05
     summary: Added to the catalog from the Phala documentation.
+  - date: 2026-12-29
+    summary: Refreshed source quotes against the current vendor pages.
 matrix_coverage:
   - asset: ai-workload-platforms
     functions: [protect]
@@ -28,5 +30,5 @@ matrix_coverage:
     functions: [protect]
     maturity: secondary
     note: Runs agent backends in confidential VMs with sealed keys and private memory so prompts, secrets, and inference data stay protected in use.
-    source: { url: https://phala.com/, tier: official, title: Phala confidential inference, accessed: 2026-07-05, origin: agent, quote: "Run agent backends in a confidential VM with sealed keys, private memory, and verifiable execution." }
+    source: { url: https://phala.com/, tier: official, title: Phala confidential inference, accessed: 2026-12-29, origin: agent, quote: "Prompts and responses are processed inside TEEs, with signed receipts you can verify." }
 primary_cell: { asset: ai-workload-platforms, function: protect }
