@@ -1,0 +1,27 @@
+schema_version: 2
+name: Skyld AI Protection
+aliases: [SkProtect, SkRuntime]
+vendor:
+  value: Skyld
+  source: { url: https://skyld.io/Skyld-raises-15million, tier: official, title: Skyld funding announcement, accessed: 2026-12-30, origin: agent }
+url: https://skyld.io/solutions/ai-protection
+description:
+  value: "Skyld AI Protection: SDK that applies encryption and algebraic transformations so models deployed on devices or on-premises resist extraction, with keys that limit where they run."
+  source: { url: https://skyld.io/solutions/ai-protection, tier: official, title: Skyld AI Protection page, accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [self-hosted]
+  source: { url: https://docs.skyld.io/skprotect/index.html, tier: official, title: SkProtect installation documentation, accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://skyld.io/use-cases/hopevalley-ai/, tier: official, title: Skyld HopeValley AI case study, accessed: 2026-12-30, origin: agent }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Skyld documentation.
+matrix_coverage:
+  - asset: ai-model
+    functions: [protect]
+    maturity: primary
+    note: "Produces a protected copy of a trained model that keeps its original format and stays protected at rest and while running. Models can be bound to a device or GPU, and the key needed to run one can expire."
+    source: { url: https://skyld.io/solutions/ai-protection, tier: official, title: Skyld AI Protection page, accessed: 2026-12-30, origin: agent, quote: "Our SDK safeguards your AI models both at rest and during execution and provides protection against both static and dynamic reverse-engineering." }
+primary_cell: { asset: ai-model, function: protect }

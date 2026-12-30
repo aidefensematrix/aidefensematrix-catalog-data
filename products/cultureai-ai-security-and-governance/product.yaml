@@ -1,0 +1,35 @@
+schema_version: 2
+name: CultureAI AI Security and Governance
+aliases: [CultureAI]
+vendor:
+  value: CultureAI
+  source: { url: https://www.culture.ai/platform, tier: official, title: CultureAI platform page, accessed: 2026-12-30, origin: agent }
+url: https://www.culture.ai/platform
+description:
+  value: "CultureAI AI Security and Governance: Browser and desktop sensors that discover employee AI use and warn on or block prompts carrying sensitive data under per-team policies."
+  source: { url: https://www.culture.ai/platform, tier: official, title: CultureAI platform page, accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [saas]
+  source: { url: https://www.culture.ai/platform/how-it-works, tier: official, title: CultureAI how it works page, accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://www.culture.ai/pricing, tier: official, title: CultureAI pricing, accessed: 2026-12-30, origin: agent }
+compliance_attestations:
+  value: [ISO 27001:2022, Cyber Essentials, Cyber Essentials Plus]
+  source: { url: https://trust.culture.ai/, tier: official, title: CultureAI trust centre, accessed: 2026-12-30, origin: agent, quote: "ISO 27001:2022 Accredited Information security management system." }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the CultureAI documentation.
+matrix_coverage:
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: primary
+    note: "Classifies typed prompts, pastes, and screenshots for personal data, credentials, and confidential content, then warns the user or blocks the submission. Each decision is logged for review."
+    source: { url: https://www.culture.ai/solutions/use-cases/ai-data-leakage, tier: official, title: CultureAI preventing AI data leakage page, accessed: 2026-12-30, origin: agent, quote: "Stop sensitive data leaving in an AI prompt." }
+  - asset: ai-traffic
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: "Finds the AI tools employees use, including personal accounts and AI features inside SaaS apps, and applies allow, warn, or block rules per tool and user group. Dashboards and behavioral baselines track use over time."
+    source: { url: https://www.culture.ai/solutions/use-cases/shadow-ai-discovery, tier: official, title: CultureAI shadow AI discovery page, accessed: 2026-12-30, origin: agent, quote: "CultureAI shows you every AI tool in use, every user, and the data going into it" }
+primary_cell: { asset: runtime-ai-data, function: protect }

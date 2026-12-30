@@ -1,0 +1,40 @@
+schema_version: 2
+name: Aona AI
+aliases: []
+vendor:
+  value: Aona AI
+  source: { url: https://aona.ai/agents/, tier: official, title: Aona AI facts page, accessed: 2026-12-30, origin: agent }
+url: https://aona.ai/product/
+description:
+  value: "Aona AI: Browser plugin and desktop app that inventory the AI tools employees use, limit which tools each team may use, and block or redact sensitive data in prompts and file uploads."
+  source: { url: https://aona.ai/product/, tier: official, title: Aona AI platform page, accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [saas, self-hosted]
+  source: { url: https://aona.ai/trust/, tier: official, title: Aona trust page, accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://aona.ai/info/pricing/, tier: official, title: Aona AI pricing, accessed: 2026-12-30, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type II]
+  source: { url: https://aona.ai/trust/, tier: official, title: Aona trust page, accessed: 2026-12-30, origin: agent, quote: "Aona has completed a SOC 2 Type II examination covering Security, Confidentiality and Availability." }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Aona AI documentation.
+matrix_coverage:
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: primary
+    note: "Checks prompts and file uploads on supported AI tools against configured data policies, then coaches, warns, redacts, or blocks before submission. Vendor pages limit active enforcement to ChatGPT, Claude, Gemini, Copilot, and Bing."
+    source: { url: https://aona.ai/agents/capabilities/, tier: official, title: Aona AI capabilities page, accessed: 2026-12-30, origin: agent, quote: "Active policy enforcement (block, allow, redact) covers the top-tier assistants" }
+  - asset: ai-traffic
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: "Discovers the AI tools employees use on devices with the browser plugin or desktop app installed, matched against a tool catalog, and lets administrators approve, restrict, or block tools by role and team. Security analytics report ongoing use."
+    source: { url: https://aona.ai/agents/capabilities/, tier: official, title: Aona AI capabilities page, accessed: 2026-12-30, origin: agent, quote: "Administrators approve, restrict, or block AI tools by role, team, and data sensitivity." }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify]
+    maturity: adjacent
+    note: "The desktop app inventories AI agents and MCP servers on the local device and reports their posture. The vendor describes this capability as a limited rollout."
+    source: { url: https://aona.ai/agents/capabilities/, tier: official, title: Aona AI capabilities page, accessed: 2026-12-30, origin: agent, quote: "The native endpoint app provides local AI-agent and MCP inventory and posture information in limited rollout." }
+primary_cell: { asset: runtime-ai-data, function: protect }

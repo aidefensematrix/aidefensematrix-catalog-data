@@ -1,0 +1,45 @@
+schema_version: 2
+name: Push Security AI Visibility and Control
+aliases: [Push Security]
+vendor:
+  value: Push Security
+  source: { url: https://trust.pushsecurity.com/, tier: official, title: Push Security trust portal, accessed: 2026-12-30, origin: agent }
+url: https://pushsecurity.com/solution/achieve-security-outcomes/secure-ai
+description:
+  value: "Push Security AI Visibility and Control: Browser extension controls that discover employee AI apps, log AI chats, and warn on or block risky pastes, uploads, logins, and OAuth grants."
+  source: { url: https://pushsecurity.com/solution/achieve-security-outcomes/secure-ai, tier: official, title: Push Security AI security page, accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [saas]
+  source: { url: https://pushsecurity.com/pricing, tier: official, title: Push Security pricing, accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://pushsecurity.com/pricing, tier: official, title: Push Security pricing, accessed: 2026-12-30, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type II, ISO 27001, ISO 27701, Cyber Essentials, TX-RAMP Level 2]
+  source: { url: https://trust.pushsecurity.com/, tier: official, title: Push Security trust portal, accessed: 2026-12-30, origin: agent, quote: "Push Security is certified to ISO/IEC 27001, the international standard for information security management systems (ISMS)." }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Push Security documentation.
+matrix_coverage:
+  - asset: ai-traffic
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: "Discovers AI apps from browser logins, including personal accounts and unmanaged devices, records login methods and usage patterns, and can show a banner on or block unapproved apps by category and user group."
+    source: { url: https://pushsecurity.com/solution/achieve-security-outcomes/secure-ai, tier: official, title: Push Security AI security page, accessed: 2026-12-30, origin: agent, quote: "Push identifies every AI-native and AI-enhanced application accessed across the workforce" }
+  - asset: runtime-ai-data
+    functions: [detect, protect]
+    maturity: primary
+    note: "Matches pasted and typed content against rules for secrets and personal data, and can block file uploads to AI tools by app, user group, and file type. AI prompts and responses can be logged to a SIEM."
+    source: { url: https://pushsecurity.com/solution/achieve-security-outcomes/secure-ai, tier: official, title: Push Security AI security page, accessed: 2026-12-30, origin: agent, quote: "Detect and stop sensitive data being submitted to AI apps" }
+  - asset: ai-agent-identities
+    functions: [identify, protect, detect]
+    maturity: secondary
+    note: "Records the OAuth consent grants that give AI apps access to corporate data, with scopes and approver, and lets administrators warn on, block, or revoke them."
+    source: { url: https://pushsecurity.com/solution/achieve-security-outcomes/secure-ai, tier: official, title: Push Security AI security page, accessed: 2026-12-30, origin: agent, quote: "Security teams can monitor, warn on, or block OAuth consent grants for AI tools" }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect]
+    maturity: adjacent
+    note: "Inventories AI browser extensions with their permissions, spots agentic browsers, and can block connection requests to unapproved MCP servers through a custom detection."
+    source: { url: https://pushsecurity.com/blog/shadow-ai-how-to-discover-govern-and-secure-ai-apps, tier: official, title: Push Security guide to governing AI apps, accessed: 2026-12-30, origin: agent, quote: "Push can block unapproved MCP connection requests in real time." }
+primary_cell: { asset: ai-traffic, function: identify }
