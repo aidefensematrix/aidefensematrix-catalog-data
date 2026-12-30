@@ -27,6 +27,8 @@ changelog:
     summary: Refreshed source citations, coverage notes, and the description, and removed the compliance attestations block. The vendor page lists general availability for November 9, 2026.
   - date: 2026-12-30
     summary: Added AI Coding and Orchestration Tools coverage for the MCP Gateway, Runtime AI Data coverage for session review, and a SOC 2 Type 2 attestation, and refreshed the status source and the workload coverage note.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-workload-platforms
     functions: [protect, detect]
@@ -41,7 +43,7 @@ matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: secondary
-    note: MCP Gateway catalogs enrolled local and remote MCP servers, hides and denies tools outside the role of the caller, grants time-limited write access on approval, and records each MCP request in the audit log.
+    note: "MCP Gateway catalogs enrolled local and remote MCP servers, hides and denies tools outside the role of the caller, grants time-limited write access on approval, and records each MCP request in the audit log. After an agent session ends, classifiers flag risky behavior for review."
     source: { url: https://www.beams.run/mcp-gateway/, tier: official, title: Beams MCP Gateway, accessed: 2026-12-30, origin: agent, quote: "Beams MCP Gateway blocks the write tool for read-only roles and records the attempt." }
   - asset: runtime-ai-data
     functions: [detect]

@@ -21,22 +21,24 @@ last_reviewed: 2026-10-31
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Speakeasy website and documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
     functions: [identify, protect, detect]
     maturity: primary
-    note: Routes agent tool calls through an MCP gateway with a registry of approved servers, applies block policies that reject matching requests and withhold matching results, and builds an inventory of shadow MCP servers seen in agent traffic with approve or deny reviews.
-    source: { url: https://www.speakeasy.com/docs/ai-control-plane/secure/guardrails, tier: official, title: Speakeasy guardrails documentation, accessed: 2026-10-31, origin: agent, quote: "A matching request is rejected before it reaches the server, and a matching result is withheld from the client." }
+    note: "Routes agent tool calls through an MCP gateway with a registry of approved servers, and applies policies that scan tool traffic for secrets and sensitive data, then flag or block matches. Builds an inventory of shadow MCP servers seen in agent traffic with approve or deny reviews."
+    source: { url: https://www.speakeasy.com/docs/ai-control-plane/secure/guardrails, tier: official, title: Speakeasy guardrails documentation, accessed: 2026-12-30, origin: agent, quote: "A matching request is rejected before it reaches the server, and a matching result is withheld from the client." }
   - asset: runtime-ai-data
     functions: [protect, detect, respond]
     maturity: primary
     note: Guardrail policies scan prompts and tool calls in agent sessions for secrets, sensitive data, prompt injection, and destructive tool use, then flag, warn, deny, or quarantine the session until an admin releases it. Findings feed a ranked risk dashboard and a per-finding event log.
     source: { url: https://www.speakeasy.com/docs/ai-control-plane/secure, tier: official, title: Speakeasy security and policy documentation, accessed: 2026-10-31, origin: agent, quote: "Policies scan session interactions for secrets, sensitive data, prompt injection, destructive tool use, and unsanctioned MCP servers, then flag or block what they find." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect]
+    functions: [identify, protect, detect]
     maturity: secondary
-    note: A device agent on enrolled machines reports installed and running coding harnesses, AI assistants, and local models, and admins record an allow or block decision for each MCP-speaking tool at the gateway.
-    source: { url: https://www.speakeasy.com/docs/ai-control-plane/secure/shadow-ai, tier: official, title: Speakeasy shadow AI documentation, accessed: 2026-10-31, origin: agent, quote: "The Harnesses tab lists every agentic coding tool and AI IDE that enrolled devices have reported." }
+    note: "A device agent reports installed and running coding harnesses, AI assistants, and local models, and admins allow or block each MCP-speaking tool at the gateway. Policies scan coding agent sessions and flag destructive tool calls, destructive commands, and use of non-corporate accounts."
+    source: { url: https://www.speakeasy.com/docs/ai-control-plane/secure/shadow-ai, tier: official, title: Speakeasy shadow AI documentation, accessed: 2026-12-30, origin: agent, quote: "The Harnesses tab lists every agentic coding tool and AI IDE that enrolled devices have reported." }
   - asset: ai-agent-identities
     functions: [identify, protect, respond]
     maturity: secondary

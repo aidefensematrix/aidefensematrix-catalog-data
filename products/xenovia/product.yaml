@@ -18,6 +18,8 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the Xenovia Labs documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
@@ -32,6 +34,6 @@ matrix_coverage:
   - asset: ai-traffic
     functions: [identify, protect, detect]
     maturity: secondary
-    note: "Reads identity provider and device management data to list the AI apps employees sign in to or install, marks the ones nothing governs, and, where the integration allows, can turn off sign-in to an app or uninstall it."
+    note: "Reads identity provider and device management data to list the AI apps employees sign in to or install, marks the ungoverned ones, and, where the integration allows, can turn off sign-in to an app or uninstall it. Alert rules notify a team when a policy or guardrail blocks a call or traffic changes."
     source: { url: https://docs.xenovia.io/discovery/integrations, tier: official, title: Xenovia discovery integrations documentation, accessed: 2026-12-30, origin: agent, quote: "See the AI apps your people sign in to and install, from your identity provider and device management." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

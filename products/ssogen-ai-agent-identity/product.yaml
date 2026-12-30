@@ -18,14 +18,16 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the SSOGEN documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect, detect, respond]
+    functions: [identify, protect, respond]
     maturity: primary
     note: "Registers agents with owners and an expiry or review date, and suspends one when its last owner leaves. Tokens are tied to the agent key and last minutes. Acting for a person needs consent. Agent activity is searchable in an audit trail, and kill switches suspend every agent of one type."
     source: { url: https://ssogen.ai/docs/ai-agents/ai-agents-in-ssogen/, tier: official, title: AI agents in SSOGEN, accessed: 2026-12-30, origin: agent, quote: "SSOGEN gives each agent a real identity with an owner, an expiry and an explicit list of what it may reach, and records everything it does." }
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect]
+    functions: [protect]
     maturity: secondary
     note: "A customer-run gateway sits in front of MCP servers and compares each tool call with the scopes the agent was granted, refusing and recording calls outside them. It decides on the tool name and scope and does not make an untrusted MCP server safe."
     source: { url: https://ssogen.ai/ai-agent-identity/, tier: official, title: SSOGEN AI agent identity page, accessed: 2026-12-30, origin: agent, quote: "At SSOGEN Gateway, each tool call to an MCP server is checked against the scopes the agent was granted, per tool, before it reaches the server." }

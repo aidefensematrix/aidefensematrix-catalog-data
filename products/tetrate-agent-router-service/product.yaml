@@ -27,12 +27,14 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [identify, protect]
+    functions: [identify, protect, detect]
     maturity: primary
-    note: Routes LLM traffic across agents and providers, enforcing per-team token budgets and automatic failover while producing unified logs for attribution.
-    source: { url: https://tetrate.io/agent-router-product, tier: official, title: Tetrate Agent Router Product, accessed: 2026-09-22, origin: agent, quote: "Token-aware rate limits and budgets, enforced inline" }
+    note: "Routes LLM traffic across agents and providers, enforcing per-team token budgets and automatic failover while producing unified logs for attribution. Guardrails scan requests for sensitive data and prompt injection."
+    source: { url: https://tetrate.io/agent-router-product, tier: official, title: Tetrate Agent Router Product, accessed: 2026-12-30, origin: agent, quote: "Token-aware rate limits and budgets, enforced inline" }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

@@ -33,6 +33,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: training-data
     functions: [identify, protect]
@@ -42,6 +44,6 @@ matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary
-    note: Applies real-time controls to generative AI prompts and responses with end-to-end observability and audit.
-    source: { url: https://trust3.ai/platform/agent-observability/, tier: official, title: Trust3 AI agent observability, accessed: 2026-09-22, origin: agent, quote: "Every prompt, every tool call, every A2A handoff is logged with the originating user identity attached." }
+    note: "Applies real-time controls to generative AI prompts and responses, detects PII leakage and prompt injection, and alerts on unusual prompt patterns. Prompts and tool calls are logged for audit."
+    source: { url: https://trust3.ai/platform/agent-observability/, tier: official, title: Trust3 AI agent observability, accessed: 2026-12-30, origin: agent, quote: "Every prompt, every tool call, every A2A handoff is logged with the originating user identity attached." }
 primary_cell: { asset: training-data, function: protect }

@@ -25,6 +25,8 @@ changelog:
     summary: Renamed to GenAI Protector Plus; the product was previously listed as WebOrion Protector Plus.
   - date: 2026-10-05
     summary: Renamed to TraceCtrl LLM Guards (previously GenAI Protector Plus) and refreshed the description source citation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -32,8 +34,8 @@ matrix_coverage:
     note: Inspects incoming prompts to filter direct and indirect prompt injection and jailbreaks, blocks PII and sensitive-data leakage in prompts and responses, and moderates hazardous content.
     source: { url: https://www.cloudsine.tech/products/weborion-protector-plus/, tier: official, title: WebOrion Protector Plus product page, accessed: 2026-06-24, origin: reviewed, quote: "Inspect all incoming prompts and filter out the malicious prompts that are direct or indirect prompt attacks, jailbreaks, etc." }
   - asset: ai-traffic
-    functions: [protect]
+    functions: [protect, detect]
     maturity: secondary
-    note: Deploys as a GPU-powered firewall positioned as a security control gateway between AI applications and the model backend.
-    source: { url: https://www.cloudsine.tech/products/weborion-protector-plus/, tier: official, title: WebOrion Protector Plus product page, accessed: 2026-06-24, origin: reviewed, quote: "it is powered by a GPU and serves as a security control gateway between your AI applications and potential threats" }
+    note: "Deploys as a GPU-powered firewall positioned as a security control gateway between AI applications and the model backend. It analyzes traffic patterns to detect anomalies and known threats."
+    source: { url: https://www.cloudsine.tech/products/weborion-protector-plus/, tier: official, title: WebOrion Protector Plus product page, accessed: 2026-12-30, origin: agent, quote: "it is powered by a GPU and serves as a security control gateway between your AI applications and potential threats" }
 primary_cell: { asset: runtime-ai-data, function: protect }

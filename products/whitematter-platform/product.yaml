@@ -27,6 +27,8 @@ changelog:
     summary: Added to the catalog from the QuilrAI platform documentation.
   - date: 2026-11-16
     summary: Renamed to WhiteMatter Platform after the vendor renamed itself from QuilrAI to WhiteMatter, and refreshed source links, quotes, and coverage notes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, protect, detect]
@@ -51,6 +53,6 @@ matrix_coverage:
   - asset: ai-model
     functions: [identify]
     maturity: adjacent
-    note: The map built for each discovered agent records the models it uses alongside its tools and data, so model use across the AI estate is inventoried. Inventory only, with no control applied to the model itself.
-    source: { url: https://whitematter.io/solutions/discovery-and-inventory, tier: official, title: WhiteMatter discovery and inventory, accessed: 2026-11-16, origin: agent, quote: "When WhiteMatter finds an agent, it maps what the agent can actually do: the tools it can call, the models it uses, the data it can touch, how far its reach extends, its system prompt, and the identity it acts under." }
+    note: "The map built for each discovered agent records the models it uses alongside its tools and data, so model use across the AI estate is inventoried. The endpoint agent also checks models as they are fetched."
+    source: { url: https://whitematter.io/solutions/discovery-and-inventory, tier: official, title: WhiteMatter discovery and inventory, accessed: 2026-12-30, origin: agent, quote: "When WhiteMatter finds an agent, it maps what the agent can actually do: the tools it can call, the models it uses, the data it can touch, how far its reach extends, its system prompt, and the identity it acts under." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

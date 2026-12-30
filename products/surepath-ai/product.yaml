@@ -29,6 +29,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-09-22
     summary: "Corrected compliance attestations (erratum): removed the SOC 2 Type 1 entry; updated the post-acquisition name to F5 Workforce AI Security."
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -36,8 +38,8 @@ matrix_coverage:
     note: Inspects AI inputs and outputs in real time and redacts sensitive information before it reaches models, agents, or connected systems, then logs every interaction across public and private models to provide audit trails.
     source: { url: https://www.f5.com/products/workforce-ai-security, tier: official, title: F5 Workforce AI Security, accessed: 2026-09-22, origin: agent, quote: "It identifies and automatically redacts sensitive information like PII, financial data, or intellectual property based on predefined and custom policies." }
   - asset: ai-traffic
-    functions: [identify, protect]
+    functions: [identify, protect, detect]
     maturity: secondary
-    note: Captures AI traffic at the network level without endpoint agents to reveal which AI services are in use, and enforces role- and group-based access policies controlling which models, tools, and data each user can reach.
-    source: { url: https://www.f5.com/products/workforce-ai-security, tier: official, title: F5 Workforce AI Security, accessed: 2026-09-22, origin: agent, quote: "Enforce context-aware policies that route requests to approved enterprise models, block high-risk or prohibited services, and protect sensitive data before it reaches a model." }
+    note: "Captures AI traffic at the network level without endpoint agents to reveal which AI services are in use, and enforces role- and group-based access policies controlling which models, tools, and data each user can reach. It identifies sensitive data in that traffic."
+    source: { url: https://www.f5.com/products/workforce-ai-security, tier: official, title: F5 Workforce AI Security, accessed: 2026-12-30, origin: agent, quote: "Enforce context-aware policies that route requests to approved enterprise models, block high-risk or prohibited services, and protect sensitive data before it reaches a model." }
 primary_cell: { asset: runtime-ai-data, function: protect }

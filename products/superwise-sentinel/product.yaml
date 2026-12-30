@@ -24,6 +24,8 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages.
   - date: 2026-12-07
     summary: Updated a matrix coverage note to cover the output guardrails that check model responses.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -31,8 +33,8 @@ matrix_coverage:
     note: Input guardrails check each prompt where the gateway runs, replacing secrets, credentials, and personal data with a placeholder or blocking the request, and output guardrails for URL and package verification check the model response. Live activity shows each guardrail outcome.
     source: { url: https://docs.superwise.ai/docs/guardrails, tier: official, title: SUPERWISE Sentinel guardrails, accessed: 2026-12-07, origin: agent, quote: "On a match, a guardrail replaces the matched content with a placeholder and forwards, blocks the request so it never reaches the model, flags the interaction and forwards it unchanged" }
   - asset: ai-traffic
-    functions: [protect]
+    functions: [protect, detect]
     maturity: secondary
-    note: A gateway on a PC (Windows app or CLI) or in a team cloud or Kubernetes deployment intercepts traffic from coding tools, apps, and browser chat to OpenAI, Anthropic, Gemini, and compatible endpoints, while a hosted control plane distributes policy and collects metadata.
-    source: { url: https://docs.superwise.ai/docs/architecture, tier: official, title: SUPERWISE Sentinel architecture, accessed: 2026-10-31, origin: agent, quote: "Sentinel gateways that run on your machine or in your own network, where every AI request is inspected." }
+    note: "A gateway on a PC or in a team cloud or Kubernetes deployment intercepts traffic from coding tools, apps, and browser chat to model providers, under policy from a hosted control plane. Guardrails identify personal data and secrets in the traffic, and a live activity view shows each result."
+    source: { url: https://docs.superwise.ai/docs/architecture, tier: official, title: SUPERWISE Sentinel architecture, accessed: 2026-12-30, origin: agent, quote: "Sentinel gateways that run on your machine or in your own network, where every AI request is inspected." }
 primary_cell: { asset: runtime-ai-data, function: protect }
