@@ -28,6 +28,8 @@ changelog:
     summary: Refined matrix coverage.
   - date: 2026-09-22
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -37,8 +39,8 @@ matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]
     maturity: primary
-    note: Protection for homegrown LLM applications via API, SDKs, and a centralized gateway.
-    source: { url: https://www.sentinelone.com/platform/securing-ai-prompt/, tier: official, title: Prompt Security SentinelOne AI Security Platform, accessed: 2026-09-22, origin: agent, quote: "Keep developers productive with GitHub Copilot, Cursor, and Claude Code without exposing IP or secrets" }
+    note: "Monitors AI agents and coding assistants such as GitHub Copilot, Cursor, and Claude Code, keeps secrets and proprietary code out of their prompts, and detects indirect prompt injection against agents."
+    source: { url: https://www.sentinelone.com/platform/securing-ai-prompt/, tier: official, title: Prompt Security SentinelOne AI Security Platform, accessed: 2026-12-30, origin: agent, quote: "Keep developers productive with GitHub Copilot, Cursor, and Claude Code without exposing IP or secrets" }
   - asset: ai-agent-identities
     functions: [protect]
     maturity: secondary

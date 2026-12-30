@@ -34,12 +34,14 @@ changelog:
     summary: Recorded the product name Prisma AIRS AI Gateway, updated the product link, and refreshed a matrix coverage source.
   - date: 2026-12-29
     summary: Updated source links after the vendor retired its feature pages, and refreshed a matrix coverage source quote.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-traffic
     functions: [identify, protect, detect]
     maturity: primary
-    note: Routes traffic to many LLM providers with input and output guardrails and request-level observability.
-    source: { url: https://www.paloaltonetworks.com/ai-security/ai-gateway, tier: official, title: Prisma AIRS AI Gateway, accessed: 2026-11-23, origin: agent, quote: "It gives you complete visibility into all AI activity, governs who and what can access your models, data, and tools, and enforces identity-first security controls on every coding agent, enterprise agent, and copilot, with inline policy enforcement and full auditability built in." }
+    note: "Routes traffic to many LLM providers with input and output guardrails that detect sensitive data and prompt injection, and shows the guardrail verdict for each request."
+    source: { url: https://www.paloaltonetworks.com/ai-security/ai-gateway, tier: official, title: Prisma AIRS AI Gateway, accessed: 2026-12-30, origin: agent, quote: "It gives you complete visibility into all AI activity, governs who and what can access your models, data, and tools, and enforces identity-first security controls on every coding agent, enterprise agent, and copilot, with inline policy enforcement and full auditability built in." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

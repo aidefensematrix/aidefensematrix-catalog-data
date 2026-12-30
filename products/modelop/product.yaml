@@ -18,12 +18,14 @@ last_reviewed: 2026-08-31
 changelog:
   - date: 2026-08-31
     summary: "Added to the catalog from the ModelOp product documentation."
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [govern, identify, protect]
+    functions: [govern, identify, protect, detect]
     maturity: primary
-    note: "Controls mapped to regulatory frameworks with audit evidence, over a registry of AI applications and agents that continuously discovers unregistered AI, with workflows that gate non-compliant actions."
-    source: { url: https://www.modelop.com/enterprise-ai-command-center, tier: official, title: "ModelOp Enterprise AI Command Center", accessed: 2026-08-31, origin: agent, quote: "Map controls to frameworks & regulations." }
+    note: "Controls mapped to regulatory frameworks with audit evidence, over a registry of AI applications and agents that continuously discovers unregistered AI, with workflows that gate non-compliant actions. Monitors agentic systems for drift, bias, prompt vulnerabilities, and other risks."
+    source: { url: https://www.modelop.com/enterprise-ai-command-center, tier: official, title: "ModelOp Enterprise AI Command Center", accessed: 2026-12-30, origin: agent, quote: "Map controls to frameworks & regulations." }
   - asset: ai-model
     functions: [govern, identify, detect]
     maturity: primary

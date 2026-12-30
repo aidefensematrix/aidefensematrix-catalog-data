@@ -21,9 +21,11 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the Scalekit documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect, detect]
+    functions: [identify, protect]
     maturity: primary
     note: "Issues scoped, revocable tokens to agents and MCP clients, with consent in user-authorized flows. Cross-App Access lets an enterprise identity provider authorize agents. A registry lists every client that connects, and auth events can stream to a SIEM."
     source: { url: https://www.scalekit.com/mcp-auth, tier: official, title: "Scalekit MCP Auth", accessed: 2026-12-30, origin: agent, quote: "Agents and automated workflows call your server with scoped OAuth credentials." }

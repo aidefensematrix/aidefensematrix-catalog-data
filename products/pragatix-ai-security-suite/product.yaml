@@ -24,6 +24,8 @@ changelog:
     summary: "Corrected matrix coverage (erratum): added AI app discovery to the AI Traffic row."
   - date: 2026-10-03
     summary: Refreshed two source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [identify, protect, detect]
@@ -38,8 +40,8 @@ matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
     maturity: secondary
-    note: The MCP Gateway brokers agent identities and permissions, granting policy-based access only to approved tools, data, and systems, with just-in-time access and intent-based authorization. Agent ownership is inventoried centrally and agent tool use is tracked in audit trails.
-    source: { url: https://agatsoftware.com/ai-security-overview/guardian-agent/, tier: official, title: Pragatix agent identity and access control, accessed: 2026-08-20, origin: agent, quote: "Broker agent identities and permissions through the MCP Gateway, allowing policy-based access only to approved tools, data, and systems." }
+    note: "The MCP Gateway brokers agent identities and permissions, granting just-in-time, policy-based access only to approved tools, data, and systems. Agent ownership is inventoried centrally, agent tool use is tracked in audit trails, and the suite detects anomalous agent behavior."
+    source: { url: https://agatsoftware.com/ai-security-overview/guardian-agent/, tier: official, title: Pragatix agent identity and access control, accessed: 2026-12-30, origin: agent, quote: "Broker agent identities and permissions through the MCP Gateway, allowing policy-based access only to approved tools, data, and systems." }
   - asset: ai-traffic
     functions: [identify, protect, detect]
     maturity: secondary

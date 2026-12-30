@@ -24,6 +24,8 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
@@ -31,8 +33,8 @@ matrix_coverage:
     note: Discovers agents across cloud and SaaS and maps each to its human owner. Scores risk from privileges, data sensitivity, and behavioral anomalies. Enforces least privilege before an agent acts, natively in Copilot Studio and Google Cloud Agent Gateway, with human approval for sensitive actions.
     source: { url: https://www.silverfort.com/use-cases/secure-ai-agents/, tier: official, title: Secure AI Agents at runtime, accessed: 2026-11-30, origin: agent, quote: "Enforce Least Privilege access policies, defined by agent identity, user context, target application, and action, and resolve every request before it executes: Allow, Deny, Flag or Human review." }
   - asset: ai-traffic
-    functions: [protect]
+    functions: [protect, detect]
     maturity: secondary
-    note: MCP Gateway sits inline between agents and the MCP servers they call, ties each agent session to a human through IdP sign-on, and blocks tool calls outside the authorized scope. Can require human approval before sensitive tool actions run.
-    source: { url: https://www.silverfort.com/platform/ai-agent-security/, tier: official, title: Silverfort AI Agent Security, accessed: 2026-10-26, origin: agent, quote: "Silverfort evaluates against Authorization Planes and Scopes, and denied calls are blocked at the gateway." }
+    note: "MCP Gateway sits inline between agents and the MCP servers they call, ties each agent session to a human through IdP sign-on, and blocks tool calls outside the authorized scope. Policy can also flag a call and alert an administrator, or require human approval before sensitive tool actions run."
+    source: { url: https://www.silverfort.com/platform/ai-agent-security/, tier: official, title: Silverfort AI Agent Security, accessed: 2026-12-30, origin: agent, quote: "Silverfort evaluates against Authorization Planes and Scopes, and denied calls are blocked at the gateway." }
 primary_cell: { asset: ai-agent-identities, function: protect }

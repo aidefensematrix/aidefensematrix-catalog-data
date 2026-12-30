@@ -25,6 +25,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-29
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes and sources.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect]
@@ -34,8 +36,8 @@ matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]
     maturity: secondary
-    note: An MCP gateway proxy authorizes every agent tool call against fine-grained policy, blocks denied calls before they reach the server, and logs each decision.
-    source: { url: https://docs.permit.io/permit-mcp-gateway/overview, tier: official, title: Permit MCP Gateway overview, accessed: 2026-09-22, origin: agent, quote: "the gateway checks each tool call against policy and blocks denied calls before they reach the upstream server." }
+    note: "An MCP gateway proxy authorizes every agent tool call against fine-grained policy, blocks denied calls before they reach the server, and logs each decision. Optional checks flag calls that do not fit the stated task, and a live dashboard shows flagged and blocked calls."
+    source: { url: https://www.permit.io/mcp-gateway, tier: official, title: "Permit.io MCP Gateway", accessed: 2026-12-30, origin: agent, quote: "When a call does not match, the Guardian flags it, and the gateway refuses it." }
   - asset: runtime-ai-data
     functions: [protect]
     maturity: secondary

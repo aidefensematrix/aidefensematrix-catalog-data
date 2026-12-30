@@ -30,12 +30,14 @@ changelog:
     summary: Recorded completion of the Snowflake acquisition, which closed on 2026-06-03.
   - date: 2026-12-02
     summary: Links to retired Natoma pages now point to archived copies, and the acquisition record names Snowflake Cortex AI Gateway as the successor product.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [protect]
+    functions: [protect, detect]
     maturity: primary
-    note: Authenticates AI agents and enforces identity-aware, attribute-based authorization with delegated permissions and Cedar policy, plus a full audit trail of every tool call.
-    source: { url: https://web.archive.org/web/20260717051905/https://natoma.ai/, tier: official, title: Natoma agent authorization (archived 2026-07-17), accessed: 2026-12-02, origin: agent, quote: "Natoma is a fully managed platform that enables AI agents to securely connect to enterprise data and tools." }
+    note: "Authenticates AI agents and enforces identity-aware, attribute-based authorization with delegated permissions and Cedar policy. An activity dashboard shows anomalies and policy violations alongside an audit trail of every tool call."
+    source: { url: https://web.archive.org/web/20260717051905/https://natoma.ai/, tier: official, title: Natoma agent authorization (archived 2026-07-17), accessed: 2026-12-30, origin: agent, quote: "Natoma is a fully managed platform that enables AI agents to securely connect to enterprise data and tools." }
   - asset: ai-coding-orchestration-tools
     functions: [identify]
     maturity: secondary

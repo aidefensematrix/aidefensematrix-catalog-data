@@ -20,17 +20,19 @@ changelog:
     summary: Added to the catalog from the Obot documentation; open source under MIT, with a managed cloud option.
   - date: 2026-12-30
     summary: Updated the product URL, sources, and description, and added AI traffic and runtime AI data coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes and sources.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
-    note: Controls which users and groups can reach each MCP server, tool, and skill, publishes an approved catalog, and logs tool calls. The Sentry component, in beta, inventories AI clients, MCP servers, skills, and plugins on managed devices and can block unapproved local tool calls.
+    note: "Controls which users and groups can reach each MCP server, tool, and skill, and publishes an approved catalog. The Sentry component, in beta, inventories AI clients, MCP servers, and skills on managed devices, can block unapproved local tool calls, and shows administrators which calls were blocked."
     source: { url: https://docs.obot.ai/, tier: official, title: What is Obot?, accessed: 2026-12-30, origin: agent, quote: "Control access to MCP servers, MCP tools, skills, models, and administrative APIs." }
   - asset: ai-traffic
     functions: [protect, detect]
     maturity: secondary
-    note: Routes requests to multiple model providers through one endpoint, limits which models each team can call, stops requests at budget limits, and records each request with user attribution.
-    source: { url: https://obot.ai/llm-gateway/, tier: official, title: Obot LLM Gateway, accessed: 2026-12-30, origin: agent, quote: "Route Claude, GPT, Gemini and your own models through one endpoint" }
+    note: "Routes requests to multiple model providers through one endpoint, limits which models each team can call, and stops requests at budget limits. Guardrails detect secrets, personal data, and other sensitive content in requests and responses and mark the affected requests in the log."
+    source: { url: https://obot.ai/guardrails/, tier: official, title: "Obot guardrails", accessed: 2026-12-30, origin: agent, quote: "Detect, block, redact, or log sensitive content across LLM requests, model responses, and MCP tool calls using built-in guardrails or your existing security tools." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

@@ -27,6 +27,8 @@ changelog:
     summary: Added an AI gateway coverage row, refined functions on the orchestration and model rows, and updated the primary cell.
   - date: 2026-12-30
     summary: Added compliance attestations and AI agent identities coverage, and added the Identify function and a new source to the AI traffic row.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, protect, detect, respond]
@@ -51,6 +53,6 @@ matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, detect]
     maturity: secondary
-    note: Records the owner and permissions of each discovered agent, and traces agent activity to the invoking user, the agent owner, and the identity used on each tool call.
+    note: "Records the owner and permissions of each discovered agent, and traces agent activity to the invoking user, the agent owner, and the identity used on each tool call. It baselines agent behavior to detect anomalies and forwards alerts with the session record."
     source: { url: https://www.onyx.security/platform/ai-observability, tier: official, title: Onyx AI Observability page, accessed: 2026-12-30, origin: agent, quote: "Onyx correlates agent activity to the invoking user and the agent owner, and captures the identity used on each tool and MCP call." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }
