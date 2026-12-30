@@ -1,0 +1,37 @@
+schema_version: 2
+name: ProofLayer
+aliases: [agent-security-scanner-mcp, prooflayer-rules]
+url: https://www.proof-layer.com/
+vendor:
+  value: SineWave AI
+  source: { url: https://www.proof-layer.com/, tier: official, title: ProofLayer homepage, accessed: 2026-12-30, origin: agent }
+description:
+  value: "ProofLayer: Open-source scanner for coding agents, MCP servers, prompts, and AI-suggested packages, with a companion Python library that checks agent and MCP calls at runtime."
+  source: { url: https://github.com/sinewaveai/agent-security-scanner-mcp, tier: official, title: agent-security-scanner-mcp repository, accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [self-hosted, saas]
+  source: { url: https://github.com/sinewaveai/agent-security-scanner-mcp, tier: official, title: agent-security-scanner-mcp repository, accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://github.com/sinewaveai/agent-security-scanner-mcp, tier: official, title: agent-security-scanner-mcp repository, accessed: 2026-12-30, origin: agent }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the ProofLayer documentation.
+matrix_coverage:
+  - asset: ai-coding-orchestration-tools
+    functions: [detect, protect, govern]
+    maturity: primary
+    note: "The scanner audits MCP servers and agent skills before they are installed. The runtime library wraps agent frameworks or proxies MCP calls, scores each call, and can warn, block, or kill it. Its compliance reports map evidence to NIST AI RMF, the EU AI Act, SOC 2, and HIPAA."
+    source: { url: https://github.com/sinewaveai/prooflayer-rules, tier: official, title: prooflayer-rules repository, accessed: 2026-12-30, origin: agent, quote: "scans agent inputs, tool descriptions, tool calls, state updates, outputs, streams, and handoffs" }
+  - asset: ai-generated-code
+    functions: [detect]
+    maturity: secondary
+    note: "Scans code and diffs written by coding agents for injection flaws, unsafe execution, and exposed secrets, and checks suggested imports against package registries to catch invented names."
+    source: { url: https://www.proof-layer.com/code-scanner, tier: official, title: ProofLayer coding agent security page, accessed: 2026-12-30, origin: agent, quote: "Check AI-suggested imports before an attacker can claim a fabricated package name." }
+  - asset: runtime-ai-data
+    functions: [detect, protect]
+    maturity: secondary
+    note: "The runtime library inspects agent inputs, retrieved context, tool arguments, and outputs for prompt injection, jailbreaks, and data exfiltration, and each category can be set to warn or block."
+    source: { url: https://github.com/sinewaveai/prooflayer-rules, tier: official, title: prooflayer-rules repository, accessed: 2026-12-30, origin: agent, quote: "then warns or blocks unsafe behavior before it reaches tools, memory, downstream agents, or users." }
+primary_cell: { asset: ai-coding-orchestration-tools, function: detect }

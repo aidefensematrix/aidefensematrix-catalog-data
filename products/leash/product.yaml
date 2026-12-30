@@ -1,0 +1,41 @@
+schema_version: 2
+name: Leash
+aliases: [OpenLeash]
+url: https://lea.sh/
+vendor:
+  value: Leash
+  source: { url: https://lea.sh/, tier: official, title: Leash homepage, accessed: 2026-12-30, origin: agent }
+description:
+  value: "Leash: Hosted gateway between AI assistants and personal or office Google accounts that allows, holds for approval, or blocks each action, and can undo supported changes for seven days."
+  source: { url: https://lea.sh/, tier: official, title: Leash homepage, accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [saas]
+  source: { url: https://lea.sh/subprocessors, tier: official, title: Leash service providers page, accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://lea.sh/pricing, tier: official, title: Leash pricing page, accessed: 2026-12-30, origin: agent }
+renamed_from:
+  name: OpenLeash
+  date: 2026-10-20
+  source: { url: https://lea.sh/blog/openleash-is-now-leash, tier: official, title: OpenLeash Is Now Leash, accessed: 2026-12-30, origin: agent, quote: "This is more than a shorter name. It marks a new phase" }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Leash documentation.
+matrix_coverage:
+  - asset: ai-coding-orchestration-tools
+    functions: [protect, detect, recover]
+    maturity: primary
+    note: "Checks each action a connected assistant asks for in Gmail, Drive, Calendar, or read-only Contacts, then lets it run, asks the user on their phone, or stops it. An activity view shows what each did, and supported changes can be reversed within seven days. Covers only actions routed through Leash."
+    source: { url: https://lea.sh/, tier: official, title: Leash homepage, accessed: 2026-12-30, origin: agent, quote: "Before your AI pays, sends or shares something important, you get a tap on your phone. Nothing moves until you say yes." }
+  - asset: ai-agent-identities
+    functions: [protect]
+    maturity: secondary
+    note: "Holds the Google account connections and gives each assistant its own revocable connection, which the user can limit to viewing, restrict by action, or revoke. The user can also pause a whole provider."
+    source: { url: https://lea.sh/google-workspace, tier: official, title: Leash Google Workspace connections page, accessed: 2026-12-30, origin: agent, quote: "You can limit an individual AI to View only, disable particular actions, pause a provider, or revoke an AI connection." }
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: secondary
+    note: "Looks for passwords, identity documents, and instructions hidden in email content, and asks for approval or blocks the action according to the user settings. Configured checks may send relevant content to a third-party decision model."
+    source: { url: https://lea.sh/, tier: official, title: Leash homepage, accessed: 2026-12-30, origin: agent, quote: "Passwords, IDs and scams hidden in emails never get past Leash." }
+primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

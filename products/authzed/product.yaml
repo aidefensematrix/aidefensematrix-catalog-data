@@ -1,0 +1,40 @@
+schema_version: 2
+name: AuthZed
+aliases: [SpiceDB]
+url: https://authzed.com/
+vendor:
+  value: AuthZed
+  source: { url: https://authzed.com/, tier: official, title: "AuthZed homepage", accessed: 2026-12-30, origin: agent }
+description:
+  value: "AuthZed: Permissions database, built on open-source SpiceDB, that checks which documents a RAG pipeline may pass to a model and which tools an AI agent may use."
+  source: { url: https://authzed.com/, tier: official, title: "AuthZed homepage", accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [saas, self-hosted]
+  source: { url: https://authzed.com/docs/authzed/guides/picking-a-product, tier: official, title: "AuthZed product guide", accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://github.com/authzed/spicedb, tier: official, title: "SpiceDB repository", accessed: 2026-12-30, origin: agent }
+compliance_attestations:
+  value: [SOC 2, SOC 3]
+  source: { url: https://security.authzed.com/, tier: official, title: "AuthZed Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 SOC 3" }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the AuthZed documentation.
+matrix_coverage:
+  - asset: runtime-ai-data
+    functions: [protect]
+    maturity: primary
+    note: "A LangChain and LangGraph library checks retrieved documents against the permissions of the requesting user and drops the ones that person cannot see before they reach the model."
+    source: { url: https://authzed.com/docs/spicedb/integrations/langchain-spicedb, tier: official, title: "SpiceDB LangChain and LangGraph documentation", accessed: 2026-12-30, origin: agent, quote: "Documents are first retrieved based on semantic similarity, then filtered through SpiceDB permission checks before being passed to your LLM." }
+  - asset: ai-agent-identities
+    functions: [protect, detect]
+    maturity: primary
+    note: "Represents each agent as a subject in the permission model, so an application can check what the agent may do, and for how long, before it acts. The managed service logs every permission check and policy change."
+    source: { url: https://authzed.com/, tier: official, title: "AuthZed homepage", accessed: 2026-12-30, origin: agent, quote: "Model agents as first-class subjects with scoped, time-bound, audited access." }
+  - asset: ai-coding-orchestration-tools
+    functions: [protect]
+    maturity: secondary
+    note: "With Open Agent Primitives, SpiceDB permissions decide whether each MCP tool call goes through, and a call can wait for a person to approve access."
+    source: { url: https://authzed.com/docs/spicedb/tutorials/secure-mcp-tool-calls, tier: official, title: "SpiceDB MCP tool call tutorial", accessed: 2026-12-30, origin: agent, quote: "checks every tool call in SpiceDB as the person asking, before the call reaches the server." }
+primary_cell: { asset: runtime-ai-data, function: protect }

@@ -1,0 +1,35 @@
+schema_version: 2
+name: Scalekit MCP Auth
+aliases: [Scalekit Auth for MCP]
+url: https://www.scalekit.com/mcp-auth
+vendor:
+  value: Scalekit
+  source: { url: https://www.scalekit.com/mcp-auth, tier: official, title: "Scalekit MCP Auth", accessed: 2026-12-30, origin: agent }
+description:
+  value: "Scalekit MCP Auth: OAuth 2.1 authorization server for MCP servers that handles client registration, user consent, and scoped tokens for AI agents and the people using them."
+  source: { url: https://docs.scalekit.com/authenticate/mcp/quickstart/, tier: official, title: "Scalekit MCP Auth quickstart", accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [saas, self-hosted]
+  source: { url: https://www.scalekit.com/mcp-auth, tier: official, title: "Scalekit MCP Auth", accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://www.scalekit.com/pricing/auth-for-saas, tier: official, title: "Scalekit authentication pricing", accessed: 2026-12-30, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001]
+  source: { url: https://www.scalekit.com/trust-center, tier: official, title: "Scalekit Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type 2 and ISO 27001 certified" }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Scalekit documentation.
+matrix_coverage:
+  - asset: ai-agent-identities
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: "Issues scoped, revocable tokens to agents and MCP clients, with consent in user-authorized flows. Cross-App Access lets an enterprise identity provider authorize agents. A registry lists every client that connects, and auth events can stream to a SIEM."
+    source: { url: https://www.scalekit.com/mcp-auth, tier: official, title: "Scalekit MCP Auth", accessed: 2026-12-30, origin: agent, quote: "Agents and automated workflows call your server with scoped OAuth credentials." }
+  - asset: ai-coding-orchestration-tools
+    functions: [protect]
+    maturity: secondary
+    note: "The MCP server validates the access token on each client request. It can also check scopes for each tool, so a client without the right scope cannot call that tool."
+    source: { url: https://docs.scalekit.com/authenticate/mcp/quickstart/, tier: official, title: "Scalekit MCP Auth quickstart", accessed: 2026-12-30, origin: agent, quote: "secure your MCP server so that only authenticated and authorized users can access your tools through AI hosts like Claude Desktop, Cursor, or VS Code." }
+primary_cell: { asset: ai-agent-identities, function: protect }
