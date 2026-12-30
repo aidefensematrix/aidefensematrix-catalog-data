@@ -1,0 +1,32 @@
+schema_version: 2
+name: Cisco Project Quarry
+aliases: [Project Quarry, Quarry]
+url: https://github.com/cisco-ai-defense/project-quarry
+vendor:
+  value: Cisco
+  source: { url: https://github.com/cisco-ai-defense/project-quarry, tier: official, title: "cisco-ai-defense/project-quarry", accessed: 2026-12-30, origin: agent }
+description:
+  value: "Cisco Project Quarry: Open-source rule language and scanner for finding threats in AI agent conversations, including sequences of messages and tool calls."
+  source: { url: https://github.com/cisco-ai-defense/project-quarry, tier: official, title: "cisco-ai-defense/project-quarry", accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [self-hosted]
+  source: { url: https://github.com/cisco-ai-defense/project-quarry, tier: official, title: "cisco-ai-defense/project-quarry", accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://github.com/cisco-ai-defense/project-quarry, tier: official, title: "cisco-ai-defense/project-quarry", accessed: 2026-12-30, origin: agent }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Cisco documentation.
+matrix_coverage:
+  - asset: ai-coding-orchestration-tools
+    functions: [detect]
+    maturity: primary
+    note: "Rules match agent tool calls, tool results, and the order of events, such as a sensitive file read followed by an outbound request."
+    source: { url: https://github.com/cisco-ai-defense/project-quarry/blob/main/docs/how-quarry-works.md, tier: official, title: "How Quarry works", accessed: 2026-12-30, origin: agent, quote: "Rules test message text, structured tool arguments, tool results, counts, and event order." }
+  - asset: runtime-ai-data
+    functions: [detect]
+    maturity: secondary
+    note: "Rules also test the text of prompts and responses with patterns or an optional configured model, and a scan can return the evidence behind a match."
+    source: { url: https://github.com/cisco-ai-defense/project-quarry/blob/main/docs/how-quarry-works.md, tier: official, title: "How Quarry works", accessed: 2026-12-30, origin: agent, quote: "Rules test message text, structured tool arguments, tool results, counts, and event order." }
+primary_cell: { asset: ai-coding-orchestration-tools, function: detect }

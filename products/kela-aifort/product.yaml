@@ -1,0 +1,32 @@
+schema_version: 2
+name: KELA AiFort
+aliases: [AiFort]
+url: https://www.kelacyber.com/platform/ai-trust-risk-and-security-management/
+vendor:
+  value: KELA
+  source: { url: https://aws.amazon.com/marketplace/pp/prodview-llaxvo35sbjqm, tier: official, title: "AiFort Platform on AWS Marketplace", accessed: 2026-12-30, origin: agent }
+description:
+  value: "KELA AiFort: Automated red teaming for LLM applications that uses attack techniques gathered from cybercrime sources, with real-time prompt filtering."
+  source: { url: https://www.kelacyber.com/platform/ai-trust-risk-and-security-management/, tier: official, title: "KELA AiFort", accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [saas]
+  source: { url: https://aws.amazon.com/marketplace/pp/prodview-llaxvo35sbjqm, tier: official, title: "AiFort Platform on AWS Marketplace", accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://aws.amazon.com/marketplace/pp/prodview-llaxvo35sbjqm, tier: official, title: "AiFort Platform on AWS Marketplace", accessed: 2026-12-30, origin: agent }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the KELA documentation.
+matrix_coverage:
+  - asset: ai-model
+    functions: [detect]
+    maturity: primary
+    note: "AiFort RED attacks hosted and fine-tuned models and RAG applications with prompt injection, jailbreaks, and data extraction before and after deployment, and reports reproducible findings."
+    source: { url: https://www.kelacyber.com/platform/ai-trust-risk-and-security-management/, tier: official, title: "KELA AiFort", accessed: 2026-12-30, origin: agent, quote: "AiFort tests hosted models, fine-tuned models and retrieval-based applications through their APIs, with no changes to your stack." }
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: secondary
+    note: "AiFort PROTECT detects risky prompts to generative AI applications and filters them in real time."
+    source: { url: https://www.kelacyber.com/platform/ai-trust-risk-and-security-management/, tier: official, title: "KELA AiFort", accessed: 2026-12-30, origin: agent, quote: "Helps organizations detect and mitigate AI risks with real-time AI prompt filtering." }
+primary_cell: { asset: ai-model, function: detect }
