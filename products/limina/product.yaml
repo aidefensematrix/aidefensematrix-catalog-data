@@ -9,8 +9,8 @@ description:
   value: "Limina: PII, PHI, and PCI detection and redaction that de-identifies text, images, and audio before it reaches a model, via API or a self-hosted container."
   source: { url: https://www.getlimina.ai/en/products/data-de-identification, tier: official, title: Limina data de-identification page, accessed: 2026-06-25, origin: reviewed }
 deployment:
-  value: [saas, self-hosted]
-  source: { url: https://www.getlimina.ai/en/products/data-de-identification, tier: official, title: Limina data de-identification page, accessed: 2026-06-25, origin: reviewed }
+  value: [saas, self-hosted, hybrid]
+  source: { url: https://www.getlimina.ai/en/pricing, tier: official, title: Limina pricing page, accessed: 2026-12-30, origin: agent }
 status:
   value: active
   source: { url: https://www.getlimina.ai/en/blog/private-ai-rebrands-limina-sensitive-data-privacy, tier: official, title: Private AI rebrands to Limina, accessed: 2026-06-25, origin: reviewed }
@@ -18,10 +18,12 @@ renamed_from:
   name: Private AI
   date: 2026-03-05
   source: { url: https://www.getlimina.ai/en/blog/private-ai-rebrands-limina-sensitive-data-privacy, tier: official, title: Private AI rebrands to Limina, accessed: 2026-06-25, origin: reviewed }
-last_reviewed: 2026-06-25
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-25
     summary: Added to the catalog from the Limina documentation.
+  - date: 2026-12-30
+    summary: Added hybrid deployment and updated the deployment source.
 matrix_coverage:
   - asset: training-data
     functions: [protect]

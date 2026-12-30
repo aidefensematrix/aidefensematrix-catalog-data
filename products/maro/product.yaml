@@ -14,19 +14,24 @@ deployment:
 status:
   value: active
   source: { url: https://seekmaro.com/pricing, tier: official, title: Maro pricing, accessed: 2026-07-03, origin: reviewed }
-last_reviewed: 2026-07-03
+compliance_attestations:
+  value: [SOC 2 Type 1]
+  source: { url: https://seekmaro.com/, tier: official, title: Maro homepage, accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type I Complete" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-03
     summary: Added to the catalog from the Maro product documentation.
+  - date: 2026-12-30
+    summary: Moved shadow AI discovery to the AI Traffic row, added detection coverage for runtime AI data, and added the SOC 2 Type 1 attestation.
 matrix_coverage:
   - asset: runtime-ai-data
-    functions: [protect]
+    functions: [protect, detect]
     maturity: primary
-    note: Applies semantic data-loss controls at every prompt and browser interaction, guiding or blocking risky sharing into AI tools in real time.
-    source: { url: https://seekmaro.com/pricing, tier: official, title: Maro pricing, accessed: 2026-07-03, origin: reviewed, quote: "Real-time semantic DLP at every prompt and browser interaction. Guide or block in the moment." }
-  - asset: ai-coding-orchestration-tools
+    note: Applies semantic data-loss controls at every prompt and browser interaction, guiding or blocking risky sharing into AI tools in real time, and flags AI interactions that break policy for violation review.
+    source: { url: https://seekmaro.com/pricing, tier: official, title: Maro pricing, accessed: 2026-12-30, origin: agent, quote: "Real-time semantic DLP at every prompt and browser interaction. Guide or block in the moment." }
+  - asset: ai-traffic
     functions: [identify]
     maturity: secondary
     note: Discovers shadow AI usage across the workforce down to the specific tool, use case, data, and prompt.
-    source: { url: https://seekmaro.com/pricing, tier: official, title: Maro pricing, accessed: 2026-07-03, origin: reviewed, quote: "We surface shadow AI usage down to the tool, use case, data and prompt" }
+    source: { url: https://seekmaro.com/pricing, tier: official, title: Maro pricing, accessed: 2026-12-30, origin: agent, quote: "We surface shadow AI usage down to the tool, use case, data and prompt" }
 primary_cell: { asset: runtime-ai-data, function: protect }

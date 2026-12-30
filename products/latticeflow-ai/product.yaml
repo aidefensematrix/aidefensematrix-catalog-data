@@ -5,8 +5,8 @@ vendor:
   source: { url: https://latticeflow.ai/company/about, tier: official, title: LatticeFlow AI about page, accessed: 2026-06-10, origin: reviewed }
 url: https://latticeflow.ai/platform
 description:
-  value: "LatticeFlow AI: AI governance platform that discovers AI systems, runs technical evaluations and automated red-team security scans, and maps evidence to 20+ compliance frameworks."
-  source: { url: https://latticeflow.ai/platform, tier: official, title: LatticeFlow AI platform page, accessed: 2026-06-10, origin: reviewed }
+  value: "LatticeFlow AI: AI governance platform that discovers AI systems, runs technical evaluations and automated red-team security scans, and maps evidence to 40+ frameworks."
+  source: { url: https://latticeflow.ai/solutions, tier: official, title: LatticeFlow AI solutions page, accessed: 2026-12-30, origin: agent }
 deployment:
   value: [saas, self-hosted]
   source: { url: https://latticeflow.ai/platform, tier: official, title: LatticeFlow AI platform page, accessed: 2026-06-10, origin: reviewed }
@@ -14,21 +14,28 @@ status:
   value: active
   source: { url: https://latticeflow.ai/, tier: official, title: LatticeFlow AI homepage, accessed: 2026-06-10, origin: reviewed }
 compliance_attestations:
-  value: [SOC 2 Type 1]
-  source: { url: https://latticeflow.ai/news/latticeflow-ai-achieving-soc-2-type-1-attestation, tier: official, title: LatticeFlow AI SOC 2 Type 1 attestation, accessed: 2026-06-13, origin: reviewed, quote: "LatticeFlow AI is now SOC 2 Type 1 attested, with Type 2 readiness already underway." }
-last_reviewed: 2026-06-10
+  value: [SOC 2 Type 2]
+  source: { url: https://latticeflow.ai/platform, tier: official, title: LatticeFlow AI platform page, accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type 2 audited, your data stays private." }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the LatticeFlow AI documentation.
+  - date: 2026-12-30
+    summary: Updated the compliance attestation to SOC 2 Type 2 and the framework count to 40+, added identify and detect coverage for agents, and added detect coverage for runtime AI data.
 matrix_coverage:
   - asset: ai-model
     functions: [govern, identify, detect]
     maturity: primary
-    note: Discovers AI assets, runs 100+ evaluations mapped to 20+ frameworks such as the EU AI Act and NIST, scans for vulnerabilities via automated red-teaming aligned with OWASP and MITRE, and continuously monitors risk for audit-ready governance evidence.
-    source: { url: https://latticeflow.ai/platform, tier: official, title: LatticeFlow AI platform page, accessed: 2026-07-05, origin: agent, quote: "LatticeFlow AI includes 20+ customizable governance frameworks and 100+ ready-to-run evaluations mapped to standards like OWASP and MITRE." }
+    note: Discovers AI assets, assesses models against controls drawn from frameworks such as the EU AI Act and NIST AI RMF, red-teams models for vulnerabilities, and reassesses risk on a recurring basis for audit-ready governance evidence.
+    source: { url: https://latticeflow.ai/solutions, tier: official, title: LatticeFlow AI solutions page, accessed: 2026-12-30, origin: agent, quote: "LatticeFlow AI independently evaluates frontier and foundation models for capabilities, safety, security and regulatory alignment." }
   - asset: ai-coding-orchestration-tools
-    functions: [govern]
+    functions: [govern, identify, detect]
     maturity: secondary
-    note: Discovers, evaluates, and governs risk for autonomous agentic AI systems alongside foundation models and custom generative AI applications.
-    source: { url: https://latticeflow.ai/use-cases/our-use-cases, tier: official, title: LatticeFlow AI use cases page, accessed: 2026-06-10, origin: reviewed, quote: "Control your AI Risk by evaluating and monitoring against frameworks with the deepest technical controls, producing audit-ready evidence you can trust for compliance, risk, and board-level decisions." }
+    note: Inventories agents across cloud and on-premises environments, tests them against attack scenarios, and maps the results to agent frameworks such as the OWASP Agentic Top 10 and AIUC-1.
+    source: { url: https://latticeflow.ai/solutions, tier: official, title: LatticeFlow AI solutions page, accessed: 2026-12-30, origin: agent, quote: "LatticeFlow AI assesses agents against real-world attack scenarios and translates agentic AI frameworks, including the OWASP Agentic Top 10, AIUC-1, NIST and the EU AI Act, into measurable technical controls." }
+  - asset: runtime-ai-data
+    functions: [detect]
+    maturity: secondary
+    note: Tests generative AI applications and RAG pipelines for prompt injection, jailbreaks, data leakage, and hallucinations, and monitors for the same issues in use. Findings feed into the risk inventory.
+    source: { url: https://latticeflow.ai/use-cases/our-use-cases, tier: official, title: LatticeFlow AI use cases page, accessed: 2026-12-30, origin: agent, quote: "Monitor, detect, and mitigate issues such as hallucinations, bias, or data leakage to strengthen performance and trust." }
 primary_cell: { asset: ai-model, function: govern }

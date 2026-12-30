@@ -14,7 +14,7 @@ deployment:
 status:
   value: active
   source: { url: https://github.com/perplexityai/numbat, tier: official, title: Numbat repository, accessed: 2026-07-30, origin: agent }
-last_reviewed: 2026-07-30
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-30
     summary: Added to the catalog from the Numbat repository documentation, released under Apache 2.0 and at an early version.
