@@ -1,0 +1,45 @@
+schema_version: 2
+name: Nightfall AI Security
+aliases: [Nightfall AI Agent Security]
+url: https://www.nightfall.ai/products/ai-security
+vendor:
+  value: Nightfall AI
+  source: { url: https://www.nightfall.ai/products/ai-security, tier: official, title: "Nightfall AI Security", accessed: 2026-12-30, origin: agent }
+description:
+  value: "Nightfall AI Security: Finds AI agents and MCP servers, inspects prompts and tool calls for sensitive data, and blocks what policy forbids."
+  source: { url: https://www.nightfall.ai/products/ai-security, tier: official, title: "Nightfall AI Security", accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [saas]
+  source: { url: https://www.nightfall.ai/security, tier: official, title: "Nightfall security", accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://www.nightfall.ai/blog/september-2026-product-updates, tier: official, title: "Nightfall September 2026 product updates", accessed: 2026-12-30, origin: agent, quote: "All five releases are generally available to Nightfall customers today." }
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://www.nightfall.ai/security, tier: official, title: "Nightfall security", accessed: 2026-12-30, origin: agent, quote: "Nightfall has achieved SOC 2 Type 2 compliance." }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Nightfall AI documentation.
+matrix_coverage:
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: primary
+    note: "Classifies prompts, tool calls, and tool responses for personal data, secrets, and source code. In Claude, inference hooks block policy violations before the model reads them, and model responses are only monitored and logged. The vendor also lists prompt injection interception."
+    source: { url: https://www.nightfall.ai/products/ai-security, tier: official, title: "Nightfall AI Security", accessed: 2026-12-30, origin: agent, quote: "inspects every prompt, tool call and tool response before Claude reads it, and blocks what policy forbids." }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: "Inventories local and remote MCP servers and scores their risk. A gateway limits agents to approved servers and removes destructive tools. The endpoint agent adds hooks for Cursor, Claude Code, and VS Code and can block command-line transfers."
+    source: { url: https://www.nightfall.ai/products/ai-security, tier: official, title: "Nightfall AI Security", accessed: 2026-12-30, origin: agent, quote: "Automatically discover and catalog all MCP servers across Claude Desktop, Cursor, VS Code, and custom integrations." }
+  - asset: ai-traffic
+    functions: [identify, protect, detect]
+    maturity: secondary
+    note: "Watches employee AI use in the browser and on the endpoint, flags unapproved AI tools, and stops sensitive data from reaching personal ChatGPT accounts and other unmanaged AI apps."
+    source: { url: https://www.nightfall.ai/products/ai-security, tier: official, title: "Nightfall AI Security", accessed: 2026-12-30, origin: agent, quote: "stop corporate data leaving through personal ChatGPT, unmanaged copilots, and browser AI tools" }
+  - asset: ai-agent-identities
+    functions: [protect]
+    maturity: secondary
+    note: "The MCP gateway supplies the credential for each approved server so developers do not store API keys in configuration files, and role-based rules decide which tools each group can use."
+    source: { url: https://www.nightfall.ai/blog/september-2026-product-updates, tier: official, title: "Nightfall September 2026 product updates", accessed: 2026-12-30, origin: agent, quote: "Credentials for downstream MCP servers are brokered by the gateway and encrypted per tenant with AWS KMS." }
+primary_cell: { asset: runtime-ai-data, function: protect }

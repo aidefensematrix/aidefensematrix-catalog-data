@@ -1,0 +1,42 @@
+schema_version: 2
+name: APERION Smartflow
+aliases: [LangSmart Smartflow]
+url: https://aperion.ai/products/smartflow
+vendor:
+  value: APERION
+  source: { url: https://aperion.ai/ai-governance/, tier: official, title: APERION AI governance page, accessed: 2026-12-30, origin: agent }
+description:
+  value: "APERION Smartflow: Self-hosted control plane that applies policy to prompts, responses, and MCP tool calls, holds risky agent actions for human approval, and keeps a tamper-evident audit record."
+  source: { url: https://aperion.ai/ai-governance/, tier: official, title: APERION AI governance page, accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [self-hosted]
+  source: { url: https://aperion.ai/products/smartflow, tier: official, title: Smartflow product page, accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://aperion.ai/docs/smartflow-1.23-release.html, tier: official, title: Smartflow 1.23 release notes, accessed: 2026-12-30, origin: agent }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the APERION documentation.
+matrix_coverage:
+  - asset: ai-traffic
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: "Sits between applications or agents and the models they call. Checks each request and response against policy, counts calls toward per-person spend caps, and turns routed traffic into an inventory of which models are called and by whom."
+    source: { url: https://aperion.ai/products/smartflow, tier: official, title: Smartflow product page, accessed: 2026-12-30, origin: agent, quote: "Inline policy at every prompt, response, and MCP tool call." }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect, detect]
+    maturity: secondary
+    note: "Limits MCP servers and their tools by group. Pins tool definitions on first use, scans descriptions for poisoning, drops changed tools from the list, and flags or denies chains that move a secret to an outbound tool."
+    source: { url: https://aperion.ai/docs/smartflow-1.20-release.html, tier: official, title: Smartflow 1.20 release notes, accessed: 2026-12-30, origin: agent, quote: "A hit is stamped and, under quarantine , the tool is dropped from the list before an agent ever sees it." }
+  - asset: ai-agent-identities
+    functions: [protect]
+    maturity: secondary
+    note: "Ties an agent to the person it acts for. An optional regulated profile refuses MCP and agent-to-agent calls unless that person passed identity proofing recently enough, and seals each denial into the audit chain."
+    source: { url: https://aperion.ai/docs/smartflow-1.20-release.html, tier: official, title: Smartflow 1.20 release notes, accessed: 2026-12-30, origin: agent, quote: "agent bound to an IAL2-fresh human for A2A + MCP egress, denies sealed" }
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: secondary
+    note: "Inspects prompts against policy, redacts sensitive content before it reaches a model, and blocks chosen data categories from reaching unsanctioned tools."
+    source: { url: https://aperion.ai/solutions-shadow-ai/, tier: official, title: APERION shadow AI solution page, accessed: 2026-12-30, origin: agent, quote: "Redact sensitive content inline before it reaches a model rather than refusing the request outright." }
+primary_cell: { asset: ai-traffic, function: protect }
