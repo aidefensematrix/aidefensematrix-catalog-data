@@ -1,0 +1,47 @@
+schema_version: 2
+name: Adeptiv AI
+vendor:
+  value: Adeptiv AI
+  source: { url: https://adeptiv.ai/about-us/, tier: official, title: About Adeptiv AI, accessed: 2026-12-29, origin: agent }
+aliases: [Adeptiv AI Gateway]
+url: https://adeptiv.ai/
+description:
+  value: "Adeptiv AI: Governance platform that inventories AI systems and agents, maps them to AI regulations, monitors them at runtime, and gates agent model and tool calls."
+  source: { url: https://adeptiv.ai/, tier: official, title: Adeptiv AI homepage, accessed: 2026-12-29, origin: agent }
+deployment:
+  value: [saas, self-hosted]
+  source: { url: https://adeptiv.ai/pricing/, tier: official, title: Adeptiv AI pricing, accessed: 2026-12-29, origin: agent }
+status:
+  value: active
+  source: { url: https://adeptiv.ai/pricing/, tier: official, title: Adeptiv AI pricing, accessed: 2026-12-29, origin: agent }
+last_reviewed: 2026-12-29
+changelog:
+  - date: 2026-12-29
+    summary: Added to the catalog from the Adeptiv AI product and pricing pages.
+matrix_coverage:
+  - asset: ai-coding-orchestration-tools
+    functions: [govern, identify, detect]
+    maturity: primary
+    note: Registers AI agents and use cases with their owners, maps each one to regulations and policy controls with audit evidence, and evaluates agents for prompt injection and behavioral drift.
+    source: { url: https://adeptiv.ai/llm-agent-risks-evaluation/, tier: official, title: Adeptiv AI agent risk evaluation, accessed: 2026-12-29, origin: agent, quote: "Map agent deployments to 40+ global AI regulations. Generate audit-ready compliance reports with evidence trails linked directly to platform controls." }
+  - asset: ai-traffic
+    functions: [identify, protect, respond]
+    maturity: primary
+    note: Gateway sits in the path of agent model and tool calls and allows, escalates, or denies each one by runtime rule, and can pause a model route mid-execution. Discovery covers unsanctioned AI tools and vendor AI across cloud, SaaS, and code repositories.
+    source: { url: https://adeptiv.ai/, tier: official, title: Adeptiv AI homepage, accessed: 2026-12-29, origin: agent, quote: "The gateway intercepts model and tool calls to allow, escalate or deny them through runtime rules." }
+  - asset: ai-agent-identities
+    functions: [identify, protect, detect, respond]
+    maturity: secondary
+    note: Inventories agents with ownership tags, issues credentials and tool access through the gateway, flags agents whose autonomy or tools exceed their declared scope, and pauses a single agent or a class of agents.
+    source: { url: https://adeptiv.ai/, tier: official, title: Adeptiv AI homepage, accessed: 2026-12-29, origin: agent, quote: "Credentials and tool access are issued by the gateway, so an agent cannot route around it." }
+  - asset: ai-model
+    functions: [govern, identify, detect]
+    maturity: secondary
+    note: Keeps a central register of models, assesses third-party model and AI vendors before adoption, and monitors deployed models for drift.
+    source: { url: https://adeptiv.ai/platform/, tier: official, title: Adeptiv AI platform page, accessed: 2026-12-29, origin: agent, quote: "Adeptiv assesses every third-party AI system, model, and embedded AI application." }
+  - asset: runtime-ai-data
+    functions: [detect]
+    maturity: secondary
+    note: Observability SDK scores production traces for prompt attacks, sensitive data exposure, hallucination, and bias.
+    source: { url: https://adeptiv.ai/platform/, tier: official, title: Adeptiv AI platform page, accessed: 2026-12-29, origin: agent, quote: "monitors AI systems at runtime, detecting hallucinations, bias, PII exposure, prompt attacks, and enforcing governance." }
+primary_cell: { asset: ai-coding-orchestration-tools, function: govern }
