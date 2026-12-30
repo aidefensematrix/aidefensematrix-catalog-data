@@ -6,22 +6,29 @@ vendor:
   value: AstraSync
   source: { url: https://astrasync.ai/, tier: official, title: AstraSync KYA Platform, accessed: 2026-06-14, origin: reviewed }
 description:
-  value: "AstraSync: Know Your Agent platform that registers AI agents as verifiable identities with cryptographic credentials and permission boundaries, plus continuously updated trust scores for verification."
-  source: { url: https://astrasync.ai/, tier: official, title: AstraSync KYA Platform, accessed: 2026-06-14, origin: reviewed }
+  value: "AstraSync: Know Your Agent service that registers AI agents as verifiable identities with permission boundaries and trust scores, then allows, denies, or escalates their requests by policy."
+  source: { url: https://astrasync.ai/, tier: official, title: AstraSync KYA Platform, accessed: 2026-12-30, origin: agent }
 deployment:
   value: [saas]
   source: { url: https://astrasync.ai/, tier: official, title: AstraSync KYA Platform, accessed: 2026-06-14, origin: reviewed }
 status:
   value: active
   source: { url: https://astrasync.ai/, tier: official, title: AstraSync KYA Platform, accessed: 2026-06-14, origin: reviewed }
-last_reviewed: 2026-06-14
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-14
     summary: Added to the catalog from the AstraSync documentation.
+  - date: 2026-12-30
+    summary: Updated the description, added policy enforcement on agent requests, and added coverage for coding agent tool calls.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify]
+    functions: [identify, protect]
     maturity: primary
-    note: Registers AI agents as verifiable identities with cryptographic credentials and permission boundaries, and maintains continuously updated trust scores so counterparties can verify an agent before and during deployment.
-    source: { url: https://astrasync.ai/docs, tier: official, title: AstraSync KYA Documentation, accessed: 2026-06-14, origin: reviewed, quote: "enterprise-grade identity verification and trust management for AI agents and developers" }
+    note: Registers AI agents as verifiable identities tied to an accountable owner, with permission boundaries and live trust scores. A verification gateway checks each agent request against those boundaries and allows it, denies it, or holds it for a person.
+    source: { url: https://astrasync.ai/features, tier: official, title: AstraSync Use Cases, accessed: 2026-12-30, origin: agent, quote: "Every agent in your organization sits in one registry with a live trust score against your policy threshold." }
+  - asset: ai-coding-orchestration-tools
+    functions: [protect]
+    maturity: secondary
+    note: Local Guard checks the tool calls of coding and browser agents such as Claude Code, Cursor, and OpenClaw against a policy file and, in active mode, blocks those that break it. Organizations can enforce one signed policy across enrolled machines.
+    source: { url: https://astrasync.ai/docs/local-guard, tier: official, title: AstraSync Local Guard, accessed: 2026-12-30, origin: agent, quote: "Every tool call (file, shell, web, and optionally MCP tools) is evaluated against your policy before it runs." }
 primary_cell: { asset: ai-agent-identities, function: identify }
