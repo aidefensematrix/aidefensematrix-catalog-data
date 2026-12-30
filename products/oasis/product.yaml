@@ -32,12 +32,14 @@ changelog:
     summary: Recorded the Cyera acquisition, announced 2026-07-28 and completed, with the business now operating as Cyera Identity.
   - date: 2026-12-19
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
     maturity: primary
-    note: "Discovers AI agent and non-human identities, ties them to owners, and enforces least-privilege, policy-driven lifecycle controls."
-    source: { url: https://www.oasis.security/agentic-access-management, tier: official, title: Oasis Agentic Access Management, accessed: 2026-12-19, origin: agent, quote: "Each request runs on a short-lived, least-privilege identity." }
+    note: "Discovers AI agent and non-human identities, ties them to owners, and enforces least-privilege, policy-driven lifecycle controls. Alerts on anomalous or malicious use of non-human identities."
+    source: { url: https://www.oasis.security/agentic-access-management, tier: official, title: Oasis Agentic Access Management, accessed: 2026-12-30, origin: agent, quote: "Each request runs on a short-lived, least-privilege identity." }
   - asset: runtime-ai-data
     functions: [detect]
     maturity: secondary

@@ -21,6 +21,8 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the Push Security documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
     functions: [identify, protect, detect]
@@ -38,8 +40,8 @@ matrix_coverage:
     note: "Records the OAuth consent grants that give AI apps access to corporate data, with scopes and approver, and lets administrators warn on, block, or revoke them."
     source: { url: https://pushsecurity.com/solution/achieve-security-outcomes/secure-ai, tier: official, title: Push Security AI security page, accessed: 2026-12-30, origin: agent, quote: "Security teams can monitor, warn on, or block OAuth consent grants for AI tools" }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect]
+    functions: [identify, protect, detect]
     maturity: adjacent
-    note: "Inventories AI browser extensions with their permissions, spots agentic browsers, and can block connection requests to unapproved MCP servers through a custom detection."
+    note: "Inventories AI browser extensions with their permissions, alerts security teams when new AI extensions are installed, spots agentic browsers, and can block connection requests to unapproved MCP servers through a custom detection."
     source: { url: https://pushsecurity.com/blog/shadow-ai-how-to-discover-govern-and-secure-ai-apps, tier: official, title: Push Security guide to governing AI apps, accessed: 2026-12-30, origin: agent, quote: "Push can block unapproved MCP connection requests in real time." }
 primary_cell: { asset: ai-traffic, function: identify }

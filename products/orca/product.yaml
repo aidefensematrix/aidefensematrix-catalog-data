@@ -25,6 +25,8 @@ changelog:
     summary: Added verbatim source quotes to coverage and compliance citations.
   - date: 2026-12-30
     summary: Updated the description and compliance attestations, and added AI workload platforms, runtime AI data, and orchestration tools coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect]
@@ -49,6 +51,6 @@ matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, detect]
     maturity: secondary
-    note: Shows where MCP servers are active in cloud workloads, and records MCP activity along with the workloads and identities behind it.
+    note: "Shows where MCP servers are active in cloud workloads, and monitors MCP activity at runtime to surface risk along with the workloads and identities behind it."
     source: { url: https://orca.security/platform/ai-security/, tier: official, title: Orca AI Security, accessed: 2026-12-30, origin: agent, quote: "Orca Sensor captures all LLM requests and MCP activity, maps it to originating workloads and identities, and surfaces risk in real time." }
 primary_cell: { asset: ai-model, function: identify }

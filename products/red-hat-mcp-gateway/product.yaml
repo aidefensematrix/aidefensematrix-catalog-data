@@ -18,9 +18,11 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the Red Hat documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [identify, protect]
     maturity: primary
     note: "Registers MCP servers behind one gateway, limits which tools, prompts, and resources each client can use through authorization rules and virtual servers, and writes an audit entry for each valid tool call request, with the caller when known."
     source: { url: https://www.redhat.com/en/blog/model-context-protocol-gateway-red-hat-openshift-now-generally-available, tier: official, title: "Red Hat MCP gateway general availability post", accessed: 2026-12-30, origin: agent, quote: "Like tools and prompts, you can filter resources based on authorization rules to govern the enterprise data surfaced to agents." }

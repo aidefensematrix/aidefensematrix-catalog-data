@@ -26,6 +26,8 @@ changelog:
     summary: "Corrected matrix coverage (erratum): moved AI app discovery to the AI Traffic row."
   - date: 2026-11-09
     summary: Updated the product link and refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
     functions: [identify]
@@ -33,10 +35,10 @@ matrix_coverage:
     note: Builds a historical and continuous inventory of AI apps and the accounts behind them using email-based discovery, an identity provider integration, and a browser extension, covering tools adopted before deployment.
     source: { url: https://www.nudgesecurity.com/use-cases/ai-security-3, tier: official, title: Nudge Security AI security and governance use case, accessed: 2026-11-09, origin: agent, quote: "Our patented email-based discovery surfaces all AI apps and accounts, even those created before Nudge Security was deployed." }
   - asset: ai-agent-identities
-    functions: [identify]
+    functions: [identify, detect]
     maturity: secondary
-    note: Discovers agents built on agentic platforms through connected apps and passive browser observation, then records each agent creator, platform, permissions, connected resources, approval status, and risk signals such as public exposure or departed creators. Offered as a research preview.
-    source: { url: https://www.nudgesecurity.com/features/ai-agent-discovery, tier: official, title: Nudge Security AI agent discovery feature page, accessed: 2026-07-27, origin: agent, quote: "For every agent Nudge Security finds, you get who built it, which platform it runs on, when it was created, what it connects to, what permissions it holds" }
+    note: "Discovers agents built on agentic platforms and records each creator, platform, permissions, connected resources, and approval status. Raises findings for risks such as public exposure, excessive permissions, hardcoded credentials, and departed creators. Offered as a research preview."
+    source: { url: https://www.nudgesecurity.com/features/ai-agent-discovery, tier: official, title: Nudge Security AI agent discovery feature page, accessed: 2026-12-30, origin: agent, quote: "For every agent Nudge Security finds, you get who built it, which platform it runs on, when it was created, what it connects to, what permissions it holds" }
   - asset: runtime-ai-data
     functions: [detect, protect]
     maturity: primary

@@ -27,12 +27,14 @@ changelog:
     summary: "Renamed to Saviynt Zuma, the product name Saviynt launched on 2026-07-28; the earlier names are kept as aliases."
   - date: 2026-12-07
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, govern, protect]
+    functions: [govern, identify, protect, detect]
     maturity: primary
-    note: Discovers and inventories AI agents, governs their lifecycle and human ownership with audit-ready compliance, and enforces real-time authorization for agent access to applications and data from one control plane.
-    source: { url: https://saviynt.com/products/zuma, tier: official, title: Zuma Enterprise AI Identity Security Platform Saviynt, accessed: 2026-12-07, origin: agent, quote: "Maintain audit-ready evidence of agent ownership, delegated authority, access decisions, and policy enforcement." }
+    note: "Discovers and inventories AI agents, governs their lifecycle and human ownership with audit-ready compliance, and enforces real-time authorization for agent access to applications and data from one control plane. It also analyzes agent behavior and intent for anomalies and privilege escalation."
+    source: { url: https://saviynt.com/products/zuma, tier: official, title: Zuma Enterprise AI Identity Security Platform Saviynt, accessed: 2026-12-30, origin: agent, quote: "Maintain audit-ready evidence of agent ownership, delegated authority, access decisions, and policy enforcement." }
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect]
     maturity: secondary

@@ -24,12 +24,14 @@ changelog:
     summary: Refined matrix coverage and primary function.
   - date: 2026-07-04
     summary: Added verbatim source quotes and a quote waiver to coverage and compliance citations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, recover]
+    functions: [identify, detect, recover]
     maturity: primary
-    note: Agent Monitor discovers deployed agents and tracks how they interact with data, identities, and applications. Agent Rewind undoes unwanted or destructive agent actions.
-    source: { url: https://www.rubrik.com/products/rubrik-agent-cloud, tier: official, title: Rubrik Agent Cloud product page, accessed: 2026-06-10, origin: agent, quote_unavailable: "Bot wall (HTTP 403) on vendor page, 2026-07" }
+    note: "Agent Monitor discovers deployed agents, tracks how they interact with data, identities, and applications, and flags high-risk agents and overly broad permissions. Agent Rewind undoes unwanted or destructive agent actions."
+    source: { url: https://www.rubrik.com/products/rubrik-agent-cloud, tier: official, title: Rubrik Agent Cloud product page, accessed: 2026-12-30, origin: agent, quote_unavailable: "Bot wall (HTTP 403) on vendor page, 2026-07" }
   - asset: runtime-ai-data
     functions: [detect, protect]
     maturity: primary

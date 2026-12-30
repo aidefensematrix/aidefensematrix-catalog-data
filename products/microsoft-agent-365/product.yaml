@@ -25,11 +25,13 @@ changelog:
     summary: Refined primary function.
   - date: 2026-12-30
     summary: Added agent inventory, runtime AI data, and AI traffic coverage, and updated sources for the coverage rows and compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect]
+    functions: [identify, protect, detect]
     maturity: primary
-    note: Visibility into all agent identities, including shadow agents; Entra Agent ID extends conditional access and identity protection from users to agents, ensuring agents have responsible sponsors and that access does not persist longer than needed.
+    note: "Visibility into all agent identities, including shadow agents. Entra Agent ID extends conditional access to agents and ensures they have responsible sponsors. ID Protection flags risky agents through detections such as sign-in spikes, suspicious credential use, and unfamiliar resource access."
     source: { url: https://learn.microsoft.com/en-us/security/security-for-ai/agent-365-security, tier: official, title: Microsoft Learn on securing AI agents with Agent 365, accessed: 2026-12-30, origin: agent, quote: "Get the complete view of all agents in your organization, including agents with an Entra Agent ID, agents you register yourself, and shadow agents." }
   - asset: ai-coding-orchestration-tools
     functions: [identify, detect, protect]

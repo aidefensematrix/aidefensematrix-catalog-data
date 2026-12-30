@@ -24,6 +24,8 @@ changelog:
     summary: Added verbatim source quotes to coverage and compliance citations.
   - date: 2026-12-30
     summary: Updated the description, sources, and agent identity note, added Identify to orchestration tools, added AI traffic coverage, and recorded SOC 2 Type 2.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
@@ -43,6 +45,6 @@ matrix_coverage:
   - asset: ai-traffic
     functions: [protect, detect]
     maturity: secondary
-    note: LLM gateway authenticates model calls, applies routing rules, blocks requests that exceed a spending limit, and logs each prompt, response, and cost by user and client.
+    note: "LLM gateway authenticates model calls, applies routing rules, blocks requests that exceed a spending limit, and logs each prompt, response, and cost by user and client. On MCP traffic, scanners detect prompt injection and data exfiltration attempts and alert administrators."
     source: { url: https://www.runlayer.com/llm-gateway, tier: official, title: Runlayer LLM Gateway page, accessed: 2026-12-30, origin: agent, quote: "Route people, agents, and apps through one LLM gateway with routing rules, spend controls, and a full record of every prompt and response." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

@@ -21,14 +21,16 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the Scalekit documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [protect, detect]
+    functions: [protect]
     maturity: primary
     note: "Stores and refreshes user or team tokens in an encrypted vault and adds them at call time, so agents never hold the application credential. Tool call logs show what ran and can be streamed to a SIEM."
     source: { url: https://www.scalekit.com/agentkit, tier: official, title: "Scalekit AgentKit", accessed: 2026-12-30, origin: agent, quote: "Every call runs against the credentials of the user the agent is acting for." }
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect]
+    functions: [protect]
     maturity: secondary
     note: "A Virtual MCP server exposes only the tools a developer picks for an agent role. Session tokens are bound to one user and can be read-only. Logs record each tool call, whether it succeeded, and why."
     source: { url: https://docs.scalekit.com/agentkit/mcp/overview/, tier: official, title: "How Virtual MCP servers work", accessed: 2026-12-30, origin: agent, quote: "The agent connects to the server URL with that token and can call only the tools you chose, as that user." }
