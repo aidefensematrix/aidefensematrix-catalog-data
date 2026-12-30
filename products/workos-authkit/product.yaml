@@ -15,14 +15,16 @@ status:
   value: active
   source: { url: https://workos.com/mcp, tier: official, title: WorkOS secure auth for MCP servers, accessed: 2026-06-09, origin: reviewed }
 compliance_attestations:
-  value: [SOC 2 Type 2]
-  source: { url: https://workos.com/security, tier: official, title: WorkOS Security, accessed: 2026-06-13, origin: reviewed, quote: "SOC 2 Type 2 certified" }
-last_reviewed: 2026-06-09
+  value: [SOC 2 Type 2, SOC 3, PCI DSS]
+  source: { url: https://trust.workos.com/, tier: official, title: WorkOS Trust Center, accessed: 2026-12-30, origin: agent, quote: "PCI-DSS SAQ-D Service Provider AOC" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the WorkOS documentation.
   - date: 2026-06-12
     summary: Refined matrix coverage.
+  - date: 2026-12-30
+    summary: Added SOC 3 and PCI DSS to the compliance attestations from the vendor trust center.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect]

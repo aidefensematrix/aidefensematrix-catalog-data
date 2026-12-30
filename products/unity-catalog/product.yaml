@@ -14,7 +14,7 @@ deployment:
 status:
   value: active
   source: { url: https://www.databricks.com/product/unity-catalog, tier: official, title: Databricks Unity Catalog, accessed: 2026-06-09, origin: reviewed }
-last_reviewed: 2026-07-16
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Databricks Unity Catalog documentation.
@@ -22,15 +22,24 @@ changelog:
     summary: Refined product description wording.
   - date: 2026-07-16
     summary: "Corrected a coverage source quote (erratum) to the current page wording."
+  - date: 2026-12-30
+    summary: Moved the AI model citation to the current Databricks model lifecycle documentation.
+  - date: 2026-12-30
+    summary: Added an AI coding and orchestration tools coverage row for agents and MCP servers.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, protect]
     maturity: primary
-    note: Manages registered ML models, agent-tool functions, and MCP connections as securable objects with grant and revoke privileges, lineage, and audit.
-    source: { url: https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/ai-governance, tier: official, title: Unity Catalog AI governance, accessed: 2026-07-16, origin: agent, quote: "Register AI assets as Unity Catalog securable objects, then grant and revoke access with the same privileges you use for tables and volumes." }
+    note: Registers ML models as securable objects that teams can discover across workspaces, with grant and revoke privileges, lineage, and audit.
+    source: { url: https://docs.databricks.com/aws/en/machine-learning/manage-model-lifecycle/, tier: official, title: Manage model lifecycle in Unity Catalog, accessed: 2026-12-30, origin: agent, quote: "Models in Unity Catalog extends the benefits of Unity Catalog to ML models, including centralized access control, auditing, lineage, and model discovery across workspaces." }
   - asset: training-data
     functions: [identify, protect]
     maturity: secondary
     note: Applies fine-grained, attribute-based access policies with row and column filters and PII autoclassification to the data that feeds models, with end-to-end lineage.
     source: { url: https://www.databricks.com/product/unity-catalog, tier: official, title: Databricks Unity Catalog, accessed: 2026-07-05, origin: agent, quote: "Unity Catalog uses attributes, tags and automated classification to enforce granular access at scale without manual effort." }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect]
+    maturity: secondary
+    note: Catalogs agents, MCP servers, and agent tools alongside data, and applies the same access permissions to them.
+    source: { url: https://www.databricks.com/product/unity-catalog, tier: official, title: Databricks Unity Catalog, accessed: 2026-12-30, origin: agent, quote: "Bring agents, AI apps, MCP servers and models under the same discovery, governance and guardrails as your data." }
 primary_cell: { asset: ai-model, function: identify }
