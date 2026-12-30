@@ -3,10 +3,10 @@ name: 1Password Unified Access
 vendor:
   value: 1Password
   source: { url: https://1password.com/press/2026/mar/1password-unified-access, tier: official, title: 1Password Unified Access launch press release, accessed: 2026-06-10, origin: reviewed }
-url: https://1password.com/product/unified-access
+url: https://1password.com/platform
 description:
-  value: "1Password Unified Access: Discovers AI tools, agents, and exposed credentials across endpoints, then vaults and governs the secrets that human, agent, and machine identities use."
-  source: { url: https://1password.com/product/unified-access, tier: official, title: 1Password Unified Access product page, accessed: 2026-06-10, origin: reviewed }
+  value: "1Password Unified Access: Discovers AI tools, agents, and exposed credentials, vaults secrets in one place, and grants humans, agents, and machines short-lived access scoped to each task."
+  source: { url: https://1password.com/platform, tier: official, title: 1Password Unified Access platform page, accessed: 2026-12-30, origin: agent }
 deployment:
   value: [saas]
   source: { url: https://1password.com/blog/introducing-1password-unified-access, tier: official, title: 1Password Unified Access launch blog post, accessed: 2026-06-10, origin: reviewed }
@@ -16,14 +16,26 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001, ISO 27017, ISO 27018, ISO 27701]
   source: { url: https://support.1password.com/security-assessments/, tier: official, title: 1Password Security Assessments, accessed: 2026-06-13, origin: reviewed, quote: "1Password has achieved ISO 27001:2022, 27017:2015, 27018:2019, and 27701:2019 certifications." }
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the 1Password documentation.
+  - date: 2026-12-30
+    summary: Updated the product link and description, added agent monitoring, and added coverage for shadow AI discovery and AI tool inventory.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect]
+    functions: [identify, protect, detect]
     maturity: primary
-    note: Discovers shadow AI usage, local agents, and exposed credentials such as unencrypted SSH keys and plaintext .env files across endpoints and browsers, maps AI usage to users and devices, and vaults and governs human, agent, and machine credentials under shared policy controls.
-    source: { url: https://1password.com/press/2026/mar/1password-unified-access, tier: official, title: 1Password Unified Access launch press release, accessed: 2026-06-10, origin: reviewed, quote: "The 1Password Unified Access platform discovers and secures identities and credentials, authorizes access continuously, and audits actions across human and AI agents." }
+    note: Finds agents and exposed credentials in local files, vaults credentials for humans, agents, and machines, and grants agents expiring, task-scoped access. Compares agent actions with stated intent and cuts access when they diverge.
+    source: { url: https://1password.com/platform, tier: official, title: 1Password Unified Access platform page, accessed: 2026-12-30, origin: agent, quote: "Grant just-in-time access to AI agents, monitoring actions against stated intent and revoking access if drift occurs." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: Discovers the AI applications employees use in the browser, including unsanctioned ones, and tracks adoption and spend by team, user, and model.
+    source: { url: https://1password.com/platform, tier: official, title: 1Password Unified Access platform page, accessed: 2026-12-30, origin: agent, quote: "SaaS Manager surfaces shadow AI usage in the browser and tracks how employees are adopting AI tools, including what those tools cost." }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify]
+    maturity: secondary
+    note: Lists the AI tools and agents running on managed developer devices so that teams can review unmanaged ones.
+    source: { url: https://1password.com/platform, tier: official, title: 1Password Unified Access platform page, accessed: 2026-12-30, origin: agent, quote: "Identify unmanaged AI tools and agents running on developer devices and surface unmanaged risk before it reaches shared systems." }
 primary_cell: { asset: ai-agent-identities, function: protect }

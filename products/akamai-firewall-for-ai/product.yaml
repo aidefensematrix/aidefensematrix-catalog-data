@@ -14,10 +14,12 @@ deployment:
 status:
   value: active
   source: { url: https://www.akamai.com/products/firewall-for-ai, tier: official, title: Akamai Firewall for AI product page, accessed: 2026-06-10, origin: reviewed }
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Akamai documentation.
+  - date: 2026-12-30
+    summary: Replaced the source quote for the AI model coverage.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -28,5 +30,5 @@ matrix_coverage:
     functions: [protect]
     maturity: secondary
     note: Detects and blocks unauthorized queries and large-scale data scraping attempts that aim to extract proprietary model knowledge, mitigating model theft and data exfiltration.
-    source: { url: https://techdocs.akamai.com/cloud-security/docs/protect-your-ai-apps, tier: official, title: Akamai TechDocs on protecting AI apps, accessed: 2026-06-10, origin: reviewed, quote: "Firewall for AI closes the security gap that exists between your app and its LLM model." }
+    source: { url: https://techdocs.akamai.com/cloud-security/docs/protect-your-ai-apps, tier: official, title: Akamai TechDocs on protecting AI apps, accessed: 2026-12-30, origin: agent, quote: "mitigating data exfiltration and intellectual property theft from AI models" }
 primary_cell: { asset: runtime-ai-data, function: protect }

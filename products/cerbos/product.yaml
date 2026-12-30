@@ -14,14 +14,29 @@ deployment:
 status:
   value: active
   source: { url: https://www.cerbos.dev/, tier: official, title: Cerbos, accessed: 2026-06-14, origin: reviewed }
-last_reviewed: 2026-06-14
+compliance_attestations:
+  value: [SOC 2 Type 2]
+  source: { url: https://www.cerbos.dev/news/cerbos-achieves-soc-2-type-ii-compliance, tier: official, title: Cerbos SOC 2 Type II announcement, accessed: 2026-12-30, origin: agent, quote: "Cerbos has achieved SOC 2 Type II compliance in accordance with the American Institute of Certified Public Accountants (AICPA) standards" }
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-14
     summary: Added to the catalog from the Cerbos documentation.
+  - date: 2026-12-30
+    summary: Added a compliance attestation and coverage for MCP tool access and RAG data access.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect]
     maturity: primary
     note: Enforces fine-grained, contextual authorization for AI agents and MCP servers, defining what each agent can access before it goes live and revoking that access through policy at runtime.
     source: { url: https://www.cerbos.dev/, tier: official, title: Cerbos, accessed: 2026-06-14, origin: reviewed, quote: "Define AI agent and MCP boundaries before they go live. Revoke access in seconds through policy." }
+  - asset: ai-coding-orchestration-tools
+    functions: [protect]
+    maturity: secondary
+    note: MCP servers query Cerbos to learn which tools a user or workload may call, then enable or disable tools to match the policy decision.
+    source: { url: https://www.cerbos.dev/features-benefits-and-use-cases/dynamic-authorization-for-MCP-servers, tier: official, title: Cerbos authorization for MCP servers, accessed: 2026-12-30, origin: agent, quote: "Write simple, declarative rules that define under which conditions users or workloads can access specific MCP tools, and authorize downstream service to service requests." }
+  - asset: runtime-ai-data
+    functions: [protect]
+    maturity: secondary
+    note: Turns authorization policies into query filters for vector stores and databases, so a RAG pipeline retrieves only the data that the requesting user may see.
+    source: { url: https://www.cerbos.dev/features-benefits-and-use-cases/access-control-for-rag, tier: official, title: Cerbos authorization for RAG pipelines, accessed: 2026-12-30, origin: agent, quote: "Cerbos enforces user-level permissions at the retrieval layer, so your RAG systems only surface information each user is authorized to see." }
 primary_cell: { asset: ai-agent-identities, function: protect }
