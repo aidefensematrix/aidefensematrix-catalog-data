@@ -1,0 +1,45 @@
+schema_version: 2
+name: Barndoor AI
+vendor:
+  value: Barndoor AI
+  source: { url: https://barndoor.ai/, tier: official, title: Barndoor AI Gateway, accessed: 2026-12-30, origin: agent }
+aliases: [Barndoor, Barndoor Bridge]
+url: https://barndoor.ai/
+description:
+  value: "Barndoor AI: Gateway that applies access policy to MCP tool calls and model requests, inspects both for sensitive data and prompt injection, and records agent activity for audit."
+  source: { url: https://barndoor.ai/, tier: official, title: Barndoor AI Gateway, accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [saas, self-hosted]
+  source: { url: https://docs.barndoor.ai/self-hosted/overview, tier: official, title: Barndoor Private Cloud documentation, accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://docs.barndoor.ai/how-tos/barndoor-bridge/release-notes, tier: official, title: Barndoor Bridge release notes, accessed: 2026-12-30, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001]
+  source: { url: https://barndoor.ai/, tier: official, title: Barndoor AI Gateway, accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type II certified ISO 27001 certified" }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Barndoor documentation.
+matrix_coverage:
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: Registers the MCP servers and AI agents an organization uses, decides per call whether a tool may run, and logs each policy decision. Its tool router can also hold a call for approval. The Bridge desktop app extends the same policies to coding agents and local MCP servers on macOS and Windows.
+    source: { url: https://docs.barndoor.ai/how-tos/manage-policies, tier: official, title: Barndoor managing policies documentation, accessed: 2026-12-30, origin: agent, quote: "Barndoor policies define which MCP tools an agent can use and under what conditions." }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: primary
+    note: LLM gateway that authenticates callers, allows or blocks models by user, group, or agent, enforces budgets and rate limits, and records usage and cost for each request.
+    source: { url: https://docs.barndoor.ai/how-tos/use-llm-controls, tier: official, title: Barndoor LLM controls documentation, accessed: 2026-12-30, origin: agent, quote: "Set token and spending budgets, rate limits, and model access policies on traffic flowing through the Barndoor LLM Gateway." }
+  - asset: runtime-ai-data
+    functions: [protect, detect]
+    maturity: secondary
+    note: Scans prompts, model responses, and MCP tool inputs and outputs for personal data, secrets, and prompt injection, then blocks, redacts, masks, or alerts according to policy.
+    source: { url: https://docs.barndoor.ai/how-tos/data-control-center/overview, tier: official, title: Barndoor Data Control Center documentation, accessed: 2026-12-30, origin: agent, quote: "Detect, block, redact, or observe sensitive data as it flows through AI agents and the MCP layer." }
+  - asset: ai-agent-identities
+    functions: [identify, protect, detect]
+    maturity: secondary
+    note: Keeps a record for each registered agent that shows its activity and policy enforcement, and can bind the agent to its own MCP credentials and model keys so access rules apply to it.
+    source: { url: https://docs.barndoor.ai/how-tos/agent-profile/overview, tier: official, title: Barndoor Agent Profiles documentation, accessed: 2026-12-30, origin: agent, quote: "Every agent in Barndoor has an AgentProfile, a single record where your agents may be registered and used for enabling access controls." }
+primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

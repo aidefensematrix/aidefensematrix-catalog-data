@@ -1,0 +1,37 @@
+schema_version: 2
+name: NuGuard
+aliases: [NuGuard AI, NuGuard AI Trust Platform]
+url: https://nuguard.ai/
+vendor:
+  value: NuGuard AI
+  source: { url: https://github.com/NuGuardAI/nuguard, tier: official, title: NuGuard repository, accessed: 2026-12-30, origin: agent }
+description:
+  value: "NuGuard: Builds an AI bill of materials from application code, checks it for risky setups, and runs behavior and red-team tests against a live agent before release."
+  source: { url: https://github.com/NuGuardAI/nuguard, tier: official, title: NuGuard repository, accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [self-hosted, saas]
+  source: { url: https://nuguard.ai/pricing, tier: official, title: NuGuard AI pricing, accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://github.com/NuGuardAI/nuguard, tier: official, title: NuGuard repository, accessed: 2026-12-30, origin: agent }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the NuGuard AI documentation.
+matrix_coverage:
+  - asset: ai-coding-orchestration-tools
+    functions: [govern, identify, detect]
+    maturity: primary
+    note: "Scans code to inventory agents, tools, and MCP servers, applies static rules to them, and attacks a test deployment with matching scenarios. Teams write a policy of allowed topics and actions and get audit evidence that each release was tested against it."
+    source: { url: https://nuguard.ai/, tier: official, title: NuGuard AI homepage, accessed: 2026-12-30, origin: agent, quote: "discover every model, tool and prompt in your code, define the policies your agents must follow, and validate them before release, with audit-ready evidence." }
+  - asset: runtime-ai-data
+    functions: [detect]
+    maturity: secondary
+    note: "Holds test conversations with the running application and scores its replies against topic, hand-off, and data rules. Behavior checks also flag replies that repeat personal data, and red-team runs attempt prompt injection and jailbreaks."
+    source: { url: https://nuguard.ai/platform/behavioral-testing, tier: official, title: NuGuard AI Behavioral Testing page, accessed: 2026-12-30, origin: agent, quote: "NuGuard holds realistic, non-adversarial test conversations with the app and scores each reply against the topics, hand-offs, and data rules in your Cognitive Policy." }
+  - asset: ai-model
+    functions: [identify]
+    maturity: adjacent
+    note: "The bill of materials records which models an application uses, where the code defines them, and what they connect to."
+    source: { url: https://nuguard.ai/platform/discovery, tier: official, title: NuGuard AI Asset Discovery page, accessed: 2026-12-30, origin: agent, quote: "an inventory of the models, agents, tools, APIs, MCP servers, data stores, and AI packages your applications use" }
+primary_cell: { asset: ai-coding-orchestration-tools, function: detect }
