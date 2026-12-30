@@ -1,0 +1,27 @@
+schema_version: 2
+name: Traceforce MCP X-Ray
+aliases: [MCP X-Ray, mcp-xray]
+url: https://github.com/traceforce/mcp-xray
+vendor:
+  value: Traceforce
+  source: { url: https://github.com/traceforce/mcp-xray, tier: official, title: "traceforce/mcp-xray", accessed: 2026-12-30, origin: agent }
+description:
+  value: "Traceforce MCP X-Ray: Open-source scanner that checks MCP server configurations and source code for flaws and runs penetration tests through live tool calls."
+  source: { url: https://github.com/traceforce/mcp-xray, tier: official, title: "traceforce/mcp-xray", accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [self-hosted]
+  source: { url: https://github.com/traceforce/mcp-xray, tier: official, title: "traceforce/mcp-xray", accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://github.com/traceforce/mcp-xray, tier: official, title: "traceforce/mcp-xray", accessed: 2026-12-30, origin: agent }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Traceforce documentation.
+matrix_coverage:
+  - asset: ai-coding-orchestration-tools
+    functions: [detect]
+    maturity: primary
+    note: "Scans MCP configurations for weak connections, exposed secrets, and risky tool descriptions, scans server code for vulnerabilities, and tests running servers using an LLM with generated or custom test plans. Results are SARIF reports."
+    source: { url: https://github.com/traceforce/mcp-xray, tier: official, title: "traceforce/mcp-xray", accessed: 2026-12-30, origin: agent, quote: "MCP X-Ray is a unified open-source security scanning and penetration testing solution for Model Context Protocol (MCP) servers." }
+primary_cell: { asset: ai-coding-orchestration-tools, function: detect }

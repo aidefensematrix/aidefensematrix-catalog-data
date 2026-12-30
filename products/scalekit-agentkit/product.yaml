@@ -1,0 +1,35 @@
+schema_version: 2
+name: Scalekit AgentKit
+aliases: [AgentKit by Scalekit]
+url: https://www.scalekit.com/agentkit
+vendor:
+  value: Scalekit
+  source: { url: https://www.scalekit.com/agentkit, tier: official, title: "Scalekit AgentKit", accessed: 2026-12-30, origin: agent }
+description:
+  value: "Scalekit AgentKit: Holds the credentials AI agents use to reach business applications, runs tool calls with user or team credentials, and limits which tools an agent can call."
+  source: { url: https://docs.scalekit.com/agentkit/overview/, tier: official, title: "What is AgentKit", accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [saas, self-hosted]
+  source: { url: https://www.scalekit.com/agentkit, tier: official, title: "Scalekit AgentKit", accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://www.scalekit.com/pricing, tier: official, title: "Scalekit AgentKit pricing", accessed: 2026-12-30, origin: agent }
+compliance_attestations:
+  value: [SOC 2 Type 2, ISO 27001]
+  source: { url: https://www.scalekit.com/trust-center, tier: official, title: "Scalekit Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type 2 and ISO 27001 certified" }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Scalekit documentation.
+matrix_coverage:
+  - asset: ai-agent-identities
+    functions: [protect, detect]
+    maturity: primary
+    note: "Stores and refreshes user or team tokens in an encrypted vault and adds them at call time, so agents never hold the application credential. Tool call logs show what ran and can be streamed to a SIEM."
+    source: { url: https://www.scalekit.com/agentkit, tier: official, title: "Scalekit AgentKit", accessed: 2026-12-30, origin: agent, quote: "Every call runs against the credentials of the user the agent is acting for." }
+  - asset: ai-coding-orchestration-tools
+    functions: [protect, detect]
+    maturity: secondary
+    note: "A Virtual MCP server exposes only the tools a developer picks for an agent role. Session tokens are bound to one user and can be read-only. Logs record each tool call, whether it succeeded, and why."
+    source: { url: https://docs.scalekit.com/agentkit/mcp/overview/, tier: official, title: "How Virtual MCP servers work", accessed: 2026-12-30, origin: agent, quote: "The agent connects to the server URL with that token and can call only the tools you chose, as that user." }
+primary_cell: { asset: ai-agent-identities, function: protect }

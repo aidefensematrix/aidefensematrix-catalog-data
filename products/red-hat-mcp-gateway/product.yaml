@@ -1,0 +1,32 @@
+schema_version: 2
+name: Red Hat MCP Gateway
+aliases: [Model Context Protocol gateway for Red Hat OpenShift, Red Hat Connectivity Link MCP gateway]
+url: https://www.redhat.com/en/blog/model-context-protocol-gateway-red-hat-openshift-now-generally-available
+vendor:
+  value: Red Hat
+  source: { url: https://www.redhat.com/en/blog/model-context-protocol-gateway-red-hat-openshift-now-generally-available, tier: official, title: "Red Hat MCP gateway general availability post", accessed: 2026-12-30, origin: agent }
+description:
+  value: "Red Hat MCP Gateway: Gateway for OpenShift that puts MCP servers behind one endpoint, filters tools and prompts by authorization rules, and logs valid tool call requests."
+  source: { url: https://www.redhat.com/en/blog/model-context-protocol-gateway-red-hat-openshift-now-generally-available, tier: official, title: "Red Hat MCP gateway general availability post", accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [self-hosted]
+  source: { url: https://www.redhat.com/en/blog/model-context-protocol-gateway-red-hat-openshift-now-generally-available, tier: official, title: "Red Hat MCP gateway general availability post", accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://www.redhat.com/en/blog/model-context-protocol-gateway-red-hat-openshift-now-generally-available, tier: official, title: "Red Hat MCP gateway general availability post", accessed: 2026-12-30, origin: agent }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the Red Hat documentation.
+matrix_coverage:
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: "Registers MCP servers behind one gateway, limits which tools, prompts, and resources each client can use through authorization rules and virtual servers, and writes an audit entry for each valid tool call request, with the caller when known."
+    source: { url: https://www.redhat.com/en/blog/model-context-protocol-gateway-red-hat-openshift-now-generally-available, tier: official, title: "Red Hat MCP gateway general availability post", accessed: 2026-12-30, origin: agent, quote: "Like tools and prompts, you can filter resources based on authorization rules to govern the enterprise data surfaced to agents." }
+  - asset: runtime-ai-data
+    functions: [protect]
+    maturity: secondary
+    note: "An optional NeMo Guardrails integration checks tool call requests before they run and screens returned data before it goes back to the client."
+    source: { url: https://www.redhat.com/en/blog/model-context-protocol-gateway-red-hat-openshift-now-generally-available, tier: official, title: "Red Hat MCP gateway general availability post", accessed: 2026-12-30, origin: agent, quote: "For responses, it screens returned data before it is sent back to the client, which helps prevent prompt injection attacks or sensitive data exfiltration." }
+primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

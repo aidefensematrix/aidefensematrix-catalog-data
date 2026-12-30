@@ -1,0 +1,40 @@
+schema_version: 2
+name: AppOmni AI Security
+aliases: [AppOmni AgentGuard, AppOmni Agent Inventory]
+url: https://appomni.com/ai-security/agentguard-agentic-ai-security-solution/
+vendor:
+  value: AppOmni
+  source: { url: https://appomni.com/ai-security/agentguard-agentic-ai-security-solution/, tier: official, title: "AppOmni AgentGuard", accessed: 2026-12-30, origin: agent }
+description:
+  value: "AppOmni AI Security: Inventories SaaS-native AI agents such as those in ServiceNow Now Assist, checks their configuration, and inspects prompts to block injection and data leaks."
+  source: { url: https://appomni.com/press-releases/agentic-ai-security-for-servicenow-advances-aispm/, tier: official, title: "AppOmni agentic AI security announcement", accessed: 2026-12-30, origin: agent }
+deployment:
+  value: [saas]
+  source: { url: https://aws.amazon.com/marketplace/pp/prodview-esohvavnjpcka, tier: official, title: "AppOmni on AWS Marketplace", accessed: 2026-12-30, origin: agent }
+status:
+  value: active
+  source: { url: https://appomni.com/press-releases/agentic-ai-security-for-servicenow-advances-aispm/, tier: official, title: "AppOmni agentic AI security announcement", accessed: 2026-12-30, origin: agent }
+compliance_attestations:
+  value: [SOC 2]
+  source: { url: https://trust.appomni.com/, tier: official, title: "AppOmni Trust Center", accessed: 2026-12-30, origin: agent, quote: "Compliance SOC 2 FedRAMP Moderate" }
+last_reviewed: 2026-12-30
+changelog:
+  - date: 2026-12-30
+    summary: Added to the catalog from the AppOmni documentation.
+matrix_coverage:
+  - asset: runtime-ai-data
+    functions: [protect, detect, respond]
+    maturity: primary
+    note: "AgentGuard scans prompts to SaaS agents for injection, jailbreaks, and policy violations, monitors or blocks them by rule, applies Akamai or Cisco AI Defense DLP policies through integrations, and quarantines repeat offenders so they lose access to the agents."
+    source: { url: https://appomni.com/ai-security/agentguard-agentic-ai-security-solution/, tier: official, title: "AppOmni AgentGuard", accessed: 2026-12-30, origin: agent, quote: "AppOmni AgentGuard monitors and blocks risky AI prompt interactions between the SaaS agent and the user" }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect, detect]
+    maturity: secondary
+    note: "Lists the ServiceNow Now Assist agents in an environment, scans their configuration against a posture policy, enforces secure settings, and alerts on abnormal or unsafe agent actions."
+    source: { url: https://appomni.com/press-releases/agentic-ai-security-for-servicenow-advances-aispm/, tier: official, title: "AppOmni agentic AI security announcement", accessed: 2026-12-30, origin: agent, quote: "Monitoring agent actions and activities to detect abnormal or unsafe behavior, helping security teams investigate and respond to threats quickly." }
+  - asset: ai-agent-identities
+    functions: [identify]
+    maturity: secondary
+    note: "Agent Inventory shows the permissions and tools each SaaS agent holds in ServiceNow, Agentforce, and Copilot Studio, and points out agents with excess privileges."
+    source: { url: https://appomni.com/ai-security/agent-inventory/, tier: official, title: "AppOmni Agent Inventory", accessed: 2026-12-30, origin: agent, quote: "Each agent entry displays what the agent does and lists every tool the agent is permitted to use, along with execution modes for those tools." }
+primary_cell: { asset: runtime-ai-data, function: protect }
