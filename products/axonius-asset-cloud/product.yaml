@@ -2,12 +2,12 @@ schema_version: 2
 name: Axonius Asset Cloud
 vendor:
   value: Axonius
-  source: { url: https://docs.axonius.com/docs/anthropic, tier: official, title: Axonius Anthropic adapter documentation, accessed: 2026-07-08, origin: agent }
+  source: { url: https://www.axonius.com/asset-intelligence-for-ai, tier: official, title: Axonius asset intelligence for AI, accessed: 2026-12-29, origin: agent }
 url: https://www.axonius.com/platform
 aliases: [Axonius]
 description:
   value: "Axonius Asset Cloud: Asset intelligence platform that brings AI tools into the asset inventory, pulling Claude Enterprise users, groups, and API keys in to surface shadow AI."
-  source: { url: https://docs.axonius.com/docs/anthropic, tier: official, title: Axonius Anthropic adapter documentation, accessed: 2026-07-08, origin: agent }
+  source: { url: https://www.axonius.com/asset-intelligence-for-ai, tier: official, title: Axonius asset intelligence for AI, accessed: 2026-12-29, origin: agent }
 deployment:
   value: [saas, self-hosted]
   source: { url: https://docs.axonius.com/docs/axonius-deployment-options, tier: official, title: Axonius deployment options documentation, accessed: 2026-07-08, origin: agent }
@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [ISO/IEC 27001:2022, SOC 2, HIPAA, IRAP, CSA STAR, FedRAMP Moderate, TX-RAMP Level 2, C5]
   source: { url: https://trust.axonius.com/, tier: official, title: Axonius Trust Center, accessed: 2026-10-05, origin: agent, quote: "ISO/IEC 27001:2022" }
-last_reviewed: 2026-10-05
+last_reviewed: 2026-12-29
 changelog:
   - date: 2026-07-08
     summary: Added to the catalog from the Axonius documentation.
@@ -25,6 +25,8 @@ changelog:
     summary: "Corrected matrix coverage (erratum): moved AI app discovery to the AI Coding and Orchestration Tools row."
   - date: 2026-10-05
     summary: Updated compliance attestations and added a compliance source quote.
+  - date: 2026-12-29
+    summary: Updated source links and refreshed the AI Agent Identities note and quote against the current vendor page.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify]
@@ -34,6 +36,6 @@ matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify]
     maturity: secondary
-    note: Inventories Claude Enterprise API keys, users, roles, and groups, surfacing expired, inactive, or orphaned keys for lifecycle review.
-    source: { url: https://docs.axonius.com/docs/anthropic, tier: official, title: Axonius Anthropic adapter documentation, accessed: 2026-07-08, origin: agent, quote: "Provides a complete inventory of all API keys issued within the organization." }
+    note: Inventories Claude Enterprise keys, users, and roles and reconciles them to the identities and devices behind them.
+    source: { url: https://www.axonius.com/asset-intelligence-for-ai, tier: official, title: Axonius asset intelligence for AI, accessed: 2026-12-29, origin: agent, quote: "The Anthropic adapter pulls Claude Enterprise users, roles, and keys into the Axonius and reconciles them to the identities and devices behind them" }
 primary_cell: { asset: ai-coding-orchestration-tools, function: identify }
