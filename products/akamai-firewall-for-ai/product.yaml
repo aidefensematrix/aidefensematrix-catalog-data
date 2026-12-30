@@ -20,6 +20,8 @@ changelog:
     summary: Added to the catalog from the Akamai documentation.
   - date: 2026-12-30
     summary: Replaced the source quote for the AI model coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -27,8 +29,8 @@ matrix_coverage:
     note: Applies guardrails to both inputs and outputs, detecting and blocking prompt injection, jailbreaks, and harmful queries in real time while filtering model responses for toxic content and sensitive data leakage.
     source: { url: https://www.akamai.com/products/firewall-for-ai, tier: official, title: Akamai Firewall for AI product page, accessed: 2026-06-10, origin: reviewed, quote: "Detect and block prompt injections, jailbreaks, and harmful queries before they reach your AI model." }
   - asset: ai-model
-    functions: [protect]
+    functions: [protect, detect]
     maturity: secondary
-    note: Detects and blocks unauthorized queries and large-scale data scraping attempts that aim to extract proprietary model knowledge, mitigating model theft and data exfiltration.
+    note: "Detects unauthorized queries and data scraping attempts that aim to extract proprietary model knowledge or training data, and can block them to limit model theft and data exfiltration."
     source: { url: https://techdocs.akamai.com/cloud-security/docs/protect-your-ai-apps, tier: official, title: Akamai TechDocs on protecting AI apps, accessed: 2026-12-30, origin: agent, quote: "mitigating data exfiltration and intellectual property theft from AI models" }
 primary_cell: { asset: runtime-ai-data, function: protect }

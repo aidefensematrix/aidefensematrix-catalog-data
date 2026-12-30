@@ -18,6 +18,8 @@ last_reviewed: 2026-10-31
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the aizome website and its AWS Marketplace listing.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
@@ -25,10 +27,10 @@ matrix_coverage:
     note: Inventories registered and shadow agents from existing identity, endpoint, and network tools and scores each by risk. Each agent inherits the identity of the user it acts for, scoped to least privilege and checked per action, and actions that drift from the stated intent are blocked.
     source: { url: https://www.aizome.ai/how-it-works, tier: official, title: How aizome works, accessed: 2026-10-31, origin: agent, quote: "It inherits the identity of the user it acts for, scoped down to least privilege." }
   - asset: ai-traffic
-    functions: [identify, protect]
+    functions: [identify, protect, detect]
     maturity: secondary
-    note: Discovers AI apps and unmanaged MCP servers across the environment, and an MCP gateway federates MCP servers behind one governed endpoint with brokered credentials and policy checks before and after each tool call.
-    source: { url: https://www.aizome.ai/how-it-works, tier: official, title: How aizome works, accessed: 2026-10-31, origin: agent, quote: "Configure which tools each gateway exposes, point any MCP client at one URL, and aizome handles OAuth brokering, token rotation, and pre/post tool-call policy enforcement." }
+    note: "Discovers AI apps and unmanaged MCP servers. An MCP gateway federates MCP servers behind one governed endpoint with brokered credentials and policy checks before and after each tool call. A dashboard flags agent actions that deviate from their baseline, with the tool called."
+    source: { url: https://www.aizome.ai/how-it-works, tier: official, title: How aizome works, accessed: 2026-12-30, origin: agent, quote: "Configure which tools each gateway exposes, point any MCP client at one URL, and aizome handles OAuth brokering, token rotation, and pre/post tool-call policy enforcement." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

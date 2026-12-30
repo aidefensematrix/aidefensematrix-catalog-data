@@ -18,6 +18,8 @@ last_reviewed: 2026-09-23
 changelog:
   - date: 2026-09-23
     summary: Added at the request of a contributor affiliated with AccuKnox, from the AccuKnox product pages and help documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-workload-platforms
     functions: [identify, protect, detect, respond]
@@ -27,8 +29,8 @@ matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
-    note: Discovers agents on Azure AI Foundry, Copilot Studio, and AWS Bedrock, confines agent processes, files, and network at the kernel with eBPF, enforces per-agent tool access, budgets, and egress allowlists, and audits agent behavior at runtime.
-    source: { url: https://accuknox.com/solutions/agentic-ai-security, tier: official, title: AccuKnox Agentic AI Security, accessed: 2026-09-23, origin: agent, quote: "Enforce least-privilege at every agent step. Kernel-level sandboxing via eBPF." }
+    note: "Discovers agents on Azure AI Foundry, Copilot Studio, and AWS Bedrock. Confines agent processes, files, and network at the kernel with eBPF and enforces per-agent tool access, budgets, and egress allowlists. Detects memory poisoning and shows risk findings by severity for each agent."
+    source: { url: https://accuknox.com/solutions/agentic-ai-security, tier: official, title: AccuKnox Agentic AI Security, accessed: 2026-12-30, origin: agent, quote: "Enforce least-privilege at every agent step. Kernel-level sandboxing via eBPF." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: primary
@@ -45,10 +47,10 @@ matrix_coverage:
     note: Lists datasets in the live AI asset inventory and scans training datasets for PII and PHI.
     source: { url: https://accuknox.com/platform/ai-security, tier: official, title: AccuKnox AI Security platform page, accessed: 2026-09-23, origin: agent, quote: "Scans training datasets for PII/PHI before it becomes a compliance incident." }
   - asset: ai-traffic
-    functions: [protect]
+    functions: [protect, detect]
     maturity: secondary
-    note: The Prompt Firewall enforces policy on LLM traffic at AI gateways, alongside response filtering and usage monitoring.
-    source: { url: https://accuknox.com/platform/ai-security, tier: official, title: AccuKnox AI Security platform page, accessed: 2026-09-23, origin: agent, quote: "Prompt Firewall, AI Gateway Enforcement, Response Filtering, Policy Analytics, and usage monitoring." }
+    note: "The Prompt Firewall enforces policy on LLM traffic at AI gateways, alongside response filtering and usage monitoring. Its dashboard shows policy violations by policy and application, with failure counts by severity."
+    source: { url: https://accuknox.com/platform/ai-security, tier: official, title: AccuKnox AI Security platform page, accessed: 2026-12-30, origin: agent, quote: "Prompt Firewall, AI Gateway Enforcement, Response Filtering, Policy Analytics, and usage monitoring." }
   - asset: ai-generated-code
     functions: [protect]
     maturity: secondary

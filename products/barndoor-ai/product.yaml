@@ -21,16 +21,18 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the Barndoor documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
-    note: Registers the MCP servers and AI agents an organization uses, decides per call whether a tool may run, and logs each policy decision. Its tool router can also hold a call for approval. The Bridge desktop app extends the same policies to coding agents and local MCP servers on macOS and Windows.
+    note: "Registers MCP servers and AI agents, decides per call whether a tool may run or needs approval, and alerts admins when the tools on a connected MCP server change. A dashboard shows allowed and denied tool calls. The Bridge desktop app extends the policies to coding agents and local MCP servers."
     source: { url: https://docs.barndoor.ai/how-tos/manage-policies, tier: official, title: Barndoor managing policies documentation, accessed: 2026-12-30, origin: agent, quote: "Barndoor policies define which MCP tools an agent can use and under what conditions." }
   - asset: ai-traffic
     functions: [protect, detect]
     maturity: primary
-    note: LLM gateway that authenticates callers, allows or blocks models by user, group, or agent, enforces budgets and rate limits, and records usage and cost for each request.
+    note: "LLM gateway that authenticates callers, allows or blocks models by user, group, or agent, and enforces budgets and rate limits. It inspects prompts, responses, and MCP calls for sensitive data, secrets, and prompt injection, and records each detection."
     source: { url: https://docs.barndoor.ai/how-tos/use-llm-controls, tier: official, title: Barndoor LLM controls documentation, accessed: 2026-12-30, origin: agent, quote: "Set token and spending budgets, rate limits, and model access policies on traffic flowing through the Barndoor LLM Gateway." }
   - asset: runtime-ai-data
     functions: [protect, detect]

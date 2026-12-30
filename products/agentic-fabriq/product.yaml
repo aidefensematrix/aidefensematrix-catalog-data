@@ -20,6 +20,8 @@ changelog:
     summary: Added to the catalog from the Agentic Fabriq website.
   - date: 2026-11-09
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect]
@@ -27,15 +29,15 @@ matrix_coverage:
     note: Gives each agent its own identity, carries the acting user identity from Okta or Entra ID through each request, resolves effective access as the overlap of agent grants and user permissions at the tool boundary, and issues short-lived tokens while provider credentials stay in a vault.
     source: { url: https://www.agenticfabriq.com/, tier: official, title: Agentic Fabriq homepage, accessed: 2026-11-09, origin: agent, quote: "Give agents identities, define their permissions, and follow their activity across connected systems." }
   - asset: ai-traffic
-    functions: [identify, protect]
+    functions: [identify, protect, detect]
     maturity: secondary
-    note: Agents reach tools and MCP servers through one gateway where policy firewall rules allow, hold for approval, or deny each call, and egress logs from a proxy, firewall, or SIEM are matched against gateway records to surface AI traffic that bypassed it.
-    source: { url: https://www.agenticfabriq.com/, tier: official, title: Agentic Fabriq homepage, accessed: 2026-11-09, origin: agent, quote: "The network event links to a registered agent and a request brokered by Fabriq." }
+    note: "Agents reach tools and MCP servers through one gateway where policy firewall rules allow, hold for approval, or deny each call. Egress logs from a proxy, firewall, or SIEM are matched against gateway records, and AI traffic that bypassed the gateway is flagged for investigation."
+    source: { url: https://www.agenticfabriq.com/, tier: official, title: Agentic Fabriq homepage, accessed: 2026-12-30, origin: agent, quote: "The network event links to a registered agent and a request brokered by Fabriq." }
   - asset: runtime-ai-data
-    functions: [protect]
+    functions: [protect, detect]
     maturity: secondary
-    note: On the Enterprise plan, the policy firewall detects PII, PHI, and PCI in tool-call results and redacts them before they reach the agent.
-    source: { url: https://www.agenticfabriq.com/product/agent-permissions, tier: official, title: Agentic Fabriq policy firewall, accessed: 2026-11-09, origin: agent, quote: "Apply your policy to redact, mask, pseudonymize or drop sensitive values before they reach the agent." }
+    note: "On the Enterprise plan, the policy firewall inspects tool-call results, detects PII, PHI, and PCI in them, and redacts those values before they reach the agent."
+    source: { url: https://www.agenticfabriq.com/product/agent-permissions, tier: official, title: Agentic Fabriq policy firewall, accessed: 2026-12-30, origin: agent, quote: "Apply your policy to redact, mask, pseudonymize or drop sensitive values before they reach the agent." }
   - asset: ai-coding-orchestration-tools
     functions: [protect, respond]
     maturity: adjacent

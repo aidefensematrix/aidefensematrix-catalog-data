@@ -25,12 +25,14 @@ changelog:
     summary: Refined matrix coverage.
   - date: 2026-10-05
     summary: Updated a coverage source quote.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect]
+    functions: [identify, protect, detect]
     maturity: primary
-    note: Issues OAuth 2.1 tokens to AI agents, enforces access policy on every MCP request, and brokers credentials so agents never hold them, with visibility into every access attempt.
-    source: { url: https://aembit.io/blog/aembit-iam-for-agentic-ai-is-now-generally-available/, tier: official, title: Aembit IAM for Agentic AI is GA, accessed: 2026-06-09, origin: reviewed, quote: "Blended Identity also enforces per-user credential isolation." }
+    note: "Issues OAuth 2.1 tokens to AI agents, enforces access policy on every MCP request, and brokers credentials so that agents do not store them. A reporting view lists the MCP requests that were blocked or failed, grouped by user, client, and server."
+    source: { url: https://aembit.io/blog/aembit-iam-for-agentic-ai-is-now-generally-available/, tier: official, title: Aembit IAM for Agentic AI is GA, accessed: 2026-12-30, origin: agent, quote: "Blended Identity also enforces per-user credential isolation." }
   - asset: ai-coding-orchestration-tools
     functions: [protect]
     maturity: secondary

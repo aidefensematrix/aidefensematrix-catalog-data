@@ -21,15 +21,17 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the Coder documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-traffic
     functions: [protect, detect]
     maturity: primary
-    note: "AI Gateway sits between coding clients and model providers. It authenticates users with Coder tokens so provider keys stay central, refuses requests over budget, and records prompts, token usage, and tool calls for each user."
+    note: "AI Gateway sits between coding clients and model providers. It authenticates users with Coder tokens so provider keys stay central and refuses requests over budget. A sessions view groups prompts and tool calls by user so that admins can investigate an incident."
     source: { url: https://coder.com/solutions/ai-governance, tier: official, title: "Coder AI Governance", accessed: 2026-12-30, origin: agent, quote: "Budgets cap spend per group, with a heads-up at 85% and a stop at 100%." }
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]
     maturity: secondary
-    note: "Agent Firewall limits the domains, paths, and HTTP methods a terminal-based agent can reach and logs its requests. Coder says it is phasing this component out in favor of workspace sandboxing."
+    note: "Agent Firewall limits the domains, paths, and HTTP methods a terminal-based agent can reach. The AI Gateway sessions view shows how many of an agent session network requests were blocked. Coder says it is phasing this component out in favor of workspace sandboxing."
     source: { url: https://coder.com/docs/ai-governance/agent-firewall, tier: official, title: "Coder Agent Firewall documentation", accessed: 2026-12-30, origin: agent, quote: "Agent Firewall is a process-level firewall that restricts and audits what autonomous programs, such as AI agents, can access and use." }
 primary_cell: { asset: ai-traffic, function: protect }

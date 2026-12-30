@@ -21,22 +21,24 @@ last_reviewed: 2026-10-31
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Airia website, documentation, and trust center.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, protect, detect]
     maturity: primary
-    note: Stops unauthorized agent actions at the execution layer before a tool call runs, including for agents built outside Airia. Finds AI tools, agents, and MCP servers across the organization and generates governance documentation mapped to the EU AI Act, NIST AI RMF, SR 11-7, and ISO 42001.
-    source: { url: https://airia.com/, tier: official, title: Airia homepage, accessed: 2026-10-31, origin: agent, quote: "Stop unauthorized agent actions at the execution layer, before the tool call fires, before the email sends, before the database query runs." }
+    note: "Stops unauthorized agent actions before a tool call runs, including for agents built outside Airia. Finds AI tools, agents, and MCP servers, and monitors agent use with alerting. Generates governance documentation mapped to the EU AI Act, NIST AI RMF, SR 11-7, and ISO 42001."
+    source: { url: https://airia.com/, tier: official, title: Airia homepage, accessed: 2026-12-30, origin: agent, quote: "Stop unauthorized agent actions at the execution layer, before the tool call fires, before the email sends, before the database query runs." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: primary
     note: Guardrails inspect prompts before they reach the model and responses before they reach users, blocking prompt injection and jailbreak attempts, masking regulated data, and applying configurable content thresholds.
     source: { url: https://airia.com/ai-platform/guardrails/, tier: official, title: Airia AI guardrails, accessed: 2026-10-31, origin: agent, quote: "Block prompt injection, jailbreak attempts, and manipulation patterns before they reach the model." }
   - asset: ai-traffic
-    functions: [identify, protect]
+    functions: [identify, protect, detect]
     maturity: secondary
-    note: Discovers AI agents, LLM API calls, MCP servers, browser AI tools, and endpoint AI apps through identity, browser, network, and code repository signals into one inventory, and can block, warn, redirect, or audit browser AI activity.
-    source: { url: https://airia.com/ai-platform/ai-discovery/, tier: official, title: Airia AI Discovery, accessed: 2026-10-31, origin: agent, quote: "Airia identifies AI agents, LLM API calls, and MCP servers wherever they operate, then records them in a centralized inventory your team can govern." }
+    note: "Discovers AI agents, LLM API calls, MCP servers, browser AI tools, and endpoint AI apps in one inventory, and can block, warn, redirect, or audit browser AI activity. The MCP gateway scans tool definitions for prompt injection when a server is connected and shows each decision to administrators."
+    source: { url: https://airia.com/ai-platform/ai-discovery/, tier: official, title: Airia AI Discovery, accessed: 2026-12-30, origin: agent, quote: "Airia identifies AI agents, LLM API calls, and MCP servers wherever they operate, then records them in a centralized inventory your team can govern." }
   - asset: ai-agent-identities
     functions: [identify]
     maturity: secondary

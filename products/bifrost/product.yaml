@@ -24,12 +24,14 @@ changelog:
     summary: Added to the catalog from the Bifrost documentation.
   - date: 2026-12-30
     summary: Added coverage for MCP server inventory and control.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [identify, protect]
+    functions: [identify, protect, detect]
     maturity: primary
-    note: Open-source gateway unifying access to 20+ model providers behind virtual keys that control access permissions, budgets, rate limits, and routing per consumer. The enterprise tier adds OIDC and SCIM provisioning, RBAC, audit logs, and clustering.
-    source: { url: https://docs.getbifrost.ai/, tier: official, title: Bifrost AI Gateway documentation, accessed: 2026-07-16, origin: agent, quote: "The primary governance entity. Control access permissions, budgets, rate limits, and routing per consumer." }
+    note: "Open-source gateway unifying access to 20+ model providers behind virtual keys that control permissions, budgets, rate limits, and routing per consumer. The enterprise tier adds guardrails that detect secrets, personal data, and prompt injection in LLM and MCP traffic, plus SSO and RBAC."
+    source: { url: https://docs.getbifrost.ai/, tier: official, title: Bifrost AI Gateway documentation, accessed: 2026-12-30, origin: agent, quote: "The primary governance entity. Control access permissions, budgets, rate limits, and routing per consumer." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

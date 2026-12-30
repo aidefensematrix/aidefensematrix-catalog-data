@@ -32,12 +32,14 @@ changelog:
     summary: Updated the deployment options and compliance attestations.
   - date: 2026-11-16
     summary: "Corrected the description and matrix coverage (erratum): removed the protect function from the runtime AI data row and set the primary cell to detect."
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes and sources.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [detect]
     maturity: primary
-    note: Traces the guardrail checks an application runs on LLM inputs and outputs as their own span kind, so each check and its result is visible. Blocking stays with the application, and an AI provider integration can attach an Amazon Bedrock guardrail.
-    source: { url: https://arize.com/docs/ax/security-and-settings/llm-security/guardrails, tier: official, title: Arize AX guardrails, accessed: 2026-11-16, origin: agent, quote: "When you trace an AI agent that uses guardrails, the guardrail steps appear as their own span kind, so each check is visible in the trace." }
+    note: "Traces the guardrail checks an application runs on LLM inputs and outputs, so each check and its result is visible. Monitors send alerts when a metric such as hallucination rate crosses a threshold. Blocking stays with the application, and an integration can attach an Amazon Bedrock guardrail."
+    source: { url: https://arize.com/docs/ax/observe/production-monitoring, tier: official, title: "Arize AX production monitoring documentation", accessed: 2026-12-30, origin: agent, quote: "Monitors watch your metrics continuously and alert you when something crosses a threshold." }
   - asset: ai-coding-orchestration-tools
     functions: [detect]
     maturity: secondary

@@ -21,6 +21,8 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the Aona AI documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -30,7 +32,7 @@ matrix_coverage:
   - asset: ai-traffic
     functions: [identify, protect, detect]
     maturity: primary
-    note: "Discovers the AI tools employees use on devices with the browser plugin or desktop app installed, matched against a tool catalog, and lets administrators approve, restrict, or block tools by role and team. Security analytics report ongoing use."
+    note: "Discovers the AI tools employees use on devices with the browser plugin or desktop app installed, and lets administrators approve, restrict, or block tools by role and team. Alerts the security team to unapproved AI tools and to sensitive data submitted to external AI services."
     source: { url: https://aona.ai/agents/capabilities/, tier: official, title: Aona AI capabilities page, accessed: 2026-12-30, origin: agent, quote: "Administrators approve, restrict, or block AI tools by role, team, and data sensitivity." }
   - asset: ai-coding-orchestration-tools
     functions: [identify]

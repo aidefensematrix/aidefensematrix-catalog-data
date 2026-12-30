@@ -23,6 +23,8 @@ changelog:
     summary: Added to the catalog from the Arcjet website, documentation, and blog.
   - date: 2026-12-29
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -32,16 +34,16 @@ matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: primary
-    note: Hooks in Claude Code, Cursor, GitHub Copilot, OpenAI Codex, and Muse Code send each tool call and prompt to Rego policies that can deny destructive commands, credential reads, and unapproved MCP servers or domains. Sessions are recorded, and coding agents are discovered across developer endpoints.
-    source: { url: https://docs.arcjet.com/coding-agents, tier: official, title: Arcjet secure coding agents documentation, accessed: 2026-10-31, origin: agent, quote: "Block risky tool calls before they run, such as destructive shell commands or reads of credential files." }
+    note: "Hooks in coding agents such as Claude Code, Cursor, and OpenAI Codex send each tool call and prompt to Rego policies that can deny destructive commands, credential reads, and unapproved MCP servers. Sessions with findings such as prompt injection are flagged for review. Coding agents are discovered."
+    source: { url: https://docs.arcjet.com/coding-agents, tier: official, title: Arcjet secure coding agents documentation, accessed: 2026-12-30, origin: agent, quote: "Block risky tool calls before they run, such as destructive shell commands or reads of credential files." }
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
     maturity: secondary
-    note: Guard policies scope which tool actions an agent may take by actor, role, route, and typed inputs, and deny the call before the tool runs.
-    source: { url: https://arcjet.com/, tier: official, title: Arcjet homepage, accessed: 2026-10-31, origin: agent, quote: "Scope what every agent may do by identity, role, route and typed input, then enforce it at the moment the tool is called rather than in the prompt that asks for it." }
+    note: "Guard policies scope which tool actions an agent may take by actor, role, route, and typed inputs, and deny the call before the tool runs. Webhooks can alert a team when a guard decision is denied."
+    source: { url: https://arcjet.com/, tier: official, title: Arcjet homepage, accessed: 2026-12-30, origin: agent, quote: "Scope what every agent may do by identity, role, route and typed input, then enforce it at the moment the tool is called rather than in the prompt that asks for it." }
   - asset: ai-traffic
     functions: [identify, protect, detect]
     maturity: adjacent
-    note: An optional endpoint agent for macOS reports AI connections from each device for shadow AI discovery and can block unmanaged connections.
-    source: { url: https://arcjet.com/blog/introducing-arcjet-for-coding-agents, tier: official, title: Introducing Arcjet for coding agents, accessed: 2026-10-31, origin: agent, quote: "An optional Arcjet agent can also be installed onto each endpoint to report AI connections and correlate with identities and controls, blocking unmanaged connections if required." }
+    note: "An optional endpoint agent reports AI connections from each device for shadow AI discovery and can block unmanaged connections. Threat analysis checks external API, MCP, and web calls from agents for malware and compromised services."
+    source: { url: https://arcjet.com/blog/introducing-arcjet-for-coding-agents, tier: official, title: Introducing Arcjet for coding agents, accessed: 2026-12-30, origin: agent, quote: "An optional Arcjet agent can also be installed onto each endpoint to report AI connections and correlate with identities and controls, blocking unmanaged connections if required." }
 primary_cell: { asset: runtime-ai-data, function: protect }

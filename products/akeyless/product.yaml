@@ -21,10 +21,12 @@ last_reviewed: 2026-06-09
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Akeyless documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect]
+    functions: [identify, protect, detect]
     maturity: primary
-    note: Secures AI agents as non-human identities with vaultless, just-in-time secrets and certificates, removing hardcoded credentials and tracking agent access at runtime.
-    source: { url: https://www.akeyless.io/blog/secure-enterprise-ai-with-unified-secrets-non-human-identity-management/, tier: official, title: Akeyless secure enterprise AI, accessed: 2026-06-09, origin: reviewed, quote: "Akeyless provides unified secrets and machine identity management, tokenization, and PAM capabilities needed to secure enterprise AI." }
+    note: "Secures AI agents as non-human identities with vaultless, just-in-time secrets and certificates, removing hardcoded credentials. A dashboard shows live agent sessions and blocked requests so that security teams can investigate them."
+    source: { url: https://www.akeyless.io/blog/secure-enterprise-ai-with-unified-secrets-non-human-identity-management/, tier: official, title: Akeyless secure enterprise AI, accessed: 2026-12-30, origin: agent, quote: "Akeyless provides unified secrets and machine identity management, tokenization, and PAM capabilities needed to secure enterprise AI." }
 primary_cell: { asset: ai-agent-identities, function: protect }
