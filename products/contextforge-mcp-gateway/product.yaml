@@ -24,6 +24,8 @@ changelog:
     summary: Added identify and detect coverage for AI coding and orchestration tools, and an alias.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
@@ -35,4 +37,9 @@ matrix_coverage:
     maturity: secondary
     note: Plugin hooks before and after prompt, tool, and resource calls apply PII detection and masking, content moderation, deny lists, and secrets detection to data flowing through the gateway, with an optional external OPA policy integration.
     source: { url: https://ibm.github.io/mcp-context-forge/architecture/security-features/, tier: official, title: ContextForge security features documentation, accessed: 2026-06-10, origin: reviewed, quote: "Content filters (PII, harmful content, markdown cleanup), output length guards, regex filters, and SQL sanitizers run as pre/post hooks to block malicious prompt/tool/resource usage." }
+  - asset: ai-traffic
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: "Gateway, registry, and proxy for MCP, A2A, and API traffic. It registers the servers and agents behind it, applies authentication, access control, and rate limits, and optional plugins detect secrets, personal data, and unsafe code in tool traffic."
+    source: { url: https://github.com/IBM/mcp-context-forge, tier: official, title: "ContextForge MCP Gateway repository", accessed: 2026-12-30, origin: agent, quote: "An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

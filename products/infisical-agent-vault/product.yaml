@@ -23,6 +23,8 @@ changelog:
     summary: Added to the catalog from the Infisical documentation. The vendor lists the product as in preview.
   - date: 2026-12-30
     summary: Updated matrix coverage functions.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect]
@@ -34,4 +36,9 @@ matrix_coverage:
     maturity: secondary
     note: "An MCP gateway gives agents one server address for the MCP services a member may use, and access bundles narrow each service to chosen MCP tools, HTTP methods, and paths. MCP tool calls are logged with the agent and the person it acted for."
     source: { url: https://infisical.com/platform/agent-vault, tier: official, title: Infisical Agent Vault product page, accessed: 2026-12-30, origin: agent, quote: "Reusable sets of the services an agent can reach, each narrowed to the HTTP methods, paths, and MCP tools it needs." }
+  - asset: ai-traffic
+    functions: [protect]
+    maturity: secondary
+    note: "Agent requests go through a proxy that blocks hosts outside the agent’s services, and MCP calls go through an MCP gateway that hides and refuses tools that were not allowed."
+    source: { url: https://infisical.com/platform/agent-vault, tier: official, title: "Infisical Agent Vault product page", accessed: 2026-12-30, origin: agent, quote: "Block any host outside an agent’s services at the proxy, with exceptions you choose, such as a package registry." }
 primary_cell: { asset: ai-agent-identities, function: protect }

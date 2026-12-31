@@ -21,6 +21,8 @@ last_reviewed: 2026-11-05
 changelog:
   - date: 2026-11-05
     summary: Added to the catalog from the JFrog AI Security product page and documentation.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, identify, detect]
@@ -32,4 +34,9 @@ matrix_coverage:
     maturity: secondary
     note: Shadow AI detection keeps a per-organization inventory of AI models found in JFrog repositories, by project, repository, and path. Administrators can allow or block each model, and JFrog Curation enforces a block on later downloads. Scanning models for malicious code is a JFrog Xray capability.
     source: { url: https://docs.jfrog.com/ai-ml/docs/detect-shadow-ai, tier: official, title: JFrog Detect Shadow AI documentation, accessed: 2026-11-05, origin: agent, quote: "Block prevents the model from being downloaded or used going forward." }
+  - asset: ai-traffic
+    functions: [protect]
+    maturity: secondary
+    note: "Agent Guard, a local proxy, wraps each approved MCP server and enforces tool policies on every call an agent makes to it."
+    source: { url: https://docs.jfrog.com/ai-ml/docs/get-started-mcp, tier: official, title: "JFrog MCP Registry documentation", accessed: 2026-12-30, origin: agent, quote: "The Agent Guard is a local proxy that wraps each approved MCP server individually and enforces your organization’s tool policies on every agent call." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

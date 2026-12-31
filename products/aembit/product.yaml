@@ -27,6 +27,8 @@ changelog:
     summary: Updated a coverage source quote.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
@@ -38,4 +40,9 @@ matrix_coverage:
     maturity: secondary
     note: Gates and brokers agent access to custom and third-party MCP servers and the enterprise systems behind them.
     source: { url: https://aembit.io/iam-for-agentic-ai/, tier: official, title: Aembit IAM for Agentic AI, accessed: 2026-10-05, origin: agent, quote: "The MCP Identity Gateway takes over for every subsequent MCP request, validating tokens, enforcing policy, filtering tools, and exchanging credentials in real time." }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: "An MCP Identity Gateway sits on every request from an agent to an MCP server, validates tokens, enforces policy, filters tools, and exchanges credentials. A report groups the MCP requests that were blocked or failed."
+    source: { url: https://aembit.io/iam-for-agentic-ai/, tier: official, title: "Aembit IAM for Agentic AI", accessed: 2026-12-30, origin: agent, quote: "The MCP Identity Gateway takes over for every subsequent MCP request, validating tokens, enforcing policy, filtering tools, and exchanging credentials in real time." }
 primary_cell: { asset: ai-agent-identities, function: protect }

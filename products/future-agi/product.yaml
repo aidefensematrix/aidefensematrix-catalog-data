@@ -19,6 +19,8 @@ changelog:
     summary: Added to the catalog from the Future AGI documentation.
   - date: 2026-12-15
     summary: Refreshed coverage sources, quotes, and notes against the current vendor documentation, added self-hosted deployment, and removed compliance attestations that the vendor security page no longer lists as held.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [detect, protect]
@@ -30,4 +32,9 @@ matrix_coverage:
     maturity: secondary
     note: Agent evaluation and tracing plus MCP security controls on the AI Gateway, including per-tool approval gates, tool-schema pinning that quarantines changed or injected tool definitions, and per-key tool allowlists. The MCP controls apply to self-hosted gateways.
     source: { url: https://docs.futureagi.com/docs/command-center/features/mcp-security, tier: official, title: Future AGI MCP Security Controls documentation, accessed: 2026-12-15, origin: agent, quote: "Downstream tools/list schemas are hashed and pinned per session; unexpected schema or prompt-injection mutations are quarantined automatically until an admin reviews and re-approves them" }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: "An AI gateway sits between applications and model providers and also fronts MCP servers. It runs guardrail checks on requests, limits each key to permitted tools, and quarantines tool definitions that change unexpectedly."
+    source: { url: https://docs.futureagi.com/docs/command-center/features/mcp-security, tier: official, title: "Future AGI MCP Security Controls documentation", accessed: 2026-12-30, origin: agent, quote: "Downstream tools/list schemas are hashed and pinned per session; unexpected schema or prompt-injection mutations are quarantined automatically until an admin reviews and re-approves them" }
 primary_cell: { asset: runtime-ai-data, function: detect }

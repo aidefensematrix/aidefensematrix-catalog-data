@@ -26,6 +26,8 @@ changelog:
     summary: Added access gateway enforcement and agent revocation to coverage, added SOC 2 Type 2, ISO 27001, and ISO 42001 attestations, and changed deployment to SaaS and hybrid.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect, respond]
@@ -37,4 +39,9 @@ matrix_coverage:
     maturity: secondary
     note: Inventories MCP servers and coding agents, including unregistered ones, and routes agent tool calls through a gateway that allows, restricts, or denies each call by policy.
     source: { url: https://www.hush.security/platform/, tier: official, title: Hush Security platform page, accessed: 2026-12-30, origin: agent, quote: "Surface every agent and MCP in your environment, including the shadow ones nobody provisioned" }
+  - asset: ai-traffic
+    functions: [protect]
+    maturity: secondary
+    note: "Agent traffic to MCP servers and tools can be routed through Hush, which allows, restricts, or denies each call by policy."
+    source: { url: https://www.hush.security/platform/, tier: official, title: "Hush Security platform page", accessed: 2026-12-30, origin: agent, quote: "Route traffic through Hush and access is secured at runtime, without modifying your agents, your servers, or the way they already connect." }
 primary_cell: { asset: ai-agent-identities, function: protect }
