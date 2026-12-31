@@ -27,9 +27,11 @@ changelog:
     summary: Added an AI coding and orchestration tools coverage row.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions.
 matrix_coverage:
   - asset: ai-generated-code
-    functions: [protect, detect, respond]
+    functions: [protect, detect, respond, recover]
     maturity: primary
     note: "Applies security policy before a coding agent writes code, then fixes vulnerabilities and re-scans each fix. Also detects flaws in the IDE and CI/CD. Its pull request review posts findings with a fix attached and blocks the merge when a finding meets the severity a team set."
     source: { url: https://www.symbioticsec.ai/symbiotic-code, tier: official, title: Symbiotic Code product page, accessed: 2026-12-30, origin: agent, quote: "Symbiotic Code keeps AI coding in check. It enforces your security policies, fixes vulnerabilities as code is written, and blocks malicious intent." }

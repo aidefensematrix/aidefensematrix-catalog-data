@@ -27,6 +27,8 @@ changelog:
     summary: Updated matrix coverage notes.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect, govern]
@@ -39,9 +41,9 @@ matrix_coverage:
     note: Guardian Agents watch production AI interactions for prompt injection, jailbreaks, data leakage, and toxic output, and block unsafe requests when risk crosses a set threshold.
     source: { url: https://www.holisticai.com/ai-governance-platform, tier: official, title: Holistic AI Guardian Agents, accessed: 2026-12-30, origin: agent, quote: "catching prompt injection, jailbreaks, data leakage, hallucination and toxicity without interrupting workflows" }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect, respond]
+    functions: [identify, protect, detect, respond, recover]
     maturity: secondary
-    note: "Inventories agents across cloud and code, red-teams agent workflows and tool use, and limits which tools an agent can call, what it can reach, and what it can spend. When it detects a risk, it can shut an agent down, quarantine it, or revoke its privileges."
+    note: "Inventories agents across cloud and code, red-teams agent workflows and tool use, and limits which tools an agent can call, what it can reach, and what it can spend. On a detected risk, it can shut an agent down, quarantine it, revoke its privileges, or roll back to an approved safe version."
     source: { url: https://www.holisticai.com/ai-governance-platform, tier: official, title: Holistic AI Governance Platform, accessed: 2026-12-30, origin: agent, quote: "governing what your AI can do: which tools it calls, what it can access, and how much it can spend, in real time" }
   - asset: ai-traffic
     functions: [identify]

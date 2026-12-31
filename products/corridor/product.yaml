@@ -24,11 +24,13 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-generated-code
-    functions: [identify, protect, detect, respond]
+    functions: [identify, protect, detect, respond, recover]
     maturity: primary
-    note: "An MCP server and agent hooks block insecure code as AI coding tools write it. Reviews flag vulnerabilities on pull requests, and a merge policy blocks a pull request until its findings are fixed or accepted. A dashboard tracks AI-generated code by tool and developer."
+    note: "An MCP server and agent hooks block insecure code as AI coding tools write it. Reviews flag flaws on pull requests, and a merge policy can block them until findings are fixed or accepted. An agent opens pull requests that fix open findings. A dashboard tracks AI-generated code by tool and developer."
     source: { url: https://www.corridor.dev/, tier: official, title: Corridor Secure AI Coding at the Source, accessed: 2026-12-30, origin: agent, quote: "Corridor integrates with your coding agent, local or remote, to prevent vulnerabilities before they ever make it to the pull request." }
   - asset: ai-coding-orchestration-tools
     functions: [identify, detect]

@@ -14,10 +14,12 @@ deployment:
 status:
   value: active
   source: { url: https://keelapi.com/pricing, tier: official, title: Keel pricing, accessed: 2026-10-31, origin: agent }
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Keel website and documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
 matrix_coverage:
@@ -27,9 +29,9 @@ matrix_coverage:
     note: "Sits in the request path for supported AI provider calls and enrolled MCP tools, evaluating policy, budget caps, routing, and approval rules, and returning allow, deny, throttle, or review decisions recorded as signed permits. A dashboard counts requests that were denied or flagged as unusual."
     source: { url: https://docs.keelapi.com, tier: official, title: Keel documentation, accessed: 2026-12-30, origin: agent, quote: "It evaluates policy, budget, routing, delegation and approval before dispatching supported actions" }
   - asset: ai-agent-identities
-    functions: [protect, respond]
+    functions: [protect, respond, recover]
     maturity: secondary
-    note: Binds runtime keys to a specific agent principal so policies can enforce per-agent scope, and revoking or suspending the agent stops every key issued for it.
+    note: "Binds runtime keys to a specific agent principal so policies can enforce per-agent scope, and revoking or suspending the agent stops every key issued for it. After a key is exposed, an admin can issue a replacement and verify the agent with it."
     source: { url: https://docs.keelapi.com/authority/verify-agent, tier: official, title: Keel agent verification documentation, accessed: 2026-10-31, origin: agent, quote: "An Authority runtime key is a project API key bound to one specific Agent principal." }
   - asset: runtime-ai-data
     functions: [protect, detect]

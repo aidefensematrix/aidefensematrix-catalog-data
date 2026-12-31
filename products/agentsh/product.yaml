@@ -14,12 +14,14 @@ deployment:
 status:
   value: active
   source: { url: https://github.com/canyonroad/agentsh, tier: official, title: agentsh repository, accessed: 2026-10-31, origin: agent }
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the agentsh documentation, GitHub repository, and Canyon Road website.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]
@@ -37,8 +39,8 @@ matrix_coverage:
     note: The same proxy routes agent requests to model providers and redacts PII such as email addresses, phone numbers, and API keys before the request leaves. Tool definitions and results are scanned for poisoning.
     source: { url: https://www.agentsh.org/docs/features/, tier: official, title: agentsh features documentation, accessed: 2026-10-31, origin: agent, quote: "DLP redaction: PII (emails, phone numbers, API keys) is redacted before reaching providers" }
   - asset: ai-agent-identities
-    functions: [protect]
+    functions: [protect, recover]
     maturity: secondary
-    note: A secrets layer pulls credentials from Vault, AWS, GCP, Azure, 1Password, or the OS keyring and hands the agent only a paired fake credential, which the daemon replaces with the real value at the network edge.
+    note: "A secrets layer pulls credentials from Vault, AWS, GCP, Azure, 1Password, or the OS keyring and gives the agent only a paired fake credential, which the daemon replaces with the real value at the network edge. Workspace checkpoints let a user roll back destructive agent operations."
     source: { url: https://www.agentsh.org/docs/secrets/, tier: official, title: agentsh secrets documentation, accessed: 2026-10-31, origin: agent, quote: "The agent only ever sees the fake; the daemon swaps in the real value at the network edge." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

@@ -28,16 +28,18 @@ changelog:
     summary: Updated matrix coverage notes.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect, respond]
+    functions: [identify, protect, detect, respond, recover]
     maturity: primary
-    note: "Scans managed devices for unapproved AI clients, MCP servers, skills, plugins, and agents, rates their risk, and blocks shadow MCP requests in supported clients. Approved tools run through a gateway with policy and audit trails. From an incident, teams can block a tool or disable a connector."
+    note: "Scans managed devices for unapproved AI clients, MCP servers, skills, plugins, and agents, rates their risk, and blocks shadow MCP requests. Approved tools run through a gateway with policy and audit logs. Teams can block a tool or disable a connector, and local edits to managed skills are reverted."
     source: { url: https://www.runlayer.com/watch, tier: official, title: Runlayer shadow AI discovery and control page, accessed: 2026-12-30, origin: agent, quote: "For supported clients, Runlayer evaluates requests to shadow MCP servers against configured policy before they run." }
   - asset: ai-agent-identities
-    functions: [protect, respond]
+    functions: [protect, respond, recover]
     maturity: secondary
-    note: "Gives each agent its own account with credentials and policies, separates autonomous from user-delegated access, and limits delegated calls to what both agent and user may do. When an agent is compromised, teams can stop its sessions and disable the account, so its tokens fail on the next request."
+    note: "Gives each agent its own account with credentials and policies, separates autonomous from user-delegated access, and limits delegated calls to what both may do. For a compromised agent, teams can stop its sessions, disable the account, rotate its secret, and then turn it back on."
     source: { url: https://www.runlayer.com/identity-policy, tier: official, title: Runlayer agent IAM and governance page, accessed: 2026-12-30, origin: agent, quote: "For delegated calls, Runlayer enforces the intersection of the agent account’s policies, the user’s policies, and server-level policies." }
   - asset: runtime-ai-data
     functions: [detect, protect]

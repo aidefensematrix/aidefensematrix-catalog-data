@@ -25,11 +25,13 @@ changelog:
     summary: Added Runtime AI Data coverage, protect and detect coverage for AI coding and orchestration tools, and compliance attestations, and updated the AI generated code source quote.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-generated-code
-    functions: [protect, detect]
+    functions: [protect, detect, recover]
     maturity: primary
-    note: AI Guardrails supply coding agents with security context through AI hooks and a Cycode MCP server in the IDE and CLI, and validate what the agents produce before it is committed.
+    note: "AI Guardrails supply coding agents with security context through AI hooks and a Cycode MCP server in the IDE and CLI, and validate what the agents produce before it is committed. A remediation agent generates fixes for flagged vulnerabilities and opens pull requests."
     source: { url: https://cycode.com/adlc-security/, tier: official, title: Cycode ADLC security product page, accessed: 2026-12-30, origin: agent, quote: "Enrich coding agents with security context and skills, and validate outputs before commit." }
   - asset: ai-model
     functions: [identify]
