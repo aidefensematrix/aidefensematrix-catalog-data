@@ -28,15 +28,22 @@ changelog:
     summary: Updated matrix coverage functions and notes.
   - date: 2026-12-30
     summary: Removed AI-generated code coverage.
+  - date: 2026-12-30
+    summary: Added AI coding and orchestration tools coverage and updated agent identity coverage.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, detect, recover]
+    functions: [identify, protect, detect, recover]
     maturity: primary
-    note: "Agent Monitor discovers deployed agents, tracks how they interact with data, identities, and applications, and flags high-risk agents and overly broad permissions. Agent Rewind undoes unwanted or destructive agent actions."
+    note: "Agent Monitor discovers deployed agents, tracks how they interact with data, identities, and applications, and flags high-risk agents and overly broad permissions. Each tool call gets a scoped, short-lived token tied to a person. Agent Rewind undoes unwanted or destructive agent actions."
     source: { url: https://www.rubrik.com/products/rubrik-agent-cloud, tier: official, title: Rubrik Agent Cloud product page, accessed: 2026-12-30, origin: agent, quote_unavailable: "Bot wall (HTTP 403) on vendor page, 2026-07" }
   - asset: runtime-ai-data
     functions: [detect, protect]
     maturity: primary
     note: The SAGE engine, unveiled at RSAC 2026, uses a custom small language model to interpret natural language policies, semantically evaluate agent interactions in real time, detect policy violations, and enforce safe boundaries on agent behavior.
     source: { url: https://www.rubrik.com/company/newsroom/press-releases/26/rubrik-rolls-out-industrys-first-semantic-ai-governance-engine, tier: official, title: Rubrik press release on the SAGE governance engine, accessed: 2026-06-10, origin: agent, quote_unavailable: "Bot wall (HTTP 403) on vendor page, 2026-07" }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect, detect, recover]
+    maturity: secondary
+    note: "Catalogs agents, MCP servers, skills, and plugins, limits MCP and tool access by user and group, and blocks unauthorized writes. For Claude, flags suspicious changes to prompts, skills, tool permissions, and CLAUDE.md, and restores them from healthy snapshots."
+    source: { url: https://www.rubrik.com/products/rubrik-agent-cloud, tier: official, title: "Rubrik Agent Cloud product page", accessed: 2026-12-30, origin: agent, quote: "Every agent, MCP server, skill, and plugin cataloged in one registry" }
 primary_cell: { asset: runtime-ai-data, function: protect }

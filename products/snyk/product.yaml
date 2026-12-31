@@ -17,18 +17,20 @@ status:
 compliance_attestations:
   value: [SOC 2 Type II, ISO 27001, ISO 27017]
   source: { url: https://snyk.io/security/, tier: official, title: Snyk Secure by Design, accessed: 2026-07-04, origin: agent, quote: "which includes both the controls set for ISO27001 and ISO27017." }
-last_reviewed: 2026-07-17
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-08
     summary: Enriched from Snyk primary sources; added coverage for MCP tooling and agent guardrails plus compliance attestations.
   - date: 2026-07-04
     summary: Added verbatim source quotes to coverage and compliance citations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-generated-code
-    functions: [identify, protect]
+    functions: [identify, protect, recover]
     maturity: primary
-    note: Snyk Studio guides AI coding assistants and Snyk Code scans to find and fix issues in AI-generated code at inception.
-    source: { url: https://snyk.io/solutions/secure-at-inception-for-ai/, tier: official, title: Secure at Inception for AI, accessed: 2026-06-08, origin: reviewed, quote: "Snyk Studio integrates directly into AI assistants to proactively guide the AI to produce secure, high-quality code from the start, powered by Snyk Code and Snyk Open Source." }
+    note: "Snyk Studio guides AI coding assistants, and Snyk Code scans to find and fix issues in AI-generated code at inception. Snyk Agent Fix generates fixes for issues already flagged in the IDE or in pull requests."
+    source: { url: https://snyk.io/solutions/secure-at-inception-for-ai/, tier: official, title: Secure at Inception for AI, accessed: 2026-12-30, origin: agent, quote: "Snyk Studio integrates directly into AI assistants to proactively guide the AI to produce secure, high-quality code from the start, powered by Snyk Code and Snyk Open Source." }
   - asset: ai-coding-orchestration-tools
     functions: [identify]
     maturity: secondary

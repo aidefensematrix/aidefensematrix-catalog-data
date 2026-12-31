@@ -31,15 +31,22 @@ changelog:
     summary: Updated matrix coverage notes.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI coding and orchestration tools coverage and updated AI traffic coverage.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [govern, protect, detect, respond]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: "Enforces authorization policy on every agent tool call and detects prompt injection, sensitive data, and off-task behavior. An emergency stop cuts off a model or provider after a breach. Registries list the approved models, MCP servers, APIs, and skills. Exports findings and audit logs to a SIEM."
+    note: "Finds shadow agents, models, APIs, and MCP endpoints. Enforces policy on every agent tool call and detects prompt injection, sensitive data, and off-task behavior. An emergency stop cuts off a model or provider after a breach. Registries list the approved models, MCP servers, APIs, and skills."
     source: { url: https://www.cequence.ai/products/ai-gateway/, tier: official, title: Cequence AI Gateway, accessed: 2026-12-30, origin: agent, quote: "The gateway enforces policy inline, for the full session, on every tool call." }
   - asset: ai-agent-identities
     functions: [protect, respond]
     maturity: secondary
     note: "Brokers backend tokens so that agents never receive them directly, and maps agent identities to permissions through identity providers so agents reach only authorized systems and data. Halts or throttles an agent mid-session when its actions deviate from its job."
     source: { url: https://www.cequence.ai/products/agentic-ai-security, tier: official, title: Cequence Agentic AI Security, accessed: 2026-12-30, origin: agent, quote: "Identity and Access Governance: Agentic AI Security integrates with standard Identity Providers (IdP) using OAuth 2.1 to map agent identities to specific permissions, ensuring AI agents only access authorized systems and data." }
+  - asset: ai-coding-orchestration-tools
+    functions: [protect, recover]
+    maturity: secondary
+    note: "Locks the system prompt of an agent to an approved version on every model call and limits each agent to the skills its persona was granted. The skill registry keeps the two earlier versions of a skill, so an author or administrator can undo a bad edit for every agent that uses it."
+    source: { url: https://docs.aigateway.cequence.ai/docs/skill-registry, tier: official, title: "Cequence AI Gateway skill registry documentation", accessed: 2026-12-30, origin: agent, quote: "so a bad edit is one step away from being undone" }
 primary_cell: { asset: ai-traffic, function: protect }
