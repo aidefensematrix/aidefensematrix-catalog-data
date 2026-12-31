@@ -27,6 +27,8 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -38,4 +40,9 @@ matrix_coverage:
     maturity: secondary
     note: Role-based access for AI agents, so each agent exposes only the data the requesting user is permitted to see.
     source: { url: https://www.protecto.ai/, tier: official, title: Protecto RBAC for AI agents, accessed: 2026-11-02, origin: agent, quote: "Protecto finds business-confidential context such as deal terms, risk analysis, HR notes, and legal strategy, and CBAC controls who and which agents can see it." }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: "A gateway between chat applications and model providers detects sensitive data in the traffic and masks it before the content goes to the provider."
+    source: { url: https://www.protecto.ai/product/privacy-gateway-for-ai-chat, tier: official, title: "Protecto Privacy Gateway for AI Chat", accessed: 2026-12-30, origin: agent, quote: "Protecto Gateway is designed to detect and mask supported entity-based sensitive data, including common personal, health, payment, account, government, and customer identifiers, before protected chat content reaches the model provider." }
 primary_cell: { asset: runtime-ai-data, function: protect }

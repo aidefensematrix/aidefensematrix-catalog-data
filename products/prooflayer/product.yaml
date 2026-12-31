@@ -18,6 +18,8 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the ProofLayer documentation.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [detect, protect, govern]
@@ -34,4 +36,9 @@ matrix_coverage:
     maturity: secondary
     note: "The runtime library inspects agent inputs, retrieved context, tool arguments, and outputs for prompt injection, jailbreaks, and data exfiltration, and each category can be set to warn or block."
     source: { url: https://github.com/sinewaveai/prooflayer-rules, tier: official, title: prooflayer-rules repository, accessed: 2026-12-30, origin: agent, quote: "then warns or blocks unsafe behavior before it reaches tools, memory, downstream agents, or users." }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: "A proxy placed inline with MCP traffic inspects tool-call payloads with the ProofLayer detection rules and can warn on or block risky calls."
+    source: { url: https://www.proof-layer.com/, tier: official, title: "ProofLayer homepage", accessed: 2026-12-30, origin: agent, quote: "Place the shared detection engine inline with MCP traffic." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: detect }

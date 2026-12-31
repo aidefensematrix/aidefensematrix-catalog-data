@@ -25,10 +25,17 @@ changelog:
     summary: Refreshed source citations.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect]
     maturity: primary
     note: "Authenticates each agent through a delegated user identity or a service account, applies policy to every request, and restricts which named MCP tools the caller can use."
     source: { url: https://www.pomerium.com/secure-ai-agent-access, tier: official, title: "Pomerium Secure AI Agent Access", accessed: 2026-10-12, origin: agent, quote: "Authenticate each user or service account, apply policy to every request, limit named MCP tools, and manage upstream OAuth when the server requires it." }
+  - asset: ai-traffic
+    functions: [protect]
+    maturity: secondary
+    note: "Proxy between MCP clients and internal MCP servers that authenticates and authorizes every request and limits which tools the caller can use."
+    source: { url: https://www.pomerium.com/docs/capabilities/mcp, tier: official, title: "Pomerium MCP documentation", accessed: 2026-12-30, origin: agent, quote: "Pomerium sits between MCP clients and your internal servers, handling authentication, authorization, and observability for every request." }
 primary_cell: { asset: ai-agent-identities, function: protect }

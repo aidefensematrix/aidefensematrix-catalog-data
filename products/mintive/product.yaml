@@ -43,6 +43,8 @@ changelog:
     summary: Updated one source link and its coverage note and quote to the current vendor page.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]
@@ -59,4 +61,9 @@ matrix_coverage:
     maturity: secondary
     note: Mint Guard inspects agent traffic inline, blocking prompt injection and flagging risky tool calls, and activity logs covering tool invocations and prompt submissions export to SIEM or observability platforms.
     source: { url: https://www.mintive.com/, tier: official, title: Mintive homepage, accessed: 2026-12-07, origin: agent, quote: "Mint Guard screens tool calls for prompt injection, exposed secrets, and personal data before they reach your systems." }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: primary
+    note: "An MCP gateway enforces per-tool access on calls to approved servers and screens each call for prompt injection and sensitive data. An LLM gateway sets allowed models and budgets for each team."
+    source: { url: https://www.mintive.com/docs/intro, tier: official, title: "Mintive documentation introduction", accessed: 2026-12-30, origin: agent, quote: "Mint Guard screens every MCP gateway tool call in real time for prompt injection and sensitive data." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

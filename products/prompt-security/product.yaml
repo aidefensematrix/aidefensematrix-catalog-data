@@ -30,6 +30,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -46,4 +48,9 @@ matrix_coverage:
     maturity: secondary
     note: Agent runtime controls and MCP gateway security over what agents can do.
     source: { url: https://www.sentinelone.com/platform/securing-ai-prompt/, tier: official, title: Prompt Security SentinelOne AI Security Platform, accessed: 2026-09-22, origin: agent, quote: "Enforce least-privilege access so agents operate only within their defined scope" }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: "Discovers the AI tools and MCP servers in use, including unsanctioned ones."
+    source: { url: https://www.sentinelone.com/platform/securing-ai-prompt/, tier: official, title: "SentinelOne Prompt Security platform page", accessed: 2026-12-30, origin: agent, quote: "Inventory every AI tool and code assistant in use, including unsanctioned shadow AI" }
 primary_cell: { asset: runtime-ai-data, function: protect }

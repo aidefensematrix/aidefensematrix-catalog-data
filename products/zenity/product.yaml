@@ -36,6 +36,8 @@ changelog:
     summary: Added Identify and Respond to the AI Coding and Orchestration Tools coverage and updated its source to the MCP Gateway general availability announcement.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify]
@@ -52,4 +54,9 @@ matrix_coverage:
     maturity: secondary
     note: "MCP Gateway discovers MCP servers across the environment, ties each tool call to a user identity, and blocks calls that break policy. It can cut off a compromised server for every user at once. Zenity also detects agents that call an MCP server without going through the gateway."
     source: { url: https://zenity.io/blog/announcing-zenity-mcp-governance-gateway, tier: official, title: Zenity MCP Gateway general availability announcement, accessed: 2026-12-30, origin: agent, quote: "Boundaries evaluate every call to and from the MCP server, and block it when needed." }
+  - asset: ai-traffic
+    functions: [identify, protect, detect, respond]
+    maturity: secondary
+    note: "An MCP gateway between agents and MCP servers discovers configured servers, evaluates and blocks calls, can cut off a compromised server for all users, and detects agents that bypass the gateway."
+    source: { url: https://zenity.io/blog/announcing-zenity-mcp-governance-gateway, tier: official, title: "Zenity MCP Gateway general availability announcement", accessed: 2026-12-30, origin: agent, quote: "Boundaries evaluate every call to and from the MCP server, and block it when needed." }
 primary_cell: { asset: ai-agent-identities, function: identify }

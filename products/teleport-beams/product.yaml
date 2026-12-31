@@ -29,6 +29,8 @@ changelog:
     summary: Added AI Coding and Orchestration Tools coverage for the MCP Gateway, Runtime AI Data coverage for session review, and a SOC 2 Type 2 attestation, and refreshed the status source and the workload coverage note.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-workload-platforms
     functions: [protect, detect]
@@ -50,4 +52,9 @@ matrix_coverage:
     maturity: secondary
     note: Records agent conversations and tool-call messages, and classifiers review session summaries to flag activity for investigation without blocking it.
     source: { url: https://www.beams.run/agent-security/, tier: official, title: Beams Agent Security, accessed: 2026-12-30, origin: agent, quote: "Beams records AI agent conversations and tool-call messages." }
+  - asset: ai-traffic
+    functions: [identify, protect]
+    maturity: secondary
+    note: "An MCP gateway catalogs local and remote MCP servers, hides tools outside the role of the caller, and blocks direct calls to them."
+    source: { url: https://www.beams.run/mcp-gateway/, tier: official, title: "Beams MCP Gateway", accessed: 2026-12-30, origin: agent, quote: "Beams MCP Gateway blocks the write tool for read-only roles and records the attempt." }
 primary_cell: { asset: ai-workload-platforms, function: protect }

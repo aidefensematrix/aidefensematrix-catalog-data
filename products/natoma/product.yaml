@@ -32,6 +32,8 @@ changelog:
     summary: Links to retired Natoma pages now point to archived copies, and the acquisition record names Snowflake Cortex AI Gateway as the successor product.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect, detect]
@@ -43,4 +45,9 @@ matrix_coverage:
     maturity: secondary
     note: Provides a hosted gateway for MCP servers and tools, discovers shadow AI and unmanaged MCP connections, and controls which tools each agent may call.
     source: { url: https://web.archive.org/web/20260717055135/https://natoma.ai/platform, tier: official, title: Natoma platform (archived 2026-07-17), accessed: 2026-12-02, origin: agent, quote: "This gives security operations teams the same visibility into AI activity as any other enterprise system." }
+  - asset: ai-traffic
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: "Hosted MCP gateway that enforces per-tool policy on agent access to MCP servers, detects unsanctioned AI and MCP connections, and shows anomalies and policy violations on an activity dashboard."
+    source: { url: https://web.archive.org/web/20260717055135/https://natoma.ai/platform, tier: official, title: "Natoma platform (archived 2026-07-17)", accessed: 2026-12-30, origin: agent, quote: "The activity dashboard surfaces usage trends, anomalies, and policy violations." }
 primary_cell: { asset: ai-agent-identities, function: protect }

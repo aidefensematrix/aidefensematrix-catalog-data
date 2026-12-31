@@ -20,6 +20,8 @@ changelog:
     summary: Added to the catalog from the SSOGEN documentation.
   - date: 2026-12-30
     summary: Updated matrix coverage functions.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, respond]
@@ -31,4 +33,9 @@ matrix_coverage:
     maturity: secondary
     note: "A customer-run gateway sits in front of MCP servers and compares each tool call with the scopes the agent was granted, refusing and recording calls outside them. It decides on the tool name and scope and does not make an untrusted MCP server safe."
     source: { url: https://ssogen.ai/ai-agent-identity/, tier: official, title: SSOGEN AI agent identity page, accessed: 2026-12-30, origin: agent, quote: "At SSOGEN Gateway, each tool call to an MCP server is checked against the scopes the agent was granted, per tool, before it reaches the server." }
+  - asset: ai-traffic
+    functions: [protect]
+    maturity: secondary
+    note: "A customer-run MCP gateway compares each tool call with the scopes the agent was granted, hides tools outside them, and refuses calls it does not allow."
+    source: { url: https://ssogen.ai/ai-agent-identity/, tier: official, title: "SSOGEN AI agent identity page", accessed: 2026-12-30, origin: agent, quote: "At SSOGEN Gateway, each tool call to an MCP server is checked against the scopes the agent was granted, per tool, before it reaches the server." }
 primary_cell: { asset: ai-agent-identities, function: protect }

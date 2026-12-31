@@ -22,6 +22,8 @@ changelog:
     summary: Added a matrix coverage row from the vendor blog on the MCP Security Gateway.
   - date: 2026-12-19
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
@@ -38,4 +40,9 @@ matrix_coverage:
     maturity: secondary
     note: The MCP Security Gateway inspects prompts, tool calls, and responses in real time, blocking unsafe instructions, with integrated AI-native DLP that can block, mask, or redact sensitive data in outbound responses and tool outputs.
     source: { url: https://www.pointguardai.com/blog/introducing-the-mcp-security-gateway-the-next-generation-of-agentic-security, tier: official, title: Introducing the MCP Security Gateway, accessed: 2026-07-16, origin: agent, quote: "These guardrails detect and block unsafe instructions, preventing agents from executing unintended or harmful actions." }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: "An AI gateway applies prompt guardrails and data protection to model traffic, and an MCP Security Gateway authorizes tool calls and inspects them for unsafe instructions and sensitive data."
+    source: { url: https://www.pointguardai.com/ai-gateway, tier: official, title: "PointGuard AI Gateway", accessed: 2026-12-30, origin: agent, quote: "Prompt guardrails and data protection secure model interactions, while MCP Security Gateway applies identity-aware authorization and inspection to tool calls." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }
