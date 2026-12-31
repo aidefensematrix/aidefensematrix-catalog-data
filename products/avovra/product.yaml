@@ -1,0 +1,37 @@
+schema_version: 2
+name: Avovra
+aliases: []
+url: https://avovra.ai/
+vendor:
+  value: Avovra Inc.
+  source: { url: https://avovra.ai/about, tier: official, title: About Avovra, accessed: 2026-12-31, origin: agent }
+description:
+  value: "Avovra: Endpoint tool that records what AI coding agents do, holds known dangerous commands before they run, and stops an agent along with every program it started."
+  source: { url: https://avovra.ai/how-it-works, tier: official, title: How Avovra works, accessed: 2026-12-31, origin: agent }
+deployment:
+  value: [saas]
+  source: { url: https://avovra.ai/deployment-overview, tier: official, title: Avovra for platform and IT, accessed: 2026-12-31, origin: agent }
+status:
+  value: active
+  source: { url: https://avovra.ai/pricing, tier: official, title: Avovra pricing, accessed: 2026-12-31, origin: agent }
+last_reviewed: 2026-12-31
+changelog:
+  - date: 2026-12-31
+    summary: Added to the catalog from the Avovra documentation, following a request from the vendor.
+matrix_coverage:
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect, detect, respond]
+    maturity: primary
+    note: "Lists the AI tools on each computer and checks their versions for known vulnerabilities. Using hooks in eight coding agents, it blocks or asks about known dangerous commands and sends alerts on attack sequences. A user can stop an agent and its programs or set this to follow an alert."
+    source: { url: https://avovra.ai/how-it-works, tier: official, title: How Avovra works, accessed: 2026-12-31, origin: agent, quote: "Stop ends the agent and every program it started, not only the window you can see." }
+  - asset: ai-traffic
+    functions: [identify, detect]
+    maturity: secondary
+    note: "Records which AI services the tools on each computer connect to, including unapproved tools. Alerts when an unknown program uses a known AI service or when an AI tool starts to contact a new site regularly."
+    source: { url: https://avovra.ai/changelog, tier: official, title: Avovra changelog, accessed: 2026-12-31, origin: agent, quote: "An alert when an AI tool begins to contact a site regularly that it did not use before." }
+  - asset: runtime-ai-data
+    functions: [detect]
+    maturity: adjacent
+    note: "Optional content inspection, off by default, scans traffic to AI services for passwords, keys, and card numbers. It keeps the kind of data found, the direction, and a fingerprint, but not the text."
+    source: { url: https://avovra.ai/security, tier: official, title: What Avovra records, accessed: 2026-12-31, origin: agent, quote: "Avovra reads traffic to AI services in memory to look for passwords, keys, and card numbers" }
+primary_cell: { asset: ai-coding-orchestration-tools, function: respond }
