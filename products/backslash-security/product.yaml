@@ -16,7 +16,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.backslash.security/, tier: official, title: "Backslash Security homepage", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type II Compliant & Attested" }
-last_reviewed: 2026-12-29
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Backslash Security documentation.
@@ -26,12 +26,14 @@ changelog:
     summary: "Corrected matrix coverage and primary function (erratum): updated both rows, the description, and source quotes to match the current vendor pages."
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: Inventories AI agents, models, MCP servers, skills, hooks, and plugins on employee endpoints, assesses their risk, enforces policy and MCP allowlisting, and detects and blocks prompt injection, data exfiltration, and privilege escalation as agents run.
-    source: { url: https://www.backslash.security/agentic-endpoint-security, tier: official, title: Backslash agentic endpoint security page, accessed: 2026-12-29, origin: agent, quote: "It discovers every agent, model, MCP server, Skill, hook and plugin on employee endpoints, assesses the risk of each component and combination, enforces policy, blocks unsafe actions in real time and keeps a full audit trail." }
+    note: "Inventories AI agents, models, MCP servers, skills, hooks, and plugins on employee endpoints and enforces policy and MCP allowlisting. Detects and blocks prompt injection, data exfiltration, and privilege escalation as agents run, and removes installed skills that violate policy."
+    source: { url: https://www.backslash.security/agentic-endpoint-security, tier: official, title: Backslash agentic endpoint security page, accessed: 2026-12-30, origin: agent, quote: "It discovers every agent, model, MCP server, Skill, hook and plugin on employee endpoints, assesses the risk of each component and combination, enforces policy, blocks unsafe actions in real time and keeps a full audit trail." }
   - asset: ai-generated-code
     functions: [protect]
     maturity: secondary

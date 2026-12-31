@@ -24,6 +24,8 @@ changelog:
     summary: Added to the catalog from the Leash documentation.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect, recover]
@@ -31,9 +33,9 @@ matrix_coverage:
     note: "Checks each action a connected assistant asks for in Gmail, Drive, Calendar, or read-only Contacts, then lets it run, asks the user, or stops it and tells the user why. An activity view shows what each did, and supported changes can be undone within seven days. Covers only actions routed via Leash."
     source: { url: https://lea.sh/, tier: official, title: Leash homepage, accessed: 2026-12-30, origin: agent, quote: "Before your AI pays, sends or shares something important, you get a tap on your phone. Nothing moves until you say yes." }
   - asset: ai-agent-identities
-    functions: [protect]
+    functions: [protect, respond]
     maturity: secondary
-    note: "Holds the Google account connections and gives each assistant its own revocable connection, which the user can limit to viewing, restrict by action, or revoke. The user can also pause a whole provider."
+    note: "Holds the Google account connections and gives each assistant its own connection, which the user can limit to viewing or restrict by action. The user can revoke an assistant link that has been exposed and pause a whole provider."
     source: { url: https://lea.sh/google-workspace, tier: official, title: Leash Google Workspace connections page, accessed: 2026-12-30, origin: agent, quote: "You can limit an individual AI to View only, disable particular actions, pause a provider, or revoke an AI connection." }
   - asset: runtime-ai-data
     functions: [protect, detect]

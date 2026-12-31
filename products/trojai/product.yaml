@@ -19,7 +19,7 @@ acquisition:
   post_acquisition_status: rebranded
   new_name: A10 AI Firewall and Red Teaming
   source: { url: https://www.a10networks.com/products/a10-ai-firewall/, tier: official, title: "A10 AI Firewall and Red Teaming (TrojAI) product page", accessed: 2026-12-07, origin: agent }
-last_reviewed: 2026-12-29
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the TrojAI documentation.
@@ -31,6 +31,8 @@ changelog:
     summary: Recorded A10 AI Firewall and Red Teaming, the name A10 Networks now uses for the product, and refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-29
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-model
     functions: [detect]
@@ -43,8 +45,8 @@ matrix_coverage:
     note: TrojAI Defend is a runtime AI firewall that monitors, alerts, blocks, redacts, and logs, filtering inputs and outputs to AI applications to stop prompt injection, sensitive information disclosure, and other adversarial attacks.
     source: { url: https://www.a10networks.com/products/a10-ai-firewall/, tier: official, title: "A10 AI Firewall and Red Teaming (TrojAI) product page", accessed: 2026-12-29, origin: agent, quote: "Defend blocks prompt injection, jailbreak, data leakage, and toxic content in real time, enforcing security policies across every AI agent and application in production, and streaming insights into your existing SIEM, SOAR, and ticketing platforms." }
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect]
+    functions: [protect, detect, respond]
     maturity: primary
-    note: TrojAI Defend for MCP applies MCP-specific policies that inspect, audit, and enforce security on MCP traffic in real time, blocking unregistered or rogue servers in agentic workflows.
-    source: { url: https://www.a10networks.com/products/a10-ai-firewall/, tier: official, title: "A10 AI Firewall and Red Teaming (TrojAI) product page", accessed: 2026-12-07, origin: agent, quote: "Enforce policy on agent-to-tool interactions, protect against rogue MCP servers, and contain agents with a kill switch when policies are violated." }
+    note: "TrojAI Defend for MCP applies MCP-specific policies that inspect, audit, and enforce security on MCP traffic in real time, blocking unregistered or rogue servers in agentic workflows. When an agent violates policy, an operator or an automatic rule can activate a kill switch to contain it."
+    source: { url: https://www.a10networks.com/products/a10-ai-firewall/, tier: official, title: "A10 AI Firewall and Red Teaming (TrojAI) product page", accessed: 2026-12-30, origin: agent, quote: "Enforce policy on agent-to-tool interactions, protect against rogue MCP servers, and contain agents with a kill switch when policies are violated." }
 primary_cell: { asset: runtime-ai-data, function: protect }

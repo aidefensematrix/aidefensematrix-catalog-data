@@ -16,12 +16,14 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.credo.ai/legal/soc-2-type-ii-compliance, tier: official, title: Credo AI SOC 2 Type II compliance, accessed: 2026-06-13, origin: reviewed, quote: "Credo AI has received a SOC 2 Type II report demonstrating that our product has been reviewed and has met all requirements" }
-last_reviewed: 2026-07-16
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-07
     summary: Replaced seed stub with sourced details and matrix coverage from primary and press sources.
   - date: 2026-07-16
     summary: "Corrected two matrix coverage source quotes (erratum): replaced quotes with lines that support the cited cells."
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify]
@@ -34,8 +36,8 @@ matrix_coverage:
     note: Model inventory and risk assessment against policy packs and standards.
     source: { url: https://www.credo.ai/product, tier: official, title: Compliance and Policy Engine, accessed: 2026-06-07, origin: reviewed, quote: "AI oversight has moved beyond principles into a discipline requiring centralized inventory, risk management, and continuous monitoring." }
   - asset: ai-agent-identities
-    functions: [govern]
+    functions: [identify]
     maturity: secondary
-    note: Agent registry with agent cards covering purpose, tools, data sources, and guardrails.
-    source: { url: https://www.credo.ai/product, tier: official, title: Agent Registry, accessed: 2026-07-16, origin: agent, quote: "Agent Registry with agent cards (purpose, tools, data sources, guardrails)" }
+    note: "Agent registry with agent cards that list the purpose, tools, data sources, and guardrails of each agent."
+    source: { url: https://www.credo.ai/product, tier: official, title: Agent Registry, accessed: 2026-12-30, origin: agent, quote: "Agent Registry with agent cards (purpose, tools, data sources, guardrails)" }
 primary_cell: { asset: ai-coding-orchestration-tools, function: govern }

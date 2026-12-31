@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2, ISO 27001, ISO 42001]
   source: { url: https://www.proofpoint.com/us/legal/trust/product-certifications, tier: official, title: Proofpoint Product Certifications, accessed: 2026-06-13, origin: reviewed, quote: "Proofpoint achieved ISO 42001 certification for its AIMS that supports the in-scope solutions identified in the certificate." }
-last_reviewed: 2026-12-29
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Proofpoint documentation.
@@ -25,6 +25,8 @@ changelog:
     summary: Refreshed source citations.
   - date: 2026-12-29
     summary: "Updated the product link and source links to the current vendor pages, and refreshed matrix coverage notes and quotes. Corrected matrix coverage (erratum): added AI Traffic and moved AI tool discovery there from Runtime AI Data."
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -37,8 +39,8 @@ matrix_coverage:
     note: AI MCP Security discovers MCP servers across the enterprise, including unsanctioned ones, applies authentication and integrity checks to them, supplies a registry of vetted servers, and surfaces anomalies and privilege escalations in reconstructed transactions.
     source: { url: https://www.proofpoint.com/us/products/ai-mcp-security, tier: official, title: Proofpoint AI MCP Security product page, accessed: 2026-12-29, origin: agent, quote: "Secure any MCP server with authentication, authorization, encryption, and integrity checks" }
   - asset: ai-traffic
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect]
     maturity: primary
-    note: Inventories sanctioned and unsanctioned AI services and MCP servers, routes MCP traffic through a gateway that controls tool access and blocks or redacts requests, and surfaces anomalies in reconstructed MCP transactions.
-    source: { url: https://www.proofpoint.com/us/products/ai-mcp-security, tier: official, title: Proofpoint AI MCP Security product page, accessed: 2026-12-29, origin: agent, quote: "Route all MCP traffic through a central gateway that authenticates via OAuth 2.0, controls user and agent tool access, and inspects for sensitive data and policy violations." }
+    note: "Inventories sanctioned and unsanctioned AI services and MCP servers, routes MCP traffic through a gateway that controls tool access and blocks or redacts requests, and surfaces anomalies in reconstructed MCP transactions. A deny-by-default registry records which MCP servers were vetted and admitted."
+    source: { url: https://www.proofpoint.com/us/products/ai-mcp-security, tier: official, title: Proofpoint AI MCP Security product page, accessed: 2026-12-30, origin: agent, quote: "Route all MCP traffic through a central gateway that authenticates via OAuth 2.0, controls user and agent tool access, and inspects for sensitive data and policy violations." }
 primary_cell: { asset: runtime-ai-data, function: protect }

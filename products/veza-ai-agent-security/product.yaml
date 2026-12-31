@@ -34,11 +34,13 @@ changelog:
     summary: Added an AI coding and orchestration tools coverage row for MCP server discovery.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect]
     maturity: primary
-    note: "Discovers AI agents and MCP servers, maps their data and application access and human owners, and enforces least-privilege policies. Dashboards track access drift and dormant agent identities, and alerts fire when an agent owner leaves the organization."
+    note: "Discovers AI agents and MCP servers, maps their access and human owners, and enforces least-privilege policies. Access reviews include AI agents and record each certification decision. Dashboards track access drift and dormant agents, and alerts fire when an agent owner leaves."
     source: { url: https://veza.com/product/ai-agent-security/, tier: official, title: Veza AI Agent Security, accessed: 2026-12-30, origin: agent, quote: "Instantly understand what data and applications the AI agents have access to, map human owners, and visualize audit trails to establish robust AI Security Posture Management (AISPM)." }
   - asset: ai-coding-orchestration-tools
     functions: [identify]

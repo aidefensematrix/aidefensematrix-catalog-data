@@ -14,16 +14,18 @@ deployment:
 status:
   value: active
   source: { url: https://github.com/sondera-ai/sondera-coding-agent-hooks, tier: official, title: Sondera coding agent hooks repository, accessed: 2026-10-31, origin: agent }
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Sondera documentation and GitHub repositories.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect, respond]
+    functions: [protect, detect]
     maturity: primary
-    note: Hook binaries for Claude Code, Cursor, GitHub Copilot, Gemini CLI, and other agents send each shell command, file operation, and web request to a local harness that combines YARA signature scanning with Cedar policy evaluation and returns allow, deny, or escalate, failing closed.
-    source: { url: https://github.com/sondera-ai/sondera-coding-agent-hooks, tier: official, title: Sondera coding agent hooks repository, accessed: 2026-10-31, origin: agent, quote: "Rust hook binaries and Cedar policies intercept every shell command, file operation, and web request to forbid exfiltration and destructive behaviors, and enforce information flow control." }
+    note: "Hook binaries for Claude Code, Cursor, GitHub Copilot, Gemini CLI, and other agents send shell commands, file operations, and web requests to a local harness. It combines YARA signature scanning with Cedar policy evaluation and returns allow, deny, or escalate, failing closed."
+    source: { url: https://github.com/sondera-ai/sondera-coding-agent-hooks, tier: official, title: Sondera coding agent hooks repository, accessed: 2026-12-30, origin: agent, quote: "Rust hook binaries and Cedar policies intercept every shell command, file operation, and web request to forbid exfiltration and destructive behaviors, and enforce information flow control." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

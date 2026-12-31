@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001, ISO 27701, PCI DSS]
   source: { url: https://www.immuta.com/trust, tier: official, title: Immuta Trust Center, accessed: 2026-12-15, origin: agent, quote: "AICPA SOC 2 Type 2" }
-last_reviewed: 2026-10-05
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Immuta data security documentation.
@@ -29,6 +29,8 @@ changelog:
     summary: Updated the deployment options and added compliance attestations.
   - date: 2026-12-15
     summary: Refreshed source quotes against the current vendor pages and updated the compliance attestations to match the Immuta trust center.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [identify, protect, detect]
@@ -36,8 +38,8 @@ matrix_coverage:
     note: Discovers and classifies sensitive data and applies attribute-based access policies, row filtering, and masking to the data that people and AI agents query, and monitors human and agent data activity for compliance risk.
     source: { url: https://www.immuta.com/platform/govern, tier: official, title: Immuta Govern, accessed: 2026-12-15, origin: agent, quote: "Filter out rows, or mask columns and single cells by hashing, rounding and more. Each query returns only what policy allows." }
   - asset: ai-agent-identities
-    functions: [protect]
+    functions: [protect, respond]
     maturity: secondary
-    note: Vends short-lived, attribute-based database roles to AI agents so a prompt-injected agent stays bound to its permitted data, and access can be revoked instantly.
-    source: { url: https://www.immuta.com/agentic-data-access/, tier: official, title: Immuta Agentic Data Access, accessed: 2026-06-09, origin: reviewed, quote: "Whether you add 1 agent or 100, they all automatically follow the same enterprise guardrails without a single additional database role being manually created." }
+    note: "Vends short-lived, attribute-based database roles to AI agents so a prompt-injected agent stays bound to its permitted data. A security team can use the kill switch to revoke access, and the change takes effect at once across active agent workflows."
+    source: { url: https://www.immuta.com/agentic-data-access/, tier: official, title: Immuta Agentic Data Access, accessed: 2026-12-30, origin: agent, quote: "Whether you add 1 agent or 100, they all automatically follow the same enterprise guardrails without a single additional database role being manually created." }
 primary_cell: { asset: runtime-ai-data, function: protect }
