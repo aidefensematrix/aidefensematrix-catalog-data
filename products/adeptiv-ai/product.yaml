@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://adeptiv.ai/shadow-ai/, tier: official, title: "Adeptiv AI shadow AI page", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type II Certified" }
-last_reviewed: 2026-12-29
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-29
     summary: Added to the catalog from the Adeptiv AI product and pricing pages.
@@ -25,6 +25,8 @@ changelog:
     summary: Updated matrix coverage functions and notes.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, detect]
@@ -32,9 +34,9 @@ matrix_coverage:
     note: Registers AI agents and use cases with their owners, maps each one to regulations and policy controls with audit evidence, and evaluates agents for prompt injection and behavioral drift.
     source: { url: https://adeptiv.ai/llm-agent-risks-evaluation/, tier: official, title: Adeptiv AI agent risk evaluation, accessed: 2026-12-29, origin: agent, quote: "Map agent deployments to 40+ global AI regulations. Generate audit-ready compliance reports with evidence trails linked directly to platform controls." }
   - asset: ai-traffic
-    functions: [identify, protect, detect, respond]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: "Gateway in the path of agent model and tool calls allows, escalates, or denies each one by runtime rule, detects injected instructions, and can pause a model route mid-execution. Monitoring raises alerts on anomalies. Discovery covers unsanctioned AI tools and vendor AI."
+    note: "Gateway in the path of agent model and tool calls allows, escalates, or denies each one by rule, detects injected instructions, and can pause a model route mid-execution. Monitoring alerts on anomalies. Discovery covers unsanctioned AI tools and vendor AI, and new tool requests go through approval."
     source: { url: https://adeptiv.ai/, tier: official, title: Adeptiv AI homepage, accessed: 2026-12-30, origin: agent, quote: "The gateway intercepts model and tool calls to allow, escalate or deny them through runtime rules." }
   - asset: ai-agent-identities
     functions: [identify, protect, detect, respond]

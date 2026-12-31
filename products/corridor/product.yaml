@@ -16,18 +16,20 @@ status:
 compliance_attestations:
   value: [SOC 2 Type I]
   source: { url: https://trust.corridor.dev/, tier: official, title: Corridor Trust Center, accessed: 2026-06-24, origin: reviewed, quote: "Corridor SOC 2 Type I 04.01.26.pdf" }
-last_reviewed: 2026-06-24
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-24
     summary: Added to the catalog from the Corridor documentation.
   - date: 2026-09-22
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-generated-code
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: An MCP server and agent hooks scan AI coding-tool edits in real time to block insecure code at generation (protect), automated reviews flag vulnerabilities on every pull request (detect), and a dashboard tracks AI-generated code across tools and developers (identify).
-    source: { url: https://www.corridor.dev/, tier: official, title: Corridor Secure AI Coding at the Source, accessed: 2026-09-22, origin: agent, quote: "Corridor integrates with your coding agent, local or remote, to prevent vulnerabilities before they ever make it to the pull request." }
+    note: "An MCP server and agent hooks block insecure code as AI coding tools write it. Reviews flag vulnerabilities on pull requests, and a merge policy blocks a pull request until its findings are fixed or accepted. A dashboard tracks AI-generated code by tool and developer."
+    source: { url: https://www.corridor.dev/, tier: official, title: Corridor Secure AI Coding at the Source, accessed: 2026-12-30, origin: agent, quote: "Corridor integrates with your coding agent, local or remote, to prevent vulnerabilities before they ever make it to the pull request." }
   - asset: ai-coding-orchestration-tools
     functions: [identify, detect]
     maturity: secondary

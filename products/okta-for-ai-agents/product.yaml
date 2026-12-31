@@ -16,16 +16,18 @@ status:
 compliance_attestations:
   value: [FedRAMP High, FedRAMP Moderate, DoD IL5]
   source: { url: https://www.okta.com/products/govern-ai-agent-identity/, tier: official, title: Okta for AI Agents product page, accessed: 2026-10-31, origin: agent, quote: "FedRAMP Moderate/High and DoD Impact Level 5 environments: The Okta for AI Agents - Core SKU delivers centralized agent registration in Universal Directory" }
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Okta product page, blog, and press release.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect, detect, respond]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: Discovers sanctioned and shadow agents and registers them in Universal Directory with human owners. Issues short-lived scoped credentials, enforces least-privilege policy and access reviews, monitors runtime access, and deactivates rogue agents with a kill switch.
-    source: { url: https://www.okta.com/products/govern-ai-agent-identity/, tier: official, title: Okta for AI Agents product page, accessed: 2026-10-31, origin: agent, quote: "Put identity, policy, and audit controls in the path of every tool call." }
+    note: "Discovers sanctioned and shadow agents and registers them with human owners. Issues short-lived scoped credentials under least-privilege policy, monitors runtime access, and deactivates rogue agents with a kill switch. Access certifications record reviewer decisions for each agent."
+    source: { url: https://www.okta.com/products/govern-ai-agent-identity/, tier: official, title: Okta for AI Agents product page, accessed: 2026-12-30, origin: agent, quote: "Put identity, policy, and audit controls in the path of every tool call." }
   - asset: ai-traffic
     functions: [identify, protect]
     maturity: secondary

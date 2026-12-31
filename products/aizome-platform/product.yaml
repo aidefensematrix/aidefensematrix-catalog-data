@@ -14,18 +14,20 @@ deployment:
 status:
   value: active
   source: { url: https://aws.amazon.com/marketplace/pp/prodview-q42id3ier32ee, tier: official, title: Aizome Platform on AWS Marketplace, accessed: 2026-10-31, origin: agent }
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the aizome website and its AWS Marketplace listing.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: Inventories registered and shadow agents from existing identity, endpoint, and network tools and scores each by risk. Each agent inherits the identity of the user it acts for, scoped to least privilege and checked per action, and actions that drift from the stated intent are blocked.
-    source: { url: https://www.aizome.ai/how-it-works, tier: official, title: How aizome works, accessed: 2026-10-31, origin: agent, quote: "It inherits the identity of the user it acts for, scoped down to least privilege." }
+    note: "Inventories registered and shadow agents and scores each by risk. Each agent inherits the identity of the user it acts for, scoped to least privilege and checked per action, and actions that drift from the stated intent are blocked. Teams can suspend an agent."
+    source: { url: https://www.aizome.ai/how-it-works, tier: official, title: How aizome works, accessed: 2026-12-30, origin: agent, quote: "It inherits the identity of the user it acts for, scoped down to least privilege." }
   - asset: ai-traffic
     functions: [identify, protect, detect]
     maturity: secondary
@@ -37,8 +39,8 @@ matrix_coverage:
     note: An LLM gateway inspects prompts and responses, blocks prompt injection attempts, and blocks or redacts personal and regulated data in agent inputs and outputs.
     source: { url: https://www.aizome.ai/solutions/control-governance, tier: official, title: aizome control and governance, accessed: 2026-10-31, origin: agent, quote: "Examine prompts flowing in and out of agent systems, detecting and blocking injection attempts before they redirect an agent." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify]
+    functions: [identify, respond]
     maturity: secondary
-    note: Discovery maps the AI agents, MCP servers, and skills in an environment, including ones no one registered.
-    source: { url: https://www.aizome.ai/, tier: official, title: aizome homepage, accessed: 2026-10-31, origin: agent, quote: "Every AI agent, every MCP, every skill in your environment mapped within hours - including the ones no one knew existed." }
+    note: "Discovery maps the AI agents, MCP servers, and skills in an environment, including unregistered ones. A kill switch stops the agents across cloud, enterprise application, and local environments, coding tools included, during an incident."
+    source: { url: https://www.aizome.ai/, tier: official, title: aizome homepage, accessed: 2026-12-30, origin: agent, quote: "Every AI agent, every MCP, every skill in your environment mapped within hours - including the ones no one knew existed." }
 primary_cell: { asset: ai-agent-identities, function: protect }

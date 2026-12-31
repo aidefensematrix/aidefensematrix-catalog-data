@@ -14,7 +14,7 @@ deployment:
 status:
   value: active
   source: { url: https://github.com/humanbound/humanbound, tier: official, title: Humanbound testing engine repository, accessed: 2026-08-27, origin: agent }
-last_reviewed: 2026-08-27
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-08-27
     summary: Added to the catalog from the Humanbound documentation.
@@ -22,12 +22,14 @@ changelog:
     summary: Refreshed source citations.
   - date: 2026-12-07
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [detect]
+    functions: [govern, detect]
     maturity: primary
-    note: Points at a running agent over its own HTTP endpoint and drives OWASP-aligned attack chains at the agent and its tool layer, probing tool abuse and scope violations across single-turn, multi-turn, and agentic modes, then grading each conversation with a judge model into a 0 to 100 posture score.
-    source: { url: https://www.humanbound.ai/docs/cli, tier: official, title: Humanbound CLI documentation, accessed: 2026-12-07, origin: agent, quote: "OWASP-aligned attacks (prompt injection, jailbreaks, tool abuse, data exfiltration) in single-turn, multi-turn, and agentic modes, with score-guided evolutionary red teaming." }
+    note: "Runs OWASP-aligned attack chains against a live agent over its HTTP endpoint in single-turn, multi-turn, and agentic modes, probing tool abuse and scope violations. Grades each conversation into a 0 to 100 posture score. Audit reports cover tests against the EU AI Act and other regulations."
+    source: { url: https://www.humanbound.ai/docs/cli, tier: official, title: Humanbound CLI documentation, accessed: 2026-12-30, origin: agent, quote: "OWASP-aligned attacks (prompt injection, jailbreaks, tool abuse, data exfiltration) in single-turn, multi-turn, and agentic modes, with score-guided evolutionary red teaming." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: primary

@@ -14,12 +14,14 @@ deployment:
 status:
   value: active
   source: { url: https://github.com/pipelab-org/pipelock, tier: official, title: Pipelock GitHub repository, accessed: 2026-10-31, origin: agent }
-last_reviewed: 2026-12-29
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the PipeLab website and the Pipelock repository.
   - date: 2026-12-29
     summary: Refreshed the AI Traffic coverage note and source quote against the current vendor page.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
     functions: [protect, detect, respond]
@@ -32,8 +34,8 @@ matrix_coverage:
     note: Inspects the traffic it mediates for prompt injection and data exfiltration, so injected instructions and leaking content can be caught before they leave the agent.
     source: { url: https://github.com/pipelab-org/pipelock, tier: official, title: Pipelock GitHub repository, accessed: 2026-10-31, origin: agent, quote: "Scans mediated HTTP, MCP, A2A, and WebSocket traffic for exfiltration, SSRF, and prompt injection" }
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect]
+    functions: [protect, detect, respond]
     maturity: secondary
-    note: Constrains the agent process with Landlock, seccomp, and network namespaces on Linux and sandbox-exec on macOS, and inspects wrapped MCP tools for tool poisoning and rug pulls.
-    source: { url: https://pipelab.org/, tier: official, title: PipeLab homepage, accessed: 2026-10-31, origin: agent, quote: "Stdio subprocess wrapping, tool poisoning detection, rug-pull tracking, policy engine with redirect, session binding, and chain detection." }
+    note: "Constrains the agent process with Landlock, seccomp, and network namespaces on Linux and sandbox-exec on macOS, and inspects wrapped MCP tools for tool poisoning and rug pulls. Can terminate a wrapped MCP server process after finding a secret written to disk."
+    source: { url: https://pipelab.org/, tier: official, title: PipeLab homepage, accessed: 2026-12-30, origin: agent, quote: "Stdio subprocess wrapping, tool poisoning detection, rug-pull tracking, policy engine with redirect, session binding, and chain detection." }
 primary_cell: { asset: ai-traffic, function: protect }

@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.lasso.security/blog/lasso-security-certified-with-global-soc2-type-2-compliance, tier: official, title: Lasso Security SOC 2 Type 2 compliance, accessed: 2026-06-13, origin: reviewed, quote: "we are officially SOC 2 Type 2 compliant" }
-last_reviewed: 2026-07-17
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the Lasso Security documentation.
@@ -25,6 +25,8 @@ changelog:
     summary: Added verbatim source quotes to coverage and compliance citations.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -32,13 +34,13 @@ matrix_coverage:
     note: Enforces policy inline at the proxy, API, or AI gateway, protecting AI interactions at runtime.
     source: { url: https://www.lasso.security/, tier: official, title: Lasso Security runtime enforcement, accessed: 2026-06-09, origin: reviewed, quote: "It offers robust observation and protection for sensitive data and enables fast remediation and real-time response." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify]
+    functions: [govern, identify, respond]
     maturity: secondary
-    note: Discovers and inventories AI agents and applications in an AI bill of materials, mapping their models, prompts, tools, and guardrails.
-    source: { url: https://www.lasso.security/, tier: official, title: Lasso Security discovery and AI-BOM, accessed: 2026-07-04, origin: agent, quote: "Inventories every agent and application Maps models, system prompts, tools and guardrails" }
+    note: "Inventories AI agents and applications in an AI bill of materials with their models, prompts, tools, and guardrails. Scores the risk of each agent and can block one that scores high. Maps agent activity to NIST AI RMF, the EU AI Act, and ISO 42001 and exports the evidence for auditors."
+    source: { url: https://www.lasso.security/, tier: official, title: Lasso Security discovery and AI-BOM, accessed: 2026-12-30, origin: agent, quote: "Inventories every agent and application Maps models, system prompts, tools and guardrails" }
   - asset: ai-traffic
-    functions: [protect, detect]
+    functions: [protect, detect, respond]
     maturity: secondary
-    note: "Security layer for AI gateways that inspects prompts, responses, tool calls, MCP server communications, and agent-to-agent traffic, and blocks, masks, or alerts on violations."
+    note: "Security layer for AI gateways that inspects prompts, responses, tool calls, MCP server communications, and agent-to-agent traffic, and blocks, masks, or alerts on violations. Discovers and scores MCP servers in use, and a security team can block one that scores as high risk."
     source: { url: https://www.lasso.security/use-cases/ai-gateway-security, tier: official, title: "Lasso AI gateway security", accessed: 2026-12-30, origin: agent, quote: "Block, mask, or alert on violations before they complete." }
 primary_cell: { asset: runtime-ai-data, function: protect }

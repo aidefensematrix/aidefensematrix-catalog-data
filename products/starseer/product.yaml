@@ -17,18 +17,20 @@ status:
 compliance_attestations:
   value: [SOC 2]
   source: { url: https://starseer.ai/legal, tier: official, title: Starseer legal policies, accessed: 2026-10-31, origin: agent, quote: "SOC 2 report available to paying customers under NDA." }
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Starseer website and pricing page.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-model
-    functions: [identify, detect]
+    functions: [govern, identify, detect]
     maturity: primary
-    note: Compares the weights, activations, and architecture of a model against an approved baseline and uses activation analysis and circuit tracing to surface backdoors, tampering, and fine-tune drift. Runs as a CI/CD gate that approves or quarantines each model before it serves traffic.
-    source: { url: https://starseer.ai/ai-model-vulnerability-scan, tier: official, title: Starseer Model Vulnerability Scan, accessed: 2026-10-31, origin: agent, quote: "Surfaces trigger-conditioned behavior through activation analysis and circuit tracing, including triggers absent from every test you run." }
+    note: "Compares model weights, activations, and architecture with an approved baseline and uses circuit tracing to surface backdoors, tampering, and drift. Runs as a CI/CD gate that approves or quarantines each model before it serves traffic, and records what was approved, on what evidence, and when."
+    source: { url: https://starseer.ai/ai-model-vulnerability-scan, tier: official, title: Starseer Model Vulnerability Scan, accessed: 2026-12-30, origin: agent, quote: "Surfaces trigger-conditioned behavior through activation analysis and circuit tracing, including triggers absent from every test you run." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

@@ -22,12 +22,14 @@ changelog:
     summary: Added to the catalog from the NeuralTrust documentation.
   - date: 2026-12-30
     summary: Added coverage for orchestration tools and AI agent identities, added the ISO 27001 certification, and updated the red teaming note.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [protect, detect]
+    functions: [govern, protect, detect]
     maturity: primary
-    note: TrustGate is a distributed AI gateway that fronts model providers with routing, rate limiting, threat detection, and plugin-based security controls; core gateway functionality is available under an open-source license.
-    source: { url: https://neuraltrust.ai/, tier: official, title: NeuralTrust homepage, accessed: 2026-07-05, origin: agent, quote: "Infrastructure-level security is a centralized gateway that applies one policy across all apps and models with unified visibility and compliance." }
+    note: "TrustGate is an AI gateway with routing, rate limiting, threat detection, and plugin-based security controls, and its core is open source. For a locked MCP server, the registry records which tools are approved, rejected, or awaiting review. A changed tool is unavailable until approved."
+    source: { url: https://neuraltrust.ai/, tier: official, title: NeuralTrust homepage, accessed: 2026-12-30, origin: agent, quote: "Infrastructure-level security is a centralized gateway that applies one policy across all apps and models with unified visibility and compliance." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: primary

@@ -17,23 +17,25 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, SOC 3, ISO 27001, ISO 27701, ISO 27017, TISAX, CSA STAR Level 1, Cyber Essentials]
   source: { url: https://jfrog.com/trust/certificate-program/, tier: official, title: JFrog Certificate Program, accessed: 2026-11-05, origin: agent, quote: "SOC 2 Type II Report" }
-last_reviewed: 2026-11-05
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-11-05
     summary: Added to the catalog from the JFrog AI Security product page and documentation.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [protect, identify, detect]
+    functions: [govern, protect, identify, detect]
     maturity: primary
-    note: Blocks unapproved agent skills, plugins, and MCP servers, and routes coding agents through the Agent Guard local proxy so they reach only approved MCP servers. Also inventories the skills, MCP servers, and plugins on developer machines and scans skills and plugins for malicious instructions.
-    source: { url: https://jfrog.com/ai-security/, tier: official, title: JFrog AI Security product page, accessed: 2026-11-05, origin: agent, quote: "It detects agent skills, plugins, MCP servers, and models, scans them for risk, and blocks anything you have not approved." }
+    note: "Blocks unapproved skills, plugins, and MCP servers, inventories those on developer machines, and scans skills and plugins for malicious instructions. A local proxy limits coding agents to approved MCP servers. Skill waiver records keep the justification, expiry date, and administrator decision."
+    source: { url: https://jfrog.com/ai-security/, tier: official, title: JFrog AI Security product page, accessed: 2026-12-30, origin: agent, quote: "It detects agent skills, plugins, MCP servers, and models, scans them for risk, and blocks anything you have not approved." }
   - asset: ai-model
-    functions: [identify, protect]
+    functions: [govern, identify, protect, respond]
     maturity: secondary
-    note: Shadow AI detection keeps a per-organization inventory of AI models found in JFrog repositories, by project, repository, and path. Administrators can allow or block each model, and JFrog Curation enforces a block on later downloads. Scanning models for malicious code is a JFrog Xray capability.
-    source: { url: https://docs.jfrog.com/ai-ml/docs/detect-shadow-ai, tier: official, title: JFrog Detect Shadow AI documentation, accessed: 2026-11-05, origin: agent, quote: "Block prevents the model from being downloaded or used going forward." }
+    note: "Keeps an inventory of AI models found in JFrog repositories by project, repository, and path. Administrators record which models are approved for each project. They can block a model that JFrog Xray flags as malicious everywhere it was found, and JFrog Curation then stops later downloads."
+    source: { url: https://docs.jfrog.com/ai-ml/docs/detect-shadow-ai, tier: official, title: JFrog Detect Shadow AI documentation, accessed: 2026-12-30, origin: agent, quote: "Block prevents the model from being downloaded or used going forward." }
   - asset: ai-traffic
     functions: [protect]
     maturity: secondary
