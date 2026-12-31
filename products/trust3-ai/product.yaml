@@ -21,7 +21,7 @@ renamed_from:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://trust3.ai/trust-center/, tier: official, title: "Trust3 AI Trust Center", accessed: 2026-12-30, origin: agent, quote: "offers SOC 2 Type II attestation" }
-last_reviewed: 2026-06-09
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Privacera AI Governance documentation; noted the Trust3 AI rebrand.
@@ -35,6 +35,8 @@ changelog:
     summary: Added compliance attestations.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: training-data
     functions: [identify, protect]
@@ -42,8 +44,8 @@ matrix_coverage:
     note: Scans and classifies fine-tuning and RAG data and filters vector-database and RAG queries so each user inherits the access controls of the source systems.
     source: { url: https://privacera.com/newsroom/press-releases/privacera-enhances-ai-governance-solution-with-new-access-control-and-data-filtering-functionality-for-vector-db-rag/, tier: official, title: Privacera vector DB and RAG access control, accessed: 2026-07-04, origin: agent, quote: "discovering and securing sensitive fine-tuning data, RAG, and user interactions feeding into AI-powered models to model outputs" }
   - asset: runtime-ai-data
-    functions: [protect, detect]
+    functions: [govern, protect, detect]
     maturity: secondary
-    note: "Applies real-time controls to generative AI prompts and responses, detects PII leakage and prompt injection, and alerts on unusual prompt patterns. Prompts and tool calls are logged for audit."
+    note: "Applies real-time controls to generative AI prompts and responses, detects PII leakage and prompt injection, and alerts on unusual prompt patterns. Traces of prompts, tool calls, and responses feed evidence packs for the EU AI Act, HIPAA, and NIST AI RMF."
     source: { url: https://trust3.ai/platform/agent-observability/, tier: official, title: Trust3 AI agent observability, accessed: 2026-12-30, origin: agent, quote: "Every prompt, every tool call, every A2A handoff is logged with the originating user identity attached." }
 primary_cell: { asset: training-data, function: protect }

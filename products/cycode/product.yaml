@@ -23,6 +23,8 @@ changelog:
     summary: Added to the catalog from the Cycode documentation.
   - date: 2026-12-30
     summary: Added Runtime AI Data coverage, protect and detect coverage for AI coding and orchestration tools, and compliance attestations, and updated the AI generated code source quote.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-generated-code
     functions: [protect, detect]
@@ -35,9 +37,9 @@ matrix_coverage:
     note: The AI Bill of Materials inventories machine learning models detected in repositories, whether self-hosted or referenced from model hubs, as part of a continuously updated AI and ML inventory.
     source: { url: https://cycode.com/blog/mapping-shadow-ai-sdlc-visibility/, tier: official, title: Cycode blog on mapping AI tools in the SDLC, accessed: 2026-06-10, origin: reviewed, quote: "organizes every detected AI component into a continuously updated, categorized inventory." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: secondary
-    note: Inventories AI code assistants, MCP servers, rule files, and skills across repositories, flags use of tools that are not allowed, and blocks or warns on MCP tool calls that carry secrets or break policy.
+    note: "Inventories AI code assistants, MCP servers, rule files, and skills, and records each tool as needing review, authorized, or unauthorized. Flags use of unauthorized tools, stops use of an MCP server once it is marked unauthorized, and blocks or warns on MCP calls that expose secrets or break policy."
     source: { url: https://cycode.com/adlc-security/, tier: official, title: Cycode ADLC security product page, accessed: 2026-12-30, origin: agent, quote: "Block or warn on MCP tool calls that contain secrets or violate your security policies." }
   - asset: runtime-ai-data
     functions: [protect, detect]

@@ -25,11 +25,13 @@ changelog:
     summary: Updated the official product URL after Microsoft retired the prior page path.
   - date: 2026-12-30
     summary: Updated the description for the current Data Security Posture Management release, added AI app and AI agent inventory coverage, moved oversharing assessments to the runtime AI data row, and updated compliance sources.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect]
     maturity: primary
-    note: Finds sensitive data in AI prompts and responses, assesses oversharing of organizational content that generative AI apps can surface, applies data loss policies that warn or block sharing with AI sites, and detects risky AI interactions.
+    note: "Finds sensitive data in AI prompts and responses, assesses overshared content that AI apps can surface, warns about or blocks sharing with AI sites, and detects risky interactions. Retention policies cover prompts and responses, and Compliance Manager assesses AI use against the EU AI Act."
     source: { url: https://learn.microsoft.com/en-us/purview/ai-microsoft-purview, tier: official, title: Microsoft Purview data security for AI, accessed: 2026-12-30, origin: agent, quote: "Windows computers that are onboarded to Microsoft Purview can be configured for Endpoint data loss prevention (DLP) policies that warn or block users from sharing sensitive information with third-party generative AI sites that are accessed via a browser." }
   - asset: ai-traffic
     functions: [identify]

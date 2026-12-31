@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type II]
   source: { url: https://app.vanta.com/symbioticsec.ai/trust/9i8otz182y39g3m5d9ki5, tier: official, title: Symbiotic Security trust center, accessed: 2026-10-05, origin: agent, quote: "SOC 2 Type II report" }
-last_reviewed: 2026-06-24
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-24
     summary: Added to the catalog from the Symbiotic Security documentation.
@@ -25,12 +25,14 @@ changelog:
     summary: Updated the product page citation and refreshed source quotes.
   - date: 2026-10-05
     summary: Added an AI coding and orchestration tools coverage row.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-generated-code
-    functions: [protect, detect]
+    functions: [protect, detect, respond]
     maturity: primary
-    note: Enforces security policy before AI-assisted code is written, detects and auto-fixes vulnerabilities directly in the IDE, and gates pull requests and CI/CD; a code-generation agent remediates before returning code.
-    source: { url: https://www.symbioticsec.ai/symbiotic-code, tier: official, title: Symbiotic Code product page, accessed: 2026-10-05, origin: agent, quote: "Symbiotic Code keeps AI coding in check. It enforces your security policies, fixes vulnerabilities as code is written, and blocks malicious intent." }
+    note: "Applies security policy before a coding agent writes code, then fixes vulnerabilities and re-scans each fix. Also detects flaws in the IDE and CI/CD. Its pull request review posts findings with a fix attached and blocks the merge when a finding meets the severity a team set."
+    source: { url: https://www.symbioticsec.ai/symbiotic-code, tier: official, title: Symbiotic Code product page, accessed: 2026-12-30, origin: agent, quote: "Symbiotic Code keeps AI coding in check. It enforces your security policies, fixes vulnerabilities as code is written, and blocks malicious intent." }
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: secondary

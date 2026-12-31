@@ -27,6 +27,8 @@ changelog:
     summary: Added identify coverage for MCP servers and agents, added the SOC 2 Type 2 attestation, and updated the deployment source.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -39,9 +41,9 @@ matrix_coverage:
     note: MCP Protection catalogs every MCP server and tool from live traffic and enforces policy on caller, scope, and arguments before a tool call runs.
     source: { url: https://www.impart.ai/product/mcp-protection, tier: official, title: Impart MCP Protection page, accessed: 2026-12-30, origin: agent, quote: "Impart stops malicious tool use, unauthorized access, and unsanctioned MCP servers before a single tool call executes." }
   - asset: ai-agent-identities
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: secondary
-    note: Agent Protection surfaces every agent sending requests through the enforcement layer, sanctioned or not, fingerprints each one, and runs stateful evaluation of its behavior, blocking privilege escalation and unauthorized tool use inline.
+    note: "Agent Protection finds every agent sending requests through the enforcement layer, sanctioned or not, and fingerprints it. Stateful evaluation of behavior blocks privilege escalation and unauthorized tool use inline. After an attack is observed, a generated rule blocks that actor from then on."
     source: { url: https://www.impart.ai/product/agent-protection, tier: official, title: Impart Agent Protection page, accessed: 2026-12-30, origin: agent, quote: "Discover every agent making requests through the enforcement layer, whether sanctioned or not, to establish full visibility across your attack surface." }
   - asset: ai-traffic
     functions: [identify, protect, detect]

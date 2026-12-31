@@ -17,12 +17,14 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.vijil.ai/policies/trust-center/, tier: official, title: "Vijil Trust Center", accessed: 2026-12-30, origin: agent, quote: "Vijil holds a SOC 2 Type II attestation." }
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Vijil website and documentation.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -30,10 +32,10 @@ matrix_coverage:
     note: Dome sits between users and an agent and intercepts inputs and outputs in real time, combining pattern matching, classifiers, embedding similarity, and LLM checks in configurable guardrails. The guardrail engine is open source under Apache-2.0.
     source: { url: https://docs.vijil.ai/concepts/platform/dome, tier: official, title: Vijil Dome, accessed: 2026-10-31, origin: agent, quote: "It sits between the user and the agent, intercepting both inputs and outputs as they happen." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, detect]
+    functions: [govern, identify, detect]
     maturity: secondary
-    note: Diamond tests registered agents before production with behavioral probes for prompt injection and unsafe requests, plus adaptive red-team engagements. An endpoint collector in Discover finds AI applications on macOS, Linux, and Windows machines.
-    source: { url: https://docs.vijil.ai/concepts/platform/diamond, tier: official, title: Vijil Diamond, accessed: 2026-10-31, origin: agent, quote: "In a behavioral evaluation, Diamond challenges the Agent with Probes that simulate real risks like prompt injection, unsafe requests, or edge-case failures." }
+    note: "Diamond tests registered agents before production with probes for prompt injection and unsafe requests, plus adaptive red teaming. An endpoint collector finds AI applications. A registry keeps versioned organization policies, and reports map test results to EU AI Act and ISO 42001 obligations."
+    source: { url: https://docs.vijil.ai/concepts/platform/diamond, tier: official, title: Vijil Diamond, accessed: 2026-12-30, origin: agent, quote: "In a behavioral evaluation, Diamond challenges the Agent with Probes that simulate real risks like prompt injection, unsafe requests, or edge-case failures." }
   - asset: ai-agent-identities
     functions: [identify, protect]
     maturity: secondary
