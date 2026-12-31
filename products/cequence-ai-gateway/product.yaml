@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001, PCI DSS]
   source: { url: https://trust.cequence.ai/, tier: official, title: "Cequence Security Trust Center", accessed: 2026-12-30, origin: agent, quote: "ISO 27001:2022 2026 SOC 2 Type 2 2026 PCIDSS v4.0.1" }
-last_reviewed: 2026-07-03
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-03
     summary: Added to the catalog from the Cequence AI Gateway documentation.
@@ -29,15 +29,17 @@ changelog:
     summary: Added compliance attestations.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [protect, detect]
+    functions: [govern, protect, detect, respond]
     maturity: primary
-    note: "Enforces authorization policy inline on every agent tool call for the full session. Detects prompt injection, sensitive data, and off-task agent behavior in AI traffic, and exports findings and audit logs to a SIEM."
+    note: "Enforces authorization policy on every agent tool call and detects prompt injection, sensitive data, and off-task behavior. An emergency stop cuts off a model or provider after a breach. Registries list the approved models, MCP servers, APIs, and skills. Exports findings and audit logs to a SIEM."
     source: { url: https://www.cequence.ai/products/ai-gateway/, tier: official, title: Cequence AI Gateway, accessed: 2026-12-30, origin: agent, quote: "The gateway enforces policy inline, for the full session, on every tool call." }
   - asset: ai-agent-identities
-    functions: [protect]
+    functions: [protect, respond]
     maturity: secondary
-    note: Brokers backend tokens so agents never hold them directly, and maps agent identities to permissions through standard identity providers so agents reach only authorized systems and data.
-    source: { url: https://www.cequence.ai/products/agentic-ai-security, tier: official, title: Cequence Agentic AI Security, accessed: 2026-12-15, origin: agent, quote: "Identity and Access Governance: Agentic AI Security integrates with standard Identity Providers (IdP) using OAuth 2.1 to map agent identities to specific permissions, ensuring AI agents only access authorized systems and data." }
+    note: "Brokers backend tokens so that agents never receive them directly, and maps agent identities to permissions through identity providers so agents reach only authorized systems and data. Halts or throttles an agent mid-session when its actions deviate from its job."
+    source: { url: https://www.cequence.ai/products/agentic-ai-security, tier: official, title: Cequence Agentic AI Security, accessed: 2026-12-30, origin: agent, quote: "Identity and Access Governance: Agentic AI Security integrates with standard Identity Providers (IdP) using OAuth 2.1 to map agent identities to specific permissions, ensuring AI agents only access authorized systems and data." }
 primary_cell: { asset: ai-traffic, function: protect }

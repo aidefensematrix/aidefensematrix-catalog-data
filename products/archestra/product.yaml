@@ -14,7 +14,7 @@ deployment:
 status:
   value: active
   source: { url: https://github.com/archestra-ai/archestra, tier: official, title: Archestra GitHub repository, accessed: 2026-06-24, origin: reviewed }
-last_reviewed: 2026-11-23
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-24
     summary: Added to the catalog from the Archestra documentation.
@@ -32,6 +32,8 @@ changelog:
     summary: Updated matrix coverage notes.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
@@ -44,8 +46,8 @@ matrix_coverage:
     note: "Picks the credential for each MCP tool call at call time, whether the caller’s own account, a shared bot account, or a company identity, and stores the credentials so clients never see them."
     source: { url: https://archestra.ai/docs/mcp-authentication, tier: official, title: "Archestra MCP Authentication docs", accessed: 2026-10-12, origin: agent, quote: "Sign in to Archestra once, and every tool call runs as you, in every app." }
   - asset: ai-traffic
-    functions: [protect, detect]
+    functions: [govern, protect, detect]
     maturity: secondary
-    note: "One gateway fronts self-hosted and third-party MCP servers, and an LLM proxy sits between clients and model providers and applies guardrails. Dashboards show how often agents are blocked."
+    note: "One gateway fronts self-hosted and third-party MCP servers, and an LLM proxy between clients and model providers applies guardrails. The MCP registry is the list of servers the organization has approved. Dashboards show how often agents are blocked."
     source: { url: https://archestra.ai/, tier: official, title: "Archestra homepage", accessed: 2026-12-30, origin: agent, quote: "Archestra puts self-hosted, in-house and third-party MCP servers behind a single gateway" }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

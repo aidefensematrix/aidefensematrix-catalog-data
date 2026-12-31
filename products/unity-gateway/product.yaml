@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001, ISO 27017, ISO 27018, ISO 27701, ISO 22301]
   source: { url: https://www.databricks.com/trust/compliance, tier: official, title: "Databricks compliance", accessed: 2026-12-30, origin: agent, quote: "ISO 27001 International standard for information security management systems" }
-last_reviewed: 2026-06-14
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Databricks documentation. Formerly documented as Mosaic AI Gateway; AI Guardrails are in public preview and the redesigned gateway experience is in beta.
@@ -33,12 +33,14 @@ changelog:
     summary: Refreshed source citations.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [protect, detect]
+    functions: [protect, detect, respond]
     maturity: primary
-    note: Manages and monitors access to model serving endpoints with permissions, rate limits, usage tracking through system tables, fallbacks, and traffic splitting across model backends.
-    source: { url: https://docs.databricks.com/aws/en/ai-gateway/overview-serving-endpoints, tier: official, title: Unity AI Gateway serving endpoints documentation, accessed: 2026-07-05, origin: agent, quote: "It is a centralized service that brings governance, monitoring, and production readiness to model serving endpoints." }
+    note: "Manages and monitors access to model serving endpoints with permissions, rate limits, usage tracking through system tables, fallbacks, and traffic splitting. Owners can suspend a model or provider service during an incident, which rejects new requests until it is resumed."
+    source: { url: https://docs.databricks.com/aws/en/ai-gateway/overview-serving-endpoints, tier: official, title: Unity AI Gateway serving endpoints documentation, accessed: 2026-12-30, origin: agent, quote: "It is a centralized service that brings governance, monitoring, and production readiness to model serving endpoints." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

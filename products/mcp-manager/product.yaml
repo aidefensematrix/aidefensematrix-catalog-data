@@ -32,6 +32,8 @@ changelog:
     summary: Updated matrix coverage notes.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
@@ -39,18 +41,18 @@ matrix_coverage:
     note: "An internal registry lists the MCP servers an organization has added. The gateway enforces which servers and tools each caller may use, runs configurable rules on every request, and blocks changed tool definitions until an admin approves them. An Alerts page shows policy violations."
     source: { url: https://mcpmanager.ai/solutions/deployment/, tier: official, title: MCP Manager registry and server deployment page, accessed: 2026-12-30, origin: agent, quote: "If a server updates its tool definitions after that, the gateway flags the change and blocks the updated tools until you review and re-approve them." }
   - asset: ai-agent-identities
-    functions: [protect]
+    functions: [protect, respond]
     maturity: secondary
-    note: The gateway authenticates the caller and forwards each request to the upstream server under a brokered identity, replacing long-lived tokens pasted into local config files; teams and roles decide which gateways a user can reach.
-    source: { url: https://docs.mcpmanager.ai/, tier: official, title: MCP Manager documentation introduction, accessed: 2026-07-15, origin: agent, quote: "decides which servers and tools they may reach" }
+    note: "The gateway authenticates the caller and connects to each server under a brokered identity instead of long-lived tokens in local config files. Teams and roles decide which gateways a user can reach. Admins can disable an identity during an incident, which stops every call that uses its credential."
+    source: { url: https://docs.mcpmanager.ai/, tier: official, title: MCP Manager documentation introduction, accessed: 2026-12-30, origin: agent, quote: "decides which servers and tools they may reach" }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary
     note: Responses returned from MCP servers are inspected and redacted inline before reaching the calling AI application, covering sensitive values such as PII carried in a tool result.
     source: { url: https://docs.mcpmanager.ai/, tier: official, title: MCP Manager documentation introduction, accessed: 2026-07-15, origin: agent, quote: "inspects and redacts the response" }
   - asset: ai-traffic
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: "Gateway between AI clients and MCP servers, with a registry of the servers behind it. It applies access rules to each call, detects sensitive data in MCP traffic, and flags and blocks changed tool definitions."
+    note: "Gateway between AI clients and MCP servers with a registry of approved servers. It applies access rules to each call, detects sensitive data, and flags changed tools and blocks them until an admin approves them again. During an incident, admins can disable a server, an app, or a gateway."
     source: { url: https://mcpmanager.ai/solutions/deployment/, tier: official, title: "MCP Manager registry and server deployment page", accessed: 2026-12-30, origin: agent, quote: "If a server updates its tool definitions after that, the gateway flags the change and blocks the updated tools until you review and re-approve them." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

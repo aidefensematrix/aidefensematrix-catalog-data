@@ -20,11 +20,13 @@ changelog:
     summary: Added to the catalog from the Xenovia Labs documentation.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect]
     maturity: primary
-    note: "Evaluates tool calls from custom agents and from Claude Code, Codex, and Cursor before they run, using rules written in Rego. A GitHub scan finds agents, model calls, and MCP servers in repositories, and allow-lists limit hosted tools and remote MCP servers."
+    note: "Checks tool calls from custom agents, Claude Code, Codex, and Cursor against Rego rules and blocks those that break policy. Allow-lists limit hosted tools and MCP servers. A GitHub scan finds agents and model calls in repositories. A compliance page assesses agents against the EU AI Act."
     source: { url: https://docs.xenovia.io/introduction, tier: official, title: Xenovia documentation, accessed: 2026-12-30, origin: agent, quote: "Each prompt, model reply and tool call goes through your policies and Neon, and every decision is recorded in a session you can read." }
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -32,8 +34,8 @@ matrix_coverage:
     note: "A scoring model named Neon examines requests, tool results, and replies for prompt injection and data leaks. Each check records findings in Monitor mode and can block or redact the call in Enforce mode."
     source: { url: https://docs.xenovia.io/control/neon, tier: official, title: Xenovia Neon documentation, accessed: 2026-12-30, origin: agent, quote: "Neon checks every stage of a call for prompt injection, data leaks, tool calls that go further than asked" }
   - asset: ai-traffic
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: secondary
-    note: "Reads identity provider and device management data to list the AI apps employees sign in to or install, marks the ungoverned ones, and, where the integration allows, can turn off sign-in to an app or uninstall it. Alert rules notify a team when a policy or guardrail blocks a call or traffic changes."
+    note: "Reads identity provider and device management data to list AI apps in use and mark ungoverned ones. Admins record an approve or block decision on each app and, where the integration allows, turn off sign-in or uninstall it. Alert rules notify a team when a policy blocks a call or traffic changes."
     source: { url: https://docs.xenovia.io/discovery/integrations, tier: official, title: Xenovia discovery integrations documentation, accessed: 2026-12-30, origin: agent, quote: "See the AI apps your people sign in to and install, from your identity provider and device management." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

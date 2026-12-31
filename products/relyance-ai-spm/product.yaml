@@ -17,23 +17,25 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001]
   source: { url: https://trust.relyance.ai/, tier: official, title: Relyance AI trust center, accessed: 2026-06-25, origin: reviewed, quote: "SOC 2 Type 2 Report" }
-last_reviewed: 2026-06-25
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-25
     summary: Added to the catalog from the Relyance AI documentation.
   - date: 2026-10-12
     summary: Refreshed source citations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-model
-    functions: [identify]
+    functions: [govern, identify]
     maturity: primary
-    note: "Discovers models called from code and cloud-hosted models, listing each with its provider and processing region in a unified AI inventory."
-    source: { url: https://www.relyance.ai/use-cases/ai-governance, tier: official, title: "AI Governance and Data Posture Management", accessed: 2026-10-12, origin: agent, quote: "Each model is listed with its provider and where it processes data." }
+    note: "Discovers models called from code and cloud-hosted models, listing each with its provider and processing region in a unified AI inventory. Governance staff sign off on each use before a model is registered, and a compliance package exports the assessment and evidence for a use case."
+    source: { url: https://www.relyance.ai/use-cases/ai-governance, tier: official, title: "AI Governance and Data Posture Management", accessed: 2026-12-30, origin: agent, quote: "Each model is listed with its provider and where it processes data." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify]
+    functions: [govern, identify]
     maturity: secondary
-    note: "Inventories AI agents, RAG pipelines, and MCP servers from code and traffic, with the tools each exposes and the data each one touches."
-    source: { url: https://www.relyance.ai/use-cases/ai-governance, tier: official, title: "AI Governance and Data Posture Management", accessed: 2026-10-12, origin: agent, quote: "Agents, models, RAG pipelines, and MCP servers inventoried by source and traffic, with the customer data each one touches." }
+    note: "Inventories AI agents, RAG pipelines, and MCP servers from code and traffic, with the tools each exposes and the data each one touches. Governance staff review and register each agent and MCP server, and the use case record keeps the risk assessment, approvals, and later changes."
+    source: { url: https://www.relyance.ai/use-cases/ai-governance, tier: official, title: "AI Governance and Data Posture Management", accessed: 2026-12-30, origin: agent, quote: "Agents, models, RAG pipelines, and MCP servers inventoried by source and traffic, with the customer data each one touches." }
   - asset: runtime-ai-data
     functions: [detect]
     maturity: secondary

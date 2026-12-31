@@ -22,12 +22,14 @@ changelog:
     summary: Added to the catalog from the Tenet Security product documentation.
   - date: 2026-12-30
     summary: Added a hosted deployment option, a compliance attestation, and runtime AI data coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect, identify]
+    functions: [protect, detect, identify, respond]
     maturity: primary
-    note: Agent-side simulation across OS, network and API, and LLM-reasoning layers runs inside the agent runtime, projecting where each action leads and preventing dangerous actions before execution. Also maps every AI agent, MCP, and tool integration in the environment via lightweight traffic metadata.
-    source: { url: https://tenetsecurity.ai/product, tier: official, title: Tenet Security Platform, accessed: 2026-07-16, origin: agent, quote: "If it leads somewhere dangerous, Tenet prevents it before it ever executes." }
+    note: "Simulates inside the agent runtime where each action leads across OS, network, API, and reasoning layers and prevents dangerous actions before they run. Maps every AI agent, MCP, and tool integration from traffic metadata, and terminates a malicious agent session once an attack is detected."
+    source: { url: https://tenetsecurity.ai/product, tier: official, title: Tenet Security Platform, accessed: 2026-12-30, origin: agent, quote: "If it leads somewhere dangerous, Tenet prevents it before it ever executes." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

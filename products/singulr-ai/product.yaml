@@ -17,12 +17,14 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO/IEC 27001]
   source: { url: https://www.singulr.ai/blog/new-security-certifications, tier: official, title: Singulr AI security certifications, accessed: 2026-07-03, origin: reviewed, quote: "Singulr AI is officially ISO/IEC 27001:2022 certified." }
-last_reviewed: 2026-07-03
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-03
     summary: Added to the catalog from the Singulr AI Agent Pulse documentation.
   - date: 2026-09-22
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect]
@@ -35,8 +37,8 @@ matrix_coverage:
     note: Runtime control enforces against unapproved AI services, redacts sensitive data before exposure, and controls prompt injection at the browser and endpoint.
     source: { url: https://singulr.ai/, tier: official, title: Singulr Runtime Control, accessed: 2026-07-03, origin: reviewed, quote: "Enforce against unapproved AI services, redact PII and PHI before exposure, control prompt injection, and bound agent permissions at the browser, the endpoint, and across agentic execution paths." }
   - asset: ai-coding-orchestration-tools
-    functions: [detect]
+    functions: [govern, detect]
     maturity: secondary
-    note: Surfaces control-drift metrics and scans MCP servers for vulnerabilities across the agent topology.
-    source: { url: https://singulr.ai/, tier: official, title: Singulr platform, accessed: 2026-07-03, origin: reviewed, quote: "agent discovery, topology mapping, control-drift metrics, and MCP server vulnerability scanning" }
+    note: "Scans MCP servers for vulnerabilities and shows where controls have drifted across agents and their tools. Security, IT, privacy, and compliance teams vet AI tools, MCP servers, and agents through approval workflows, and the platform keeps a record of each approval."
+    source: { url: https://singulr.ai/, tier: official, title: Singulr platform, accessed: 2026-12-30, origin: agent, quote: "agent discovery, topology mapping, control-drift metrics, and MCP server vulnerability scanning" }
 primary_cell: { asset: ai-agent-identities, function: identify }
