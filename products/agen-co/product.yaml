@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001, ISO 27017, ISO 27018, ISO 27701]
   source: { url: https://frontegg.com/trust-center, tier: official, title: Frontegg Trust Center, accessed: 2026-06-13, origin: reviewed, quote: "Frontegg complies with world-class compliance and security standards, including SOC 2 Type II and ISO 27001." }
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Frontegg documentation. Frontegg.ai is in public beta and free to all users per the vendor product page.
@@ -31,6 +31,8 @@ changelog:
     summary: "Renamed from Frontegg.ai to Agen.co, the current product name; the earlier names are kept as aliases."
   - date: 2026-10-05
     summary: Updated the deployment options and the vendor and status source citations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect]
@@ -38,8 +40,8 @@ matrix_coverage:
     note: Provides the identity layer for agent products, with multi-tenant user onboarding, least-privilege authorization, and managed third-party OAuth tokens with token rotation, so agents act with scoped refreshable credentials.
     source: { url: https://agen.co/identity, tier: official, title: Agen.co identity foundation page, accessed: 2026-09-22, origin: agent, quote: "Each agent gets a first-class machine identity: client ID, rotating secrets, short-lived tokens. No standing credentials to steal." }
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect]
+    functions: [govern, protect, detect, respond]
     maturity: secondary
-    note: The AgentLink companion product creates a hosted MCP server that translates SaaS APIs into MCP tools, enforces agent-specific guardrails on every action, and keeps audit trails plus analytics of agent tool usage and anomalies.
-    source: { url: https://agen.co/identity, tier: official, title: Agen.co identity foundation page, accessed: 2026-09-22, origin: agent, quote: "Your APIs become governed MCP tools with policy, identity, and audit built in." }
+    note: "The AgentLink companion hosts MCP servers that turn SaaS APIs into tools, applies guardrails to each action, and reports tool usage and anomalies. AgenShield scans the skills, plugins, and MCP servers agents load, records an approve or deny decision for each, and blocks denied ones on all devices."
+    source: { url: https://agen.co/identity, tier: official, title: Agen.co identity foundation page, accessed: 2026-12-30, origin: agent, quote: "Your APIs become governed MCP tools with policy, identity, and audit built in." }
 primary_cell: { asset: ai-agent-identities, function: protect }

@@ -25,6 +25,8 @@ changelog:
     summary: Added Identify, Protect, and Detect to the agent tooling row, and added training data lineage and AI workload platform coverage.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect, detect]
@@ -42,9 +44,9 @@ matrix_coverage:
     note: Lineage Explorer maintains and audits an inventory of AI agents, models, and data with verifiable provenance.
     source: { url: https://www.eqtylab.io/ai-integrity-suite, tier: official, title: EQTY Lab AI Integrity Suite, accessed: 2026-07-03, origin: reviewed, quote: "Maintain and audit your AI agents, models, and data in a simple interface." }
   - asset: training-data
-    functions: [identify]
+    functions: [govern, identify]
     maturity: secondary
-    note: Lineage Explorer records the datasets behind an AI system, including where the data came from and how it was transformed, in a tamper-evident lineage graph.
+    note: "Lineage Explorer records the datasets behind an AI system, including where the data came from and how it was transformed, in a tamper-evident lineage graph. Teams can share this provenance record as proof for audits and package it as a bill of materials."
     source: { url: https://www.eqtylab.io/lineage-explorer, tier: official, title: EQTY Lab Lineage Explorer, accessed: 2026-12-30, origin: agent, quote: "the data sources that trained it, the transformations they underwent" }
   - asset: ai-workload-platforms
     functions: [protect]

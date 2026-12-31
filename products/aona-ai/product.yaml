@@ -23,6 +23,8 @@ changelog:
     summary: Added to the catalog from the Aona AI documentation.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -30,9 +32,9 @@ matrix_coverage:
     note: "Checks prompts and file uploads on supported AI tools against configured data policies, then coaches, warns, redacts, or blocks before submission. Vendor pages limit active enforcement to ChatGPT, Claude, Gemini, Copilot, and Bing."
     source: { url: https://aona.ai/agents/capabilities/, tier: official, title: Aona AI capabilities page, accessed: 2026-12-30, origin: agent, quote: "Active policy enforcement (block, allow, redact) covers the top-tier assistants" }
   - asset: ai-traffic
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: "Discovers the AI tools employees use on devices with the browser plugin or desktop app installed, and lets administrators approve, restrict, or block tools by role and team. Alerts the security team to unapproved AI tools and to sensitive data submitted to external AI services."
+    note: "Finds AI tools in use on devices with the browser plugin or desktop app, and alerts the security team to unapproved tools and to sensitive data sent to external AI services. After review, administrators can approve, restrict, or block a specific tool by role and team."
     source: { url: https://aona.ai/agents/capabilities/, tier: official, title: Aona AI capabilities page, accessed: 2026-12-30, origin: agent, quote: "Administrators approve, restrict, or block AI tools by role, team, and data sensitivity." }
   - asset: ai-coding-orchestration-tools
     functions: [identify]

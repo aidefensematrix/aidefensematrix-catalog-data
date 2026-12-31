@@ -16,7 +16,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001, HIPAA, GDPR, CCPA]
   source: { url: https://trust.harmonic.security/, tier: official, title: Harmonic Security Trust Center, accessed: 2026-12-15, origin: agent, quote: "ISO 27001:2022" }
-last_reviewed: 2026-10-03
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Harmonic Security documentation.
@@ -26,6 +26,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-15
     summary: Updated the compliance attestations and quote to match the current trust center.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [identify, protect, detect]
@@ -38,8 +40,8 @@ matrix_coverage:
     note: Harmonic Command provides visibility into AI agents acting through MCP servers and applies inline interventions that coach the user or agent when sensitive data is about to leave the business, and lets security teams set what each agent may read, write, or act on across MCP servers.
     source: { url: https://www.harmonic.security/products/command, tier: official, title: Harmonic Command product page, accessed: 2026-10-03, origin: agent, quote: "Security teams can also set granular permissions on what agents are allowed to do across connected MCP servers, deciding which systems they can read, write to, and act on." }
   - asset: ai-traffic
-    functions: [identify]
+    functions: [govern, identify]
     maturity: primary
-    note: Builds an inventory of the AI tools employees use across the organization from the browser extension and desktop client.
-    source: { url: https://www.harmonic.security/solutions/shadow-ai-detection, tier: official, title: Harmonic Shadow AI Detection and Monitoring, accessed: 2026-10-26, origin: agent, quote: "Continuously discover and categorise every AI tool in use." }
+    note: "Builds an inventory of the AI tools employees use, based on activity seen by its browser extension and desktop client. The inventory serves as an AI register that records which tools are approved and how policy was applied, with reports for auditors and regulators."
+    source: { url: https://www.harmonic.security/solutions/shadow-ai-detection, tier: official, title: Harmonic Shadow AI Detection and Monitoring, accessed: 2026-12-30, origin: agent, quote: "Continuously discover and categorise every AI tool in use." }
 primary_cell: { asset: runtime-ai-data, function: protect }

@@ -23,11 +23,13 @@ changelog:
     summary: Added to the catalog from the Push Security documentation.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: "Discovers AI apps from browser logins, including personal accounts and unmanaged devices, records login methods and usage patterns, and can show a banner on or block unapproved apps by category and user group."
+    note: "Discovers AI apps from browser logins, including personal accounts and unmanaged devices, and records login methods and usage. Admins set an approval status for each app after a risk review, find unapproved apps still in use, and block them or show a banner by app category and user group."
     source: { url: https://pushsecurity.com/solution/achieve-security-outcomes/secure-ai, tier: official, title: Push Security AI security page, accessed: 2026-12-30, origin: agent, quote: "Push identifies every AI-native and AI-enhanced application accessed across the workforce" }
   - asset: runtime-ai-data
     functions: [detect, protect]
@@ -35,13 +37,13 @@ matrix_coverage:
     note: "Matches pasted and typed content against rules for secrets and personal data, and can block file uploads to AI tools by app, user group, and file type. AI prompts and responses can be logged to a SIEM."
     source: { url: https://pushsecurity.com/solution/achieve-security-outcomes/secure-ai, tier: official, title: Push Security AI security page, accessed: 2026-12-30, origin: agent, quote: "Detect and stop sensitive data being submitted to AI apps" }
   - asset: ai-agent-identities
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: secondary
-    note: "Records the OAuth consent grants that give AI apps access to corporate data, with scopes and approver, and lets administrators warn on, block, or revoke them."
+    note: "Records the OAuth consent grants that give AI apps access to corporate data, with scopes and approver. Administrators can warn on or block a grant, and can delete the grants of a problematic app for all users."
     source: { url: https://pushsecurity.com/solution/achieve-security-outcomes/secure-ai, tier: official, title: Push Security AI security page, accessed: 2026-12-30, origin: agent, quote: "Security teams can monitor, warn on, or block OAuth consent grants for AI tools" }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: adjacent
-    note: "Inventories AI browser extensions with their permissions, alerts security teams when new AI extensions are installed, spots agentic browsers, and can block connection requests to unapproved MCP servers through a custom detection."
+    note: "Inventories AI browser extensions with their permissions, alerts security teams to new ones, and can disable extensions that are malicious or unauthorized. Spots agentic browsers and can block connection requests to unapproved MCP servers through a custom detection."
     source: { url: https://pushsecurity.com/blog/shadow-ai-how-to-discover-govern-and-secure-ai-apps, tier: official, title: Push Security guide to governing AI apps, accessed: 2026-12-30, origin: agent, quote: "Push can block unapproved MCP connection requests in real time." }
 primary_cell: { asset: ai-traffic, function: identify }

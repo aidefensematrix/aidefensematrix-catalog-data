@@ -24,7 +24,7 @@ acquisition:
 compliance_attestations:
   value: [SOC 2, ISO 27001, HIPAA, GDPR]
   source: { url: https://portkey.ai/docs/product/enterprise-offering/security-portkey, tier: official, title: Portkey Security, accessed: 2026-06-13, origin: reviewed, quote: "Our platform is compliant with leading security standards, including SOC2, ISO27001, GDPR, and HIPAA" }
-last_reviewed: 2026-12-29
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Enriched from Portkey product documentation.
@@ -36,11 +36,13 @@ changelog:
     summary: Updated source links after the vendor retired its feature pages, and refreshed a matrix coverage source quote.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect]
     maturity: primary
-    note: "Routes traffic to many LLM providers with input and output guardrails that detect sensitive data and prompt injection, and shows the guardrail verdict for each request."
+    note: "Routes traffic to many LLM providers and restricts which models teams can call. Guardrails detect sensitive data and prompt injection in inputs and outputs, with a verdict shown for each request. An MCP registry lists the servers that admins approved."
     source: { url: https://www.paloaltonetworks.com/ai-security/ai-gateway, tier: official, title: Prisma AIRS AI Gateway, accessed: 2026-12-30, origin: agent, quote: "It gives you complete visibility into all AI activity, governs who and what can access your models, data, and tools, and enforces identity-first security controls on every coding agent, enterprise agent, and copilot, with inline policy enforcement and full auditability built in." }
   - asset: runtime-ai-data
     functions: [protect, detect]
