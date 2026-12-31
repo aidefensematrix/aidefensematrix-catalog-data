@@ -28,11 +28,13 @@ changelog:
     summary: Updated matrix coverage functions and notes.
   - date: 2026-12-30
     summary: Added AI model coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [govern, identify, protect, detect, respond]
+    functions: [govern, identify, protect, detect, respond, recover]
     maturity: primary
-    note: "Finds the agents, local models, MCP servers, and skills on a machine. Scans skills and MCP servers before agents load them. Blocks risky tool calls with an audit trail. Quarantines or disables unsafe skills and plugins. A registry records which skills and MCP servers were approved or rejected."
+    note: "Finds agents, local models, MCP servers, and skills on a machine. Scans skills and MCP servers before agents load them. Blocks and logs risky tool calls. Disables or quarantines unsafe skills and plugins. A registry records approvals and rejections. Reverts unexpected edits to agent settings."
     source: { url: https://cisco-ai-defense.github.io/defenseclaw/, tier: official, title: DefenseClaw documentation site, accessed: 2026-12-30, origin: agent, quote: "Scan skills and MCP servers, block risky tool calls and keep an audit trail for Claude Code, Codex, Copilot, Cursor" }
   - asset: ai-model
     functions: [identify]

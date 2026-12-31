@@ -38,11 +38,13 @@ changelog:
     summary: Added AI traffic coverage.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect]
+    functions: [protect, detect, recover]
     maturity: primary
-    note: "MCP gateway routes agent tool calls to MCP servers through one endpoint with per-agent access control, tool groups, hardened tool variants, and OAuth and API key auth. A usage dashboard lets security and IT teams monitor which agents and users call which tools and how often calls fail."
+    note: "MCP gateway routes agent tool calls to MCP servers through one endpoint with per-agent access control, tool groups, hardened tool variants, and OAuth and API key auth. A usage dashboard shows who calls which tools and how often calls fail. Saved setups can restore a known-good configuration."
     source: { url: https://help.boomi.com/docs/Atomsphere/AIGateway/MCPGateway/mcpx_overview, tier: official, title: MCP Gateway Boomi Documentation, accessed: 2026-12-30, origin: agent, quote: "MCP Gateway provides a single point of control with full visibility into all traffic and enforceable policies on how tools are accessed, configured, and used." }
   - asset: ai-agent-identities
     functions: [identify, protect]

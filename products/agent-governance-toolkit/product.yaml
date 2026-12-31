@@ -26,6 +26,8 @@ changelog:
     summary: Added AI traffic coverage.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, protect, detect, respond]
@@ -33,9 +35,9 @@ matrix_coverage:
     note: "The policy engine checks each agent tool call against YAML, OPA, or Cedar rules and denies on failure. The MCP gateway detects tool poisoning, drift, and hidden instructions. A kill switch terminates a misbehaving agent. Compliance reports score agents against EU AI Act and SOC 2 controls."
     source: { url: https://github.com/microsoft/agent-governance-toolkit, tier: official, title: Agent Governance Toolkit repository, accessed: 2026-12-30, origin: agent, quote: "On every call, safe_tool evaluates the YAML policy, logs the decision to an audit trail, and raises GovernanceDenied when the policy blocks the action." }
   - asset: ai-agent-identities
-    functions: [identify, respond]
+    functions: [identify, respond, recover]
     maturity: secondary
-    note: "The AgentMesh identity layer issues agent credentials with trust scoring and delegation chains. An operator can revoke an agent identity or end all of its sessions at once. Shadow AI Discovery locates unregistered agents across processes, configs, and repositories."
+    note: "The AgentMesh identity layer issues agent credentials with trust scoring and delegation chains. An operator can revoke an agent identity or end all of its sessions. Shadow AI Discovery locates unregistered agents. When a multi-step task fails, an orchestrator undoes the steps the agent completed."
     source: { url: https://github.com/microsoft/agent-governance-toolkit, tier: official, title: Agent Governance Toolkit repository, accessed: 2026-12-30, origin: agent, quote: "Shadow AI Discovery Find unregistered agents across processes, configs, and repos" }
   - asset: runtime-ai-data
     functions: [detect]

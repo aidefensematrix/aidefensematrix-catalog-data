@@ -23,9 +23,11 @@ changelog:
     summary: Added to the catalog from the Apiiro Guardian Agent documentation.
   - date: 2026-12-30
     summary: Added compliance attestations and coverage for AI tool and model inventory, removed the identify function from AI-generated code, and replaced its source.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions.
 matrix_coverage:
   - asset: ai-generated-code
-    functions: [protect, detect]
+    functions: [protect, detect, recover]
     maturity: primary
     note: Adds security and compliance context from the application architecture to the prompts that developers give AI coding agents, so that the generated code avoids known weaknesses. Automates threat modeling, and finds and fixes flaws that still reach new or existing code.
     source: { url: https://aws.amazon.com/marketplace/pp/prodview-g7uwpqwze7cow, tier: official, title: Apiiro Guardian Agent on AWS Marketplace, accessed: 2026-12-30, origin: agent, quote: "It governs AI coding agents in real time, preventing vulnerable and non-compliant code from ever being generated, and automatically remediating the risks that slip through." }
