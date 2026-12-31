@@ -44,7 +44,7 @@ A product is placed on the cells where it provides a defensive capability, by as
 - **Govern**: sets or evidences policy, standards, selection criteria, provenance, or an inventory or registry of record. For example a policy engine, a compliance-mapping report, an approved-service registry, model selection or provider evaluation, dataset provenance or licensing, or an acceptable-use or AI-coding standard.
 - **Identify**: discovers and inventories assets and their risks, such as a list of AI models, agents, or shadow AI.
 - **Protect**: enforces a safeguard at runtime, such as access control, OAuth and credential brokering, guardrails, or input and output filtering.
-- **Detect**: monitors for and surfaces anomalies, attacks, or failures, such as prompt-injection detection, model drift, or behavior monitoring.
+- **Detect**: monitors for and surfaces anomalies, attacks, or failures, such as prompt-injection detection, model drift, or behavior monitoring. An activity log alone does not qualify. The product must help someone notice a problem, for example through alerts, flagged activity, or a monitoring view.
 - **Respond**: acts on an incident, such as blocking, session termination, quarantine, or credential revocation.
 - **Recover**: restores normal operation, such as rollback, re-provisioning, or restore from a known-good copy.
 
