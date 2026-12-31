@@ -14,7 +14,7 @@ deployment:
 status:
   value: active
   source: { url: https://github.com/kitops-ml/kitops, tier: official, title: KitOps GitHub repository, accessed: 2026-06-24, origin: reviewed }
-last_reviewed: 2026-07-17
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-24
     summary: Added to the catalog from the Jozu documentation.
@@ -28,15 +28,17 @@ changelog:
     summary: Refreshed source citations and a coverage note.
   - date: 2026-12-15
     summary: Refreshed a coverage quote and note against the current vendor page.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-model
-    functions: [identify, protect]
+    functions: [govern, identify, protect, respond]
     maturity: primary
-    note: Jozu Hub inventories models as OCI ModelKits and secures the model supply chain by scanning, signing, and tamper-evident packaging.
-    source: { url: https://jozu.com/security/, tier: official, title: "AI Supply Chain Security and Governance, Jozu", accessed: 2026-09-22, origin: agent, quote: "Models with critical CVEs, license conflicts, or missing signatures cannot deploy, eliminating the visibility and security gaps that cause production incidents." }
+    note: "Jozu Hub stores models as signed, tamper-evident OCI ModelKits, scans them, and lets teams roll back to an exact earlier version. Developers pull models from a catalog of approved AI, and attestations and an audit log give reviewers evidence for ISO 42001 and other standards."
+    source: { url: https://jozu.com/security/, tier: official, title: "AI Supply Chain Security and Governance, Jozu", accessed: 2026-12-30, origin: agent, quote: "Models with critical CVEs, license conflicts, or missing signatures cannot deploy, eliminating the visibility and security gaps that cause production incidents." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect]
     maturity: secondary
-    note: Delivers agents and MCP servers from Jozu Hub scanned and signed, keeps unapproved artifacts from starting, and runs coding and production agents in isolated microVMs where each tool call and network request is checked against policy and logged.
-    source: { url: https://www.jozu.com/agent-guard/, tier: official, title: Jozu Agent Guard page, accessed: 2026-12-15, origin: agent, quote: "Wrap personal agents like Claude Code, Cursor, and Codex inside an isolated microVM that sees only the workspace, files, MCPs, and agents you share. Every tool call is checked against your policy and the blast radius is limited to what is inside of the microVM." }
+    note: "Developers pull agents, MCP servers, and skills from a catalog of approved AI, each scanned and signed. Unapproved artifacts cannot start. Coding and production agents run in isolated microVMs where each tool call and network request is checked against policy and logged."
+    source: { url: https://www.jozu.com/agent-guard/, tier: official, title: Jozu Agent Guard page, accessed: 2026-12-30, origin: agent, quote: "Wrap personal agents like Claude Code, Cursor, and Codex inside an isolated microVM that sees only the workspace, files, MCPs, and agents you share. Every tool call is checked against your policy and the blast radius is limited to what is inside of the microVM." }
 primary_cell: { asset: ai-model, function: protect }

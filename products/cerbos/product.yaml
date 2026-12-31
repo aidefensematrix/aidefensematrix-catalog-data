@@ -23,12 +23,14 @@ changelog:
     summary: Added to the catalog from the Cerbos documentation.
   - date: 2026-12-30
     summary: Added a compliance attestation and coverage for MCP tool access and RAG data access.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [protect]
+    functions: [protect, respond]
     maturity: primary
-    note: Enforces fine-grained, contextual authorization for AI agents and MCP servers, defining what each agent can access before it goes live and revoking that access through policy at runtime.
-    source: { url: https://www.cerbos.dev/, tier: official, title: Cerbos, accessed: 2026-06-14, origin: reviewed, quote: "Define AI agent and MCP boundaries before they go live. Revoke access in seconds through policy." }
+    note: "Enforces fine-grained, contextual authorization for AI agents and MCP servers, defining what each agent can access before it goes live. If an agent exceeds its scope, a policy change acts as a kill switch and revokes its access in real time."
+    source: { url: https://www.cerbos.dev/, tier: official, title: Cerbos, accessed: 2026-12-30, origin: agent, quote: "Define AI agent and MCP boundaries before they go live. Revoke access in seconds through policy." }
   - asset: ai-coding-orchestration-tools
     functions: [protect]
     maturity: secondary

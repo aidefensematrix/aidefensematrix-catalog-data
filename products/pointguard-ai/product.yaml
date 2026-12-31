@@ -14,7 +14,7 @@ deployment:
 status:
   value: active
   source: { url: https://pointguardai.com/, tier: official, title: PointGuard AI Application Security and Governance, accessed: 2026-06-13, origin: reviewed }
-last_reviewed: 2026-06-13
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-13
     summary: Added to the catalog from the PointGuard AI documentation; the product was formerly named AppSOC.
@@ -24,12 +24,14 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: Discovers AI agents and MCP, enforces runtime guardrails via the Agent Control Plane and MCP Security Gateway, and applies centralized policy enforcement across the AI stack.
-    source: { url: https://pointguardai.com/, tier: official, title: PointGuard AI Application Security and Governance, accessed: 2026-12-19, origin: agent, quote: "PointGuard AI Agent Mission Control checks proposed actions against policy before execution and monitors agents for drift, repetitive loops, and other anomalous behavior." }
+    note: "Discovers AI agents and MCP servers, enforces central policy at runtime, and detects agent drift and runaway loops. Operators can pause or isolate a misbehaving agent, or terminate one agent or a group. Exports evidence mapped to ISO 42001 and the EU AI Act and records approvals and exceptions."
+    source: { url: https://pointguardai.com/, tier: official, title: PointGuard AI Application Security and Governance, accessed: 2026-12-30, origin: agent, quote: "PointGuard AI Agent Mission Control checks proposed actions against policy before execution and monitors agents for drift, repetitive loops, and other anomalous behavior." }
   - asset: ai-model
     functions: [identify, detect]
     maturity: secondary

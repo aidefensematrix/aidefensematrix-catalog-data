@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001]
   source: { url: https://tetrate.io/trust, tier: official, title: "Tetrate Trust Center", accessed: 2026-12-30, origin: agent, quote: "Certified to ISO 27001 standards for information security management systems." }
-last_reviewed: 2026-07-16
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-05
     summary: Added to the catalog from the Tetrate Agent Router documentation; the former Tetrate Agent Operations Director product page now redirects here.
@@ -29,11 +29,13 @@ changelog:
     summary: Added compliance attestations.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: "Routes LLM traffic across agents and providers, enforcing per-team token budgets and automatic failover while producing unified logs for attribution. Guardrails scan requests for sensitive data and prompt injection."
+    note: "Routes LLM traffic across agents and providers with per-team token budgets and automatic failover, and attributes usage by team and agent. Guardrails scan requests for sensitive data and prompt injection. Admins can revoke a leaked or runaway key. A catalog lists approved models."
     source: { url: https://tetrate.io/agent-router-product, tier: official, title: Tetrate Agent Router Product, accessed: 2026-12-30, origin: agent, quote: "Token-aware rate limits and budgets, enforced inline" }
   - asset: runtime-ai-data
     functions: [protect, detect]

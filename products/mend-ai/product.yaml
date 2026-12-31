@@ -16,7 +16,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.mend.io/trust/, tier: official, title: "Mend.io Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type II Mend.io’s controls are evaluated by Schellman" }
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Mend.io documentation.
@@ -28,12 +28,14 @@ changelog:
     summary: Refreshed a source quote against the current vendor page and updated a coverage note to the current AI-BOM export formats.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-model
-    functions: [identify, detect]
+    functions: [govern, identify, detect]
     maturity: primary
-    note: Builds a continuously updated inventory of AI models and frameworks, including shadow AI, ties risks to models, runs automated red teaming tests for prompt injection, context leakage, and data exfiltration.
-    source: { url: https://www.mend.io/mend-ai/, tier: official, title: Mend AI product page, accessed: 2026-09-22, origin: agent, quote: "Maintain comprehensive, real-time inventory of every model, framework, and AI agent across your AI supply chain, including hard-to-detect shadow AI, and the tools and MCPs your agents connect to." }
+    note: "Keeps a continuously updated inventory of AI models and frameworks, including shadow AI, and ties risks to each one. Automated red teaming tests for prompt injection, context leakage, and data exfiltration. Findings are mapped to the EU AI Act and ISO 42001 and exported as evidence for auditors."
+    source: { url: https://www.mend.io/mend-ai/, tier: official, title: Mend AI product page, accessed: 2026-12-30, origin: agent, quote: "Maintain comprehensive, real-time inventory of every model, framework, and AI agent across your AI supply chain, including hard-to-detect shadow AI, and the tools and MCPs your agents connect to." }
   - asset: ai-coding-orchestration-tools
     functions: [identify]
     maturity: secondary

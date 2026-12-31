@@ -22,6 +22,8 @@ changelog:
     summary: Added the respond function to the agent tooling row, and added the GuardionAI alias.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -36,6 +38,6 @@ matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect, respond]
     maturity: secondary
-    note: Checks AI agent and MCP actions through a gateway or a coding agent plugin and allows, blocks, or redacts them, and gives teams a central place to investigate and respond to agent incidents.
+    note: "Checks AI agent and MCP actions through a gateway or a coding agent plugin and allows, blocks, or redacts them. Teams investigate flagged agent incidents in one place, quarantine the agent, and adjust policy."
     source: { url: https://guardion.ai/product, tier: official, title: Guardion AI product page, accessed: 2026-12-30, origin: agent, quote: "Observe, enforce, and respond on every AI agent and MCP action" }
 primary_cell: { asset: runtime-ai-data, function: protect }

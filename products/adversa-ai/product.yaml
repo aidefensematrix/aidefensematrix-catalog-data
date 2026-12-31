@@ -16,7 +16,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001]
   source: { url: https://adversa.ai/security-trust/, tier: official, title: Adversa AI Security and Trust, accessed: 2026-06-13, origin: reviewed, quote: "SOC 2 Type II" }
-last_reviewed: 2026-06-09
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the Adversa AI documentation.
@@ -26,12 +26,14 @@ changelog:
     summary: Updated the deployment options.
   - date: 2026-10-26
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [detect]
+    functions: [govern, detect]
     maturity: primary
-    note: Continuous red teaming engineered for proprietary AI agents, covering more than 60 vulnerability classes across the agent, model, and MCP layers, with re-scans triggered by every model, prompt, or tool update and remediation playbooks in real time.
-    source: { url: https://adversa.ai/ai-red-teaming-agentic-ai/, tier: official, title: Agentic AI Red Teaming Services Adversa AI, accessed: 2026-10-26, origin: agent, quote: "Adversa AI validates that your AI agents behave correctly in your specific business context, across every stack layer, from models and agentic cognition to application APIs and infrastructure including MCP." }
+    note: "Red teams AI agents across more than 60 vulnerability classes in the agent, model, and MCP layers, and scans again after each model, prompt, or tool update. For coding agents, it maps recorded actions to EU AI Act, NIST AI RMF, and ISO 42001 requirements and exports the evidence."
+    source: { url: https://adversa.ai/ai-red-teaming-agentic-ai/, tier: official, title: Agentic AI Red Teaming Services Adversa AI, accessed: 2026-12-30, origin: agent, quote: "Adversa AI validates that your AI agents behave correctly in your specific business context, across every stack layer, from models and agentic cognition to application APIs and infrastructure including MCP." }
   - asset: ai-model
     functions: [detect]
     maturity: secondary

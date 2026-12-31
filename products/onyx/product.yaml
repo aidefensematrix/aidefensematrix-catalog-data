@@ -29,6 +29,8 @@ changelog:
     summary: Added compliance attestations and AI agent identities coverage, and added the Identify function and a new source to the AI traffic row.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, protect, detect, respond]
@@ -36,9 +38,9 @@ matrix_coverage:
     note: Discovers sanctioned and shadow AI agents, monitors activity with anomaly detection and session replay, lets teams author natural language policies mapped to frameworks such as the EU AI Act, enforces them by sanctioning tools and controlling MCP access, and remediates via the Guardian Agent.
     source: { url: https://onyx.security/platform, tier: official, title: Onyx platform page, accessed: 2026-07-30, origin: agent, quote: "Sanction approved tools and control MCP server access" }
   - asset: ai-traffic
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect]
     maturity: secondary
-    note: Detects shadow AI usage, and centralizes model traffic and agent tool calls through the Onyx AI Gateway and MCP Gateway, which log requests and responses and enforce guardrails inline.
+    note: "Detects shadow AI usage. An AI gateway and an MCP gateway log requests and responses and enforce guardrails inline. A central catalog records which MCP servers reviewers have sanctioned, after they check the author, publisher, and verification status."
     source: { url: https://onyx.security/platform, tier: official, title: Onyx platform page, accessed: 2026-12-30, origin: agent, quote: "Proxy MCP traffic through the Onyx MCP Gateway to log every request and response and enforce inline guardrails" }
   - asset: runtime-ai-data
     functions: [protect, detect]
