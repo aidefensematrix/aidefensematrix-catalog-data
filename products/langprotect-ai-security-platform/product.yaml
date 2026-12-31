@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.langprotect.com/trust-centre, tier: official, title: "LangProtect Trust Centre", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type 2 Compliant" }
-last_reviewed: 2026-11-23
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the LangProtect product, pricing, and free trial pages.
@@ -27,6 +27,8 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -34,10 +36,10 @@ matrix_coverage:
     note: Armor sits inline with in-house LLM applications and allows, restricts, or blocks prompts and outputs that carry prompt injection, sensitive data, or policy violations. Guardia scans employee prompts and uploads to tools such as ChatGPT in the browser and blocks sensitive content.
     source: { url: https://www.langprotect.com/armor-for-ai-apps, tier: official, title: LangProtect Armor for AI apps, accessed: 2026-11-23, origin: agent, quote: "Prevent sensitive data exposure and enforce security policies before threats reach your models." }
   - asset: ai-traffic
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect]
     maturity: primary
-    note: Vector routes agent MCP traffic through one gateway that allows only the servers and tools each policy permits, blocks the rest, and scans tool call content for sensitive data and injected instructions. Guardia adds visibility into unsanctioned AI tools and browser extensions used by employees.
-    source: { url: https://www.langprotect.com/vector, tier: official, title: LangProtect Vector for agents and MCP, accessed: 2026-11-16, origin: agent, quote: "Vector allows only the servers and tools each policy permits, blocks the rest, and scans tool call content for sensitive data and injected instructions before it reaches the server." }
+    note: "Vector routes agent MCP traffic through one gateway that allows only permitted servers and tools and scans calls for sensitive data and injected instructions. It keeps a record of each MCP server approval decision. Guardia shows unsanctioned AI tools and browser extensions used by employees."
+    source: { url: https://www.langprotect.com/vector, tier: official, title: LangProtect Vector for agents and MCP, accessed: 2026-12-30, origin: agent, quote: "Vector allows only the servers and tools each policy permits, blocks the rest, and scans tool call content for sensitive data and injected instructions before it reaches the server." }
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
     maturity: secondary

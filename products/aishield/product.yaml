@@ -19,18 +19,20 @@ acquisition:
   announced: 2026-10-27
   post_acquisition_status: standalone
   source: { url: https://www.business-standard.com/technology/artificial-intelligence/protectt-ai-majority-stake-aishield-bosch-ai-security-126102700868_1.html, tier: press, title: Protectt.ai makes majority stake investment in security firm AIShield, accessed: 2026-11-07, origin: agent }
-last_reviewed: 2026-11-07
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the AIShield documentation.
   - date: 2026-11-07
     summary: Changed the vendor from Bosch to AIShield after its December 2025 spin-off, recorded the Protectt.ai majority stake announced 2026-10-27, renamed Guardian to AIGuardian, removed protect from the AI Model row, and re-sourced the entry to aishield.security.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-model
-    functions: [identify, detect]
+    functions: [govern, identify, detect]
     maturity: primary
-    note: AISpectra Model Scanner discovers models and notebooks in repositories such as GitHub, Hugging Face, and AWS S3 and scans them for serialization attacks, malicious code, and hardcoded secrets; AISpectra Red Teaming runs automated attack simulations against LLMs and AI apps before deployment.
-    source: { url: https://aishield.security/aispectra-model-scanner/, tier: official, title: AISpectra Model Scanner, accessed: 2026-11-07, origin: agent, quote: "Identifies issues such as hardcoded secrets, model serialization attacks, and unsafe operations." }
+    note: "Finds models and notebooks in GitHub, Hugging Face, and AWS S3 and scans them for serialization attacks, malicious code, and secrets. Red-teams LLMs and AI apps before deployment, and turns results into audit reports mapped to the EU AI Act, NIST AI RMF, and ISO 42001."
+    source: { url: https://aishield.security/aispectra-model-scanner/, tier: official, title: AISpectra Model Scanner, accessed: 2026-12-30, origin: agent, quote: "Identifies issues such as hardcoded secrets, model serialization attacks, and unsafe operations." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: primary

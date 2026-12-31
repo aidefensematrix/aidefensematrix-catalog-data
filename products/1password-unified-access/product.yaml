@@ -22,11 +22,13 @@ changelog:
     summary: Added to the catalog from the 1Password documentation.
   - date: 2026-12-30
     summary: Updated the product link and description, added agent monitoring, and added coverage for shadow AI discovery and AI tool inventory.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: Finds agents and exposed credentials in local files, vaults credentials for humans, agents, and machines, and grants agents expiring, task-scoped access. Compares agent actions with stated intent and cuts access when they diverge.
+    note: "Finds agents and exposed credentials in local files, vaults credentials for humans, agents, and machines, and grants agents expiring, task-scoped access. Cuts access when agent actions diverge from stated intent, and teams can revoke the access of a compromised agent in real time."
     source: { url: https://1password.com/platform, tier: official, title: 1Password Unified Access platform page, accessed: 2026-12-30, origin: agent, quote: "Grant just-in-time access to AI agents, monitoring actions against stated intent and revoking access if drift occurs." }
   - asset: ai-traffic
     functions: [identify]

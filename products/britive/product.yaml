@@ -16,7 +16,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, CSA STAR Level 1]
   source: { url: https://www.britive.com/go/britive-security-architecture-design, tier: official, title: Britive Security Architecture, accessed: 2026-06-13, origin: reviewed, quote: "Britive has maintained SOC2 Type 2 certification since early in our company history. This is verified annually by an independent audit firm." }
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Britive documentation.
@@ -26,12 +26,14 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [protect, detect]
+    functions: [protect, detect, respond]
     maturity: primary
-    note: Issues ephemeral JIT credentials so agents hold zero standing privileges; an MCP tool broker evaluates each tool request at runtime and on-behalf-of policies tie agent actions back to human privilege boundaries; trust scoring and SIEM telemetry surface anomalous agent behavior.
-    source: { url: https://www.britive.com/platform/agentic-ai-identity-security, tier: official, title: Britive agentic AI identity security page, accessed: 2026-09-22, origin: agent, quote: "Every tool call an agent makes through Model Context Protocol is intercepted and authorized before it runs." }
+    note: "Issues just-in-time credentials so that agents have only temporary privileges. An MCP tool broker evaluates each tool request, and on-behalf-of policies keep agents within human privileges. Trust scoring and SIEM records surface anomalies, and incoming risk signals can revoke active access mid-task."
+    source: { url: https://www.britive.com/platform/agentic-ai-identity-security, tier: official, title: Britive agentic AI identity security page, accessed: 2026-12-30, origin: agent, quote: "Every tool call an agent makes through Model Context Protocol is intercepted and authorized before it runs." }
   - asset: ai-traffic
     functions: [protect]
     maturity: secondary

@@ -23,10 +23,12 @@ changelog:
     summary: Enriched from the Semgrep Code documentation.
   - date: 2026-12-30
     summary: Updated the description and AI-generated code coverage to describe the Guardian plugin, and recorded SOC 2 Type 2.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-generated-code
-    functions: [detect, protect]
+    functions: [detect, protect, respond]
     maturity: primary
-    note: The Guardian plugin for Claude Code, Cursor, and Windsurf scans each file an agent writes for vulnerable patterns and hardcoded secrets, and blocks malicious packages before they install. Security teams set the rules it enforces.
+    note: "The Guardian plugin for Claude Code, Cursor, and Windsurf scans each file an agent writes for vulnerable patterns and secrets, and blocks malicious packages before they install. Security teams set its rules. Preflight then reviews the pull request and blocks it when findings meet a set severity."
     source: { url: https://semgrep.dev/products/semgrep-guardian/, tier: official, title: Semgrep Guardian, accessed: 2026-12-30, origin: agent, quote: "Reviews agent-generated code at the point of creation" }
 primary_cell: { asset: ai-generated-code, function: detect }

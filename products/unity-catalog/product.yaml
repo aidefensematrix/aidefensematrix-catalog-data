@@ -33,11 +33,13 @@ changelog:
     summary: Added compliance attestations.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-model
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect]
     maturity: primary
-    note: "Registers ML models as securable objects that teams can discover across workspaces, with grant and revoke privileges, lineage, and audit. Data profiling can track model performance and drift against a baseline and support alerts on changes."
+    note: "Registers ML models as securable objects that teams can discover across workspaces, with grant and revoke privileges, lineage, and audit. Approvers review evaluation metrics and approve each model version, and a tag records the approval. Data profiling can track drift and support alerts on changes."
     source: { url: https://docs.databricks.com/aws/en/machine-learning/manage-model-lifecycle/, tier: official, title: Manage model lifecycle in Unity Catalog, accessed: 2026-12-30, origin: agent, quote: "Models in Unity Catalog extends the benefits of Unity Catalog to ML models, including centralized access control, auditing, lineage, and model discovery across workspaces." }
   - asset: training-data
     functions: [identify, protect]

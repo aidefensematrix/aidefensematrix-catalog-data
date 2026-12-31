@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [FedRAMP High]
   source: { url: https://jetstream.security/executive-order-federal-ai-directive-fedramp/, tier: official, title: Rethinking AI Risk with JetStream, accessed: 2026-07-24, origin: agent, quote: "Build your AI action plan with JetStream, now FedRAMP High certified." }
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-24
     summary: Added to the catalog from the JetStream Security platform documentation.
@@ -27,17 +27,19 @@ changelog:
     summary: "Corrected matrix coverage (erratum): added a function to one row."
   - date: 2026-11-30
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [govern, identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: AI Blueprints define the approved models, tools, identities, and guardrails for each workflow as versioned operational contracts; discovery inventories agents, MCP servers, and AI-enabled apps, and runtime drift from the approved design is flagged for approval or shutdown.
-    source: { url: https://jetstream.security/platform/, tier: official, title: Security-First AI Governance Platform, accessed: 2026-07-24, origin: agent, quote: "An AI Blueprint™ is a living operational contract that defines approved models, tools, identities, guardrails, and ownership for an AI workflow." }
+    note: "AI Blueprints define the approved models, tools, identities, and guardrails for each workflow as versioned operational contracts with an owner. Discovery inventories agents, MCP servers, and AI-enabled apps. A run that drifts from the approved design stops unless someone approves the change."
+    source: { url: https://jetstream.security/platform/, tier: official, title: Security-First AI Governance Platform, accessed: 2026-12-30, origin: agent, quote: "An AI Blueprint™ is a living operational contract that defines approved models, tools, identities, guardrails, and ownership for an AI workflow." }
   - asset: ai-agent-identities
-    functions: [protect, identify]
+    functions: [protect, identify, respond]
     maturity: primary
-    note: The Identity Broker binds agents, service accounts, and non-human identities to accountable human owners and replaces raw model-provider secrets with scoped, revocable virtual keys that carry least-privilege authorization across agent hand-offs.
-    source: { url: https://jetstream.security/platform/, tier: official, title: Security-First AI Governance Platform, accessed: 2026-07-24, origin: agent, quote: "JetStream binds agents, service accounts, and model usage to a provable human owner through the Identity Broker™, ensuring every AI action is attributable and revocable." }
+    note: "The Identity Broker binds agents, service accounts, and non-human identities to human owners and replaces raw model-provider secrets with scoped, revocable virtual keys that keep least privilege across agent hand-offs. A kill switch revokes the access of one compromised agent within seconds."
+    source: { url: https://jetstream.security/platform/, tier: official, title: Security-First AI Governance Platform, accessed: 2026-12-30, origin: agent, quote: "JetStream binds agents, service accounts, and model usage to a provable human owner through the Identity Broker™, ensuring every AI action is attributable and revocable." }
   - asset: ai-model
     functions: [protect, detect, identify, govern]
     maturity: secondary
@@ -49,8 +51,8 @@ matrix_coverage:
     note: The AI Hub is a single control point for MCP and model traffic, applying authentication, authorization, and policy at the call boundary, and inspecting content before and after each call.
     source: { url: https://jetstream.security/insights/jetstream-verified-mcp-governance-layer-for-enterprise-ai-agents/, tier: official, title: JetStream Announces Verified MCP Governance Layer for Enterprise AI Agents, accessed: 2026-07-27, origin: agent, quote: "It gives enterprises a unified control point over MCP and large language model traffic, including authentication, authorization, policy enforcement, and content inspection before and after each call." }
   - asset: runtime-ai-data
-    functions: [detect, protect, govern]
+    functions: [detect, protect]
     maturity: secondary
-    note: Runtime governance compares live AI activity against the approved Blueprint, enforces operational and security guardrails, records conformance evidence, and flags drift from the approved design.
-    source: { url: https://jetstream.security/platform/, tier: official, title: Security-First AI Governance Platform, accessed: 2026-11-30, origin: agent, quote: "AI Drift Detection flags prompt changes, new tools, and model swaps against the approved Blueprint, and continuous posture testing scores each system against NIST AI RMF, the EU AI Act, and ISO 42001." }
+    note: "Compares live AI activity against the approved Blueprint for the workflow, redacts sensitive data in model and MCP traffic, enforces guardrails, and flags prompt changes and other drift from the approved design."
+    source: { url: https://jetstream.security/platform/, tier: official, title: Security-First AI Governance Platform, accessed: 2026-12-30, origin: agent, quote: "AI Drift Detection flags prompt changes, new tools, and model swaps against the approved Blueprint, and continuous posture testing scores each system against NIST AI RMF, the EU AI Act, and ISO 42001." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: govern }

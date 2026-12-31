@@ -17,12 +17,14 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.confident-ai.com/, tier: official, title: Confident AI, accessed: 2026-06-13, origin: reviewed, quote: "Confident AI is SOC 2 Type II compliant and offers both cloud and on-prem deployment." }
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Confident AI and DeepTeam documentation.
   - date: 2026-11-30
     summary: Updated the description and refreshed a source citation against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [detect, protect]
@@ -35,8 +37,8 @@ matrix_coverage:
     note: DeepTeam red teaming simulates jailbreaking, prompt injection, and multi-turn exploitation attacks to uncover model vulnerabilities such as bias, PII leakage, and prompt leakage, drawing on more than 50 vulnerability types.
     source: { url: https://github.com/confident-ai/deepteam, tier: official, title: DeepTeam repository on GitHub, accessed: 2026-06-10, origin: reviewed, quote: "DeepTeam is a framework to red team LLMs and AI agents." }
   - asset: ai-coding-orchestration-tools
-    functions: [detect]
+    functions: [govern, detect]
     maturity: secondary
-    note: Red teaming extends to AI agents, RAG pipelines, and chatbots, probing agentic vulnerabilities such as goal theft, recursive hijacking, excessive agency, and tool orchestration abuse.
-    source: { url: https://github.com/confident-ai/deepteam, tier: official, title: DeepTeam repository on GitHub, accessed: 2026-06-10, origin: reviewed, quote: "DeepTeam is a framework to red team LLMs and AI agents." }
+    note: "Red teaming probes AI agents, RAG pipelines, and chatbots for goal theft, recursive hijacking, excessive agency, and tool abuse. AI Governance holds the policies and controls an organization sets for its AI projects and reports compliance per project, mapped to the EU AI Act and ISO/IEC 42001."
+    source: { url: https://github.com/confident-ai/deepteam, tier: official, title: DeepTeam repository on GitHub, accessed: 2026-12-30, origin: agent, quote: "DeepTeam is a framework to red team LLMs and AI agents." }
 primary_cell: { asset: runtime-ai-data, function: detect }

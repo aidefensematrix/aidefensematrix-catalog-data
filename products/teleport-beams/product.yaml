@@ -31,6 +31,8 @@ changelog:
     summary: Updated matrix coverage notes.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-workload-platforms
     functions: [protect, detect]
@@ -38,10 +40,10 @@ matrix_coverage:
     note: Runs agent workloads in ephemeral micro-VMs with virtualized networking that controls egress, ingress, and DNS; captures protocol-level traffic and LLM traces and classifies recorded sessions for risky behavior such as credential exposure and privilege changes.
     source: { url: https://www.beams.run/, tier: official, title: Teleport Beams product page, accessed: 2026-10-05, origin: agent, quote: "Beams runs agentic workloads in ephemeral micro-VMs with virtualized networking and snapshots." }
   - asset: ai-agent-identities
-    functions: [protect]
+    functions: [protect, respond]
     maturity: primary
-    note: Launches agents with delegated identity limited to a subset of the delegator roles, connects them to cloud infrastructure and inference endpoints without secrets or passwords, and routes agentic access requests through an LLM judge or human review.
-    source: { url: https://www.beams.run/, tier: official, title: Teleport Beams product page, accessed: 2026-10-05, origin: agent, quote: "Users or agents launch tasks with delegated identity: a subset of their roles and a traceable link to the delegator." }
+    note: "Launches agents with delegated identity limited to a subset of the delegator’s roles, and connects them to infrastructure and inference without secrets. An LLM judge or human reviews access requests. Operators can lock an agent that classifiers flag for risky behavior."
+    source: { url: https://www.beams.run/, tier: official, title: Teleport Beams product page, accessed: 2026-12-30, origin: agent, quote: "Users or agents launch tasks with delegated identity: a subset of their roles and a traceable link to the delegator." }
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
     maturity: secondary
