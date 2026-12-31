@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://agatsoftware.com/legal/privacy-policy/, tier: official, title: "Privacy Policy", accessed: 2026-12-30, origin: agent, quote: "AGAT Software Development LTD has SOC 2 Type II security certification." }
-last_reviewed: 2026-10-03
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-08-20
     summary: Added to the catalog from the AGAT Software Pragatix documentation.
@@ -31,6 +31,8 @@ changelog:
     summary: Updated matrix coverage notes.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [identify, protect, detect]
@@ -53,8 +55,8 @@ matrix_coverage:
     note: Prompt Guardian maps which AI tools and services are in use across the organization, including unauthorized and unmanaged ones, shows who uses them, and enforces AI usage by user, department, and data sensitivity with block, alert, sanitize, or log responses at a real-time proxy.
     source: { url: https://agatsoftware.com/security-page/ai-security-suite/prompt-guardian/, tier: official, title: Pragatix Prompt Guardian, accessed: 2026-10-03, origin: agent, quote: "Provides enterprise-wide visibility into unauthorized and unmanaged AI tool usage, with mapping of AI services across the organization." }
   - asset: ai-model
-    functions: [identify, detect, protect]
+    functions: [govern, identify, detect, protect]
     maturity: secondary
-    note: Model Guardian inventories internal, external, and open-source models, checks their provenance, licensing, and exposure, red teams them against jailbreak and misuse scenarios, and gates their use behind an approval workflow that records the supporting evidence.
-    source: { url: https://agatsoftware.com/security-page/ai-security-suite/model-guardian/, tier: official, title: Pragatix Model Guardian, accessed: 2026-09-22, origin: agent, quote: "Risk Engine that evaluates AI models using source intelligence and static & dynamic red teaming for vulnerability assessments." }
+    note: "Inventories internal, external, and open-source models, checks their provenance, licensing, and exposure, and tests them against jailbreak and misuse scenarios. Each model must pass an approval workflow before use, and the workflow records the approval and the evidence behind it."
+    source: { url: https://agatsoftware.com/security-page/ai-security-suite/model-guardian/, tier: official, title: Pragatix Model Guardian, accessed: 2026-12-30, origin: agent, quote: "Risk Engine that evaluates AI models using source intelligence and static & dynamic red teaming for vulnerability assessments." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

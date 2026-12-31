@@ -18,7 +18,7 @@ deployment:
 status:
   value: active
   source: { url: https://highflame.com/, tier: official, title: Highflame homepage, accessed: 2026-06-10, origin: reviewed }
-last_reviewed: 2026-11-23
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Highflame product pages; the vendor rebranded from Javelin in early 2026.
@@ -28,6 +28,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-11-23
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
 matrix_coverage:
@@ -47,8 +49,8 @@ matrix_coverage:
     note: Enforces one Cedar policy across MCP, tool-gateway, and agent-to-agent traffic, and its signal engine flags tool-risk and MCP poisoning inline.
     source: { url: https://www.highflame.com/platform, tier: official, title: Platform The Agent Control Fabric Highflame, accessed: 2026-11-23, origin: agent, quote: "Enforcement where agents act Consistent policies across models, MCP tools, agent handoffs, and developer environments." }
   - asset: ai-agent-identities
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: Discovers agents across the environment and issues each a verifiable, scoped, just-in-time credential with cascade revocation, then risk-scores every agent identity and monitors for mission drift.
-    source: { url: https://www.highflame.com/platform, tier: official, title: Highflame Agent Identity, accessed: 2026-11-23, origin: agent, quote: "Give each agent a verifiable identity, define what it’s allowed to do, and enforce security policies as it acts." }
+    note: "Discovers agents across the environment, issues each a verifiable, scoped, just-in-time credential, then risk-scores every agent identity and monitors for mission drift. A kill switch revokes an agent and its delegated credentials across the fleet."
+    source: { url: https://www.highflame.com/platform, tier: official, title: Highflame Agent Identity, accessed: 2026-12-30, origin: agent, quote: "Give each agent a verifiable identity, define what it’s allowed to do, and enforce security policies as it acts." }
 primary_cell: { asset: ai-agent-identities, function: protect }

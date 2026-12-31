@@ -18,16 +18,18 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the APERION documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect]
     maturity: primary
-    note: "Sits between applications or agents and the models they call. Checks each request and response against policy, counts calls toward per-person spend caps, and turns routed traffic into an inventory of which models are called and by whom."
+    note: "Sits between applications or agents and the models they call. Checks each request and response against policy, counts calls toward per-person spend caps, and inventories which models are called and by whom. Assembles the records into evidence packages mapped to the EU AI Act and NIST AI RMF."
     source: { url: https://aperion.ai/products/smartflow, tier: official, title: Smartflow product page, accessed: 2026-12-30, origin: agent, quote: "Inline policy at every prompt, response, and MCP tool call." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: secondary
-    note: "Limits MCP servers and their tools by group. Pins tool definitions on first use, scans descriptions for poisoning, drops changed tools from the list, and flags or denies chains that move a secret to an outbound tool."
+    note: "Limits MCP servers and their tools by group. Pins tool definitions on first use and scans descriptions for poisoning. A changed or poisoned tool is quarantined, and a changed one stays off the list until an admin re-pins it. Flags or denies chains that move a secret to an outbound tool."
     source: { url: https://aperion.ai/docs/smartflow-1.20-release.html, tier: official, title: Smartflow 1.20 release notes, accessed: 2026-12-30, origin: agent, quote: "A hit is stamped and, under quarantine , the tool is dropped from the list before an agent ever sees it." }
   - asset: ai-agent-identities
     functions: [protect]

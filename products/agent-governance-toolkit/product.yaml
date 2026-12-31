@@ -14,7 +14,7 @@ deployment:
 status:
   value: active
   source: { url: https://github.com/microsoft/agent-governance-toolkit, tier: official, title: Agent Governance Toolkit repository, accessed: 2026-06-10, origin: reviewed }
-last_reviewed: 2026-07-04
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Microsoft Open Source Blog announcement and the project repository; in public preview per the repository README.
@@ -24,17 +24,19 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [protect, detect, respond]
+    functions: [govern, protect, detect, respond]
     maturity: primary
-    note: The policy engine evaluates every governed agent tool call against YAML, OPA, or Cedar rules with fail-closed deny and approval workflows; the MCP Security Gateway detects tool poisoning, drift, and hidden instructions, with privilege rings, a kill switch, and Merkle audit logs.
-    source: { url: https://github.com/microsoft/agent-governance-toolkit, tier: official, title: Agent Governance Toolkit repository, accessed: 2026-09-22, origin: agent, quote: "On every call, safe_tool evaluates the YAML policy, logs the decision to an audit trail, and raises GovernanceDenied when the policy blocks the action." }
+    note: "The policy engine checks each agent tool call against YAML, OPA, or Cedar rules and denies on failure. The MCP gateway detects tool poisoning, drift, and hidden instructions. A kill switch terminates a misbehaving agent. Compliance reports score agents against EU AI Act and SOC 2 controls."
+    source: { url: https://github.com/microsoft/agent-governance-toolkit, tier: official, title: Agent Governance Toolkit repository, accessed: 2026-12-30, origin: agent, quote: "On every call, safe_tool evaluates the YAML policy, logs the decision to an audit trail, and raises GovernanceDenied when the policy blocks the action." }
   - asset: ai-agent-identities
-    functions: [identify]
+    functions: [identify, respond]
     maturity: secondary
-    note: The AgentMesh identity layer issues agent credentials over SPIFFE, DID, and mTLS with trust scoring and delegation chains, and Shadow AI Discovery locates unregistered agents across processes, configs, and repositories.
-    source: { url: https://github.com/microsoft/agent-governance-toolkit, tier: official, title: Agent Governance Toolkit repository, accessed: 2026-07-04, origin: agent, quote: "Shadow AI Discovery Find unregistered agents across processes, configs, and repos" }
+    note: "The AgentMesh identity layer issues agent credentials with trust scoring and delegation chains. An operator can revoke an agent identity or end all of its sessions at once. Shadow AI Discovery locates unregistered agents across processes, configs, and repositories."
+    source: { url: https://github.com/microsoft/agent-governance-toolkit, tier: official, title: Agent Governance Toolkit repository, accessed: 2026-12-30, origin: agent, quote: "Shadow AI Discovery Find unregistered agents across processes, configs, and repos" }
   - asset: runtime-ai-data
     functions: [detect]
     maturity: adjacent

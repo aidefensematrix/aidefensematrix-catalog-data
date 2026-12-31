@@ -26,11 +26,13 @@ changelog:
     summary: Added coverage for MCP server inventory and control.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: "Open-source gateway unifying access to 20+ model providers behind virtual keys that control permissions, budgets, rate limits, and routing per consumer. The enterprise tier adds guardrails that detect secrets, personal data, and prompt injection in LLM and MCP traffic, plus SSO and RBAC."
+    note: "Open-source gateway to 20+ model providers behind virtual keys with permissions, budgets, and rate limits. The enterprise tier detects secrets, personal data, and prompt injection in LLM and MCP traffic. Its endpoint agent catalogs AI apps as approved or denied and blocks denied apps."
     source: { url: https://docs.getbifrost.ai/, tier: official, title: Bifrost AI Gateway documentation, accessed: 2026-12-30, origin: agent, quote: "The primary governance entity. Control access permissions, budgets, rate limits, and routing per consumer." }
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -38,8 +40,8 @@ matrix_coverage:
     note: Enterprise guardrails validate prompts and responses in real time using CEL rules and provider profiles (native regex and secrets detection plus Presidio, Azure AI Language PII, AWS Bedrock, Azure Content Safety, Google Model Armor, CrowdStrike AIDR, GraySwan, and Patronus AI).
     source: { url: https://docs.getbifrost.ai/enterprise/guardrails, tier: official, title: Bifrost Guardrails, accessed: 2026-07-16, origin: agent, quote: "The system validates inputs and outputs in real-time against your specified policies, ensuring responsible AI deployment with protection against harmful content, prompt injection, PII leakage, credential leakage, and policy violations." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect]
+    functions: [govern, identify, protect, respond]
     maturity: secondary
-    note: Bifrost Edge, an endpoint agent for enterprise customers, inventories the MCP servers configured in AI apps and enforces allow or deny decisions on each device. The gateway limits which MCP tools each virtual key can call.
+    note: "Bifrost Edge, an endpoint agent for enterprise customers, inventories the MCP servers in AI apps and keeps a catalog that marks each one pending, approved, or denied. A denied server is blocked on every device. The gateway limits which MCP tools each virtual key can call."
     source: { url: https://docs.getbifrost.ai/edge/mcp-governance, tier: official, title: Bifrost Edge MCP server governance, accessed: 2026-12-30, origin: agent, quote: "It discovers the MCP servers configured in each AI app, reports them back to you, and enforces an allow or deny decision on the machine itself." }
 primary_cell: { asset: ai-traffic, function: protect }

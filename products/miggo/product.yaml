@@ -19,6 +19,8 @@ changelog:
     summary: Added to the catalog from the Miggo documentation.
   - date: 2026-12-30
     summary: Added model inventory coverage and updated sources for the orchestration tools and AI model rows.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
@@ -26,10 +28,10 @@ matrix_coverage:
     note: Builds a runtime AI-BOM that maps active agents, models, tools, frameworks, and MCP integrations from real execution, exposes shadow AI drift, and enforces guardrails on model usage, tool access, and data permissions while detecting anomalous agent behavior and unauthorized tool chaining.
     source: { url: https://www.miggo.io/runtime-defense-platform-for-applications-ai-and-agents, tier: official, title: Miggo runtime defense platform page, accessed: 2026-12-30, origin: agent, quote: "Miggo maps agents, models, tools, behavior, and data access so security teams can detect and stop threats in real time." }
   - asset: runtime-ai-data
-    functions: [detect, respond]
+    functions: [detect]
     maturity: primary
-    note: AIDR monitors prompts and model interactions at runtime, detecting manipulation such as prompt injection, model misuse, and unauthorized data access, then contains incidents with a forensic chain from user input to agent decision to system action.
-    source: { url: https://www.miggo.io/runtime-defense-platform-for-applications-ai-and-agents, tier: official, title: Miggo runtime defense platform page, accessed: 2026-06-10, origin: reviewed, quote: "Miggo's AIDR detects manipulation attempts such as prompt injection, model misuse, or unauthorized data access, while providing clear evidence and response." }
+    note: "AIDR monitors prompts and model interactions at runtime and detects manipulation such as prompt injection, model misuse, and unauthorized data access. It links each incident in a chain from user input to agent decision to system action."
+    source: { url: https://www.miggo.io/runtime-defense-platform-for-applications-ai-and-agents, tier: official, title: Miggo runtime defense platform page, accessed: 2026-12-30, origin: agent, quote: "Miggo's AIDR detects manipulation attempts such as prompt injection, model misuse, or unauthorized data access, while providing clear evidence and response." }
   - asset: ai-model
     functions: [identify, detect]
     maturity: secondary

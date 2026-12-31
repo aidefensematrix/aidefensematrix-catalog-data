@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type II]
   source: { url: https://www.permit.io/ai-access-control, tier: official, title: Permit.io AI Access Control page, accessed: 2026-06-24, origin: reviewed, quote: "SOC 2 Type II" }
-last_reviewed: 2026-12-29
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-24
     summary: Added to the catalog from the Permit.io documentation.
@@ -29,12 +29,14 @@ changelog:
     summary: Updated matrix coverage notes and sources.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect]
+    functions: [identify, protect, respond]
     maturity: primary
-    note: Assigns machine identities to AI agents and enforces per-agent authorization and consent over their access to tools and resources, with humans delegating bounded authority.
-    source: { url: https://www.permit.io/ai-access-control, tier: official, title: Permit.io AI Access Control page, accessed: 2026-12-29, origin: agent, quote: "Give each agent an identity, so its access can be seen and removed." }
+    note: "Assigns machine identities to AI agents and enforces per-agent authorization and consent, with humans delegating bounded access to tools and resources. Admins can pause or revoke an agent’s access, effective on its next request. Three blocked sessions within a day pause the agent automatically."
+    source: { url: https://www.permit.io/ai-access-control, tier: official, title: Permit.io AI Access Control page, accessed: 2026-12-30, origin: agent, quote: "Give each agent an identity, so its access can be seen and removed." }
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]
     maturity: secondary

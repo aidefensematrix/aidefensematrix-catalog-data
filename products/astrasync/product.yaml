@@ -20,11 +20,13 @@ changelog:
     summary: Added to the catalog from the AstraSync documentation.
   - date: 2026-12-30
     summary: Updated the description, added policy enforcement on agent requests, and added coverage for coding agent tool calls.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect]
+    functions: [identify, protect, respond]
     maturity: primary
-    note: Registers AI agents as verifiable identities tied to an accountable owner, with permission boundaries and live trust scores. A verification gateway checks each agent request against those boundaries and allows it, denies it, or holds it for a person.
+    note: "Registers AI agents as verifiable identities tied to an accountable owner, with permission boundaries and live trust scores. A verification gateway allows each agent request, denies it, or holds it for a person. Revoking an agent cuts it off at its next request."
     source: { url: https://astrasync.ai/features, tier: official, title: AstraSync Use Cases, accessed: 2026-12-30, origin: agent, quote: "Every agent in your organization sits in one registry with a live trust score against your policy threshold." }
   - asset: ai-coding-orchestration-tools
     functions: [protect]
