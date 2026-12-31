@@ -22,6 +22,8 @@ changelog:
     summary: "Corrected matrix_coverage (erratum): narrowed the orchestration and identity row functions and re-anchored the identity and runtime coverage quotes to the repository."
   - date: 2026-09-22
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect, respond]
@@ -38,4 +40,9 @@ matrix_coverage:
     maturity: adjacent
     note: The PromptDefense evaluator and the agt red-team scan command audit prompt files for injection across twelve vectors as an offline check rather than an inline guardrail.
     source: { url: https://github.com/microsoft/agent-governance-toolkit, tier: official, title: Agent Governance Toolkit repository, accessed: 2026-07-04, origin: agent, quote: "PromptDefense Evaluator 12-vector prompt injection audit" }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: "The MCP Security Gateway intercepts MCP tool calls and responses to enforce policy, redaction, and rate limits, and scans tool definitions for poisoning, drift, and hidden instructions."
+    source: { url: https://github.com/microsoft/agent-governance-toolkit/blob/main/docs/specs/MCP-SECURITY-GATEWAY-1.0.md, tier: official, title: "Agent Governance Toolkit MCP Security Gateway specification", accessed: 2026-12-30, origin: agent, quote: "Central governance gateway that intercepts all MCP tool calls and responses, enforcing policy, redaction, rate limiting, and audit logging." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

@@ -27,6 +27,8 @@ changelog:
     summary: Added compliance attestations.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
@@ -38,4 +40,9 @@ matrix_coverage:
     maturity: secondary
     note: "Adds OAuth caller verification to MCP servers and APIs and applies gateway policy to individual tool calls."
     source: { url: https://docs.keycard.ai/, tier: official, title: "Keycard Docs", accessed: 2026-10-12, origin: agent, quote: "Bring multiple MCP servers together and apply policy to individual tool calls." }
+  - asset: ai-traffic
+    functions: [protect]
+    maturity: secondary
+    note: "Combines several MCP servers behind one point and applies policy to individual tool calls. Documented integrations let third-party gateways check each call against Keycard policy."
+    source: { url: https://docs.keycard.ai/, tier: official, title: "Keycard Docs", accessed: 2026-12-30, origin: agent, quote: "Bring multiple MCP servers together and apply policy to individual tool calls." }
 primary_cell: { asset: ai-agent-identities, function: protect }

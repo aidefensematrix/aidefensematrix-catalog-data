@@ -25,6 +25,8 @@ changelog:
     summary: Added hybrid deployment.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
@@ -41,4 +43,9 @@ matrix_coverage:
     maturity: secondary
     note: "Responses returned by MCP servers are matched against configurable sensitive field lists and entity recognizers, and matching values are replaced before the response reaches the calling agent or the audit log. Redaction events appear in a security incidents view for investigation."
     source: { url: https://docs.golf.dev/gateway/guides/security/configure-pii-scrubbing, tier: official, title: Configure PII Scrubbing, accessed: 2026-12-30, origin: agent, quote: "automatically redact sensitive information from MCP responses" }
+  - asset: ai-traffic
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: "A transparent proxy between MCP clients and servers shows which servers and tools each agent reaches and enforces access policy on each request. A security incidents view surfaces blocked requests and redaction events."
+    source: { url: https://docs.golf.dev/gateway/overview/golf-gateway, tier: official, title: "Golf Gateway overview", accessed: 2026-12-30, origin: agent, quote: "Golf Gateway applies multiple security controls on every MCP request." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

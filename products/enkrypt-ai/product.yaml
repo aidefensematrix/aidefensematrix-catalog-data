@@ -29,6 +29,8 @@ changelog:
     summary: Recorded the acquisition by Anaconda, announced on 2026-08-04; the product remains available under its own name.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -45,4 +47,9 @@ matrix_coverage:
     maturity: primary
     note: "MCP Gateway, an open-source control plane, sits inline between agents and MCP servers to approve, modify, or block tool calls. Its guardrails inspect tool requests and responses to detect prompt injection, tool misuse, and data leakage, and a decision log records the outcome."
     source: { url: https://www.enkryptai.com/product/mcp-gateway, tier: official, title: Enkrypt AI MCP Gateway product page, accessed: 2026-12-30, origin: agent, quote: "Enkrypt AI MCP Gateway is open source and sits inline between agents and MCP servers to approve, modify, or block tool calls" }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: "An MCP gateway sits inline between agents and MCP servers and approves, modifies, or blocks tool calls. It inspects requests and responses to detect prompt injection, tool misuse, and data leakage."
+    source: { url: https://www.enkryptai.com/product/mcp-gateway, tier: official, title: "Enkrypt AI MCP Gateway product page", accessed: 2026-12-30, origin: agent, quote: "Enkrypt AI MCP Gateway is open source and sits inline between agents and MCP servers to approve, modify, or block tool calls" }
 primary_cell: { asset: runtime-ai-data, function: protect }

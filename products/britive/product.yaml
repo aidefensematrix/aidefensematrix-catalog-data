@@ -24,10 +24,17 @@ changelog:
     summary: Refined matrix coverage.
   - date: 2026-09-22
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect, detect]
     maturity: primary
     note: Issues ephemeral JIT credentials so agents hold zero standing privileges; an MCP tool broker evaluates each tool request at runtime and on-behalf-of policies tie agent actions back to human privilege boundaries; trust scoring and SIEM telemetry surface anomalous agent behavior.
     source: { url: https://www.britive.com/platform/agentic-ai-identity-security, tier: official, title: Britive agentic AI identity security page, accessed: 2026-09-22, origin: agent, quote: "Every tool call an agent makes through Model Context Protocol is intercepted and authorized before it runs." }
+  - asset: ai-traffic
+    functions: [protect]
+    maturity: secondary
+    note: "An MCP gateway gives agents a single MCP endpoint, shows each identity only the tools it may use, and authorizes each tool call and brokers its credentials before the call runs."
+    source: { url: https://www.britive.com/use-cases/secure-ai-agent-tool-access-mcp-gateway, tier: official, title: "Britive MCP Gateway", accessed: 2026-12-30, origin: agent, quote: "Every tool invocation is intercepted at the gateway and evaluated against Britive policy before anything runs." }
 primary_cell: { asset: ai-agent-identities, function: protect }

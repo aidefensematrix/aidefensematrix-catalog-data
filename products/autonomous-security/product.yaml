@@ -35,6 +35,8 @@ changelog:
     summary: "Corrected matrix coverage (erratum): the AI agent identities row now records access control. Updated coverage source citations."
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
@@ -46,4 +48,9 @@ matrix_coverage:
     maturity: secondary
     note: Controls agent access to tools and systems through managed identities, secure gateways, and a token vault.
     source: { url: "https://a16y.ai/#secure-mcp", tier: official, title: Autonomous Security secure MCP, accessed: 2026-10-05, origin: agent, quote_unavailable: "JS-rendered tab content, confirmed in a rendered browser (2026-10)" }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: "An MCP gateway runs scanned MCP servers and applies tool policy to each call. An inline layer for LiteLLM inspects prompts and responses and detects prompt injection and sensitive data."
+    source: { url: https://a16y.ai/mcp-gateway, tier: official, title: "Autonomous Security MCP Gateway", accessed: 2026-12-30, origin: agent, quote: "The same guardrails, DLP and policies cover MCP traffic and LLM traffic." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }
