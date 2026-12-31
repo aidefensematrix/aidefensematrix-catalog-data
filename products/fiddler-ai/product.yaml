@@ -22,7 +22,7 @@ acquisition:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.fiddler.ai/security, tier: official, title: Fiddler AI Security, accessed: 2026-06-13, origin: reviewed, quote: "SOC 2 Type II report covers the trust services categories of security, confidentiality, and availability and is audited annually." }
-last_reviewed: 2026-12-19
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Fiddler documentation.
@@ -30,6 +30,8 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages.
   - date: 2026-12-19
     summary: Recorded the pending acquisition by CrowdStrike, announced 2026-11-03.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -37,8 +39,8 @@ matrix_coverage:
     note: Fiddler Guardrails screen prompts and responses in real time, blocking harmful or jailbreaking content across eleven safety dimensions, detecting and redacting PII and PHI, and flagging hallucinated RAG responses.
     source: { url: https://docs.fiddler.ai/product-guide/llm-monitoring/guardrails, tier: official, title: Fiddler Guardrails documentation, accessed: 2026-07-05, origin: agent, quote: "For PII/PHI moderation, Fiddler Guardrails use the Centor Model for PII/PHI, which detects, flags, and redacts PII leakage in both user inputs and model responses." }
   - asset: ai-coding-orchestration-tools
-    functions: [detect]
+    functions: [govern, detect]
     maturity: secondary
-    note: Agentic observability traces multi-agent systems through OpenTelemetry and framework integrations, evaluating and monitoring agent behavior for safety and quality in development and production.
-    source: { url: https://www.fiddler.ai/agentic-observability, tier: official, title: Fiddler agentic observability page, accessed: 2026-11-02, origin: agent, quote: "Fiddler delivers end-to-end Agentic Observability, giving enterprises complete visibility from the full application down to every tool call." }
+    note: "Agentic observability traces multi-agent systems through OpenTelemetry and framework integrations, and evaluates and monitors agent behavior for safety and quality in development and production. Evaluation and policy outcomes become audit evidence aligned with NIST AI RMF and the EU AI Act."
+    source: { url: https://www.fiddler.ai/agentic-observability, tier: official, title: Fiddler agentic observability page, accessed: 2026-12-30, origin: agent, quote: "Fiddler delivers end-to-end Agentic Observability, giving enterprises complete visibility from the full application down to every tool call." }
 primary_cell: { asset: runtime-ai-data, function: protect }

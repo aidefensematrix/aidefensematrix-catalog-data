@@ -16,7 +16,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.nudgesecurity.com/trust-center, tier: official, title: Nudge Security trust center, accessed: 2026-07-27, origin: agent, quote: "already SOC 2 type II certified" }
-last_reviewed: 2026-10-03
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-27
     summary: Added to the catalog from the Nudge Security documentation. AI agent discovery is offered as a research preview per the vendor feature page.
@@ -28,16 +28,18 @@ changelog:
     summary: Updated the product link and refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
-    functions: [identify]
+    functions: [govern, identify]
     maturity: primary
-    note: Builds a historical and continuous inventory of AI apps and the accounts behind them using email-based discovery, an identity provider integration, and a browser extension, covering tools adopted before deployment.
-    source: { url: https://www.nudgesecurity.com/use-cases/ai-security-3, tier: official, title: Nudge Security AI security and governance use case, accessed: 2026-11-09, origin: agent, quote: "Our patented email-based discovery surfaces all AI apps and accounts, even those created before Nudge Security was deployed." }
+    note: "Builds a historical and continuous inventory of AI apps and accounts using email-based discovery, an identity provider integration, and a browser extension. Each app has an approval status such as approved, in review, or not permitted, which feeds an employee app directory."
+    source: { url: https://www.nudgesecurity.com/use-cases/ai-security-3, tier: official, title: Nudge Security AI security and governance use case, accessed: 2026-12-30, origin: agent, quote: "Our patented email-based discovery surfaces all AI apps and accounts, even those created before Nudge Security was deployed." }
   - asset: ai-agent-identities
-    functions: [identify, detect]
+    functions: [identify, detect, respond]
     maturity: secondary
-    note: "Discovers agents built on agentic platforms and records each creator, platform, permissions, connected resources, and approval status. Raises findings for risks such as public exposure, excessive permissions, hardcoded credentials, and departed creators. Offered as a research preview."
+    note: "Discovers agents on agentic platforms with creator, permissions, and connected resources, and flags public exposure, excess permissions, hardcoded credentials, and departed creators. Admins can revoke OAuth grants to cut off a breached app. Agent discovery is offered as a research preview."
     source: { url: https://www.nudgesecurity.com/features/ai-agent-discovery, tier: official, title: Nudge Security AI agent discovery feature page, accessed: 2026-12-30, origin: agent, quote: "For every agent Nudge Security finds, you get who built it, which platform it runs on, when it was created, what it connects to, what permissions it holds" }
   - asset: runtime-ai-data
     functions: [detect, protect]
@@ -45,8 +47,8 @@ matrix_coverage:
     note: Watches what employees send to AI tools through the browser extension, flagging file uploads, copy and paste of sensitive content, and API key exposure, and applies AI use policies in the browser while allowing risky app-to-AI data integrations to be revoked.
     source: { url: https://www.nudgesecurity.com/use-cases/ai-security-3, tier: official, title: Nudge Security AI security and governance use case, accessed: 2026-11-09, origin: agent, quote: "Monitor AI chatbot conversations for sensitive data" }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect]
+    functions: [govern, identify, protect]
     maturity: adjacent
-    note: Surfaces the integration paths that give AI tools access to business data, including OAuth grants, API connections, and MCP connections into critical SaaS apps, and lets an administrator revoke a risky grant so the connected tool loses access.
-    source: { url: https://www.nudgesecurity.com/use-cases/ai-security-3, tier: official, title: Nudge Security AI security and governance use case, accessed: 2026-11-09, origin: agent, quote: "our API connections into your other critical SaaS apps discovers app-to-app integrations that allow AI tools access to your data, including MCP connections" }
+    note: "Shows the OAuth grants, API connections, and MCP connections that give AI tools access to business data, and lets an administrator revoke a risky grant. The inventory records whether each AI agent is approved, allowed, in review, or not permitted."
+    source: { url: https://www.nudgesecurity.com/use-cases/ai-security-3, tier: official, title: Nudge Security AI security and governance use case, accessed: 2026-12-30, origin: agent, quote: "our API connections into your other critical SaaS apps discovers app-to-app integrations that allow AI tools access to your data, including MCP connections" }
 primary_cell: { asset: ai-traffic, function: identify }

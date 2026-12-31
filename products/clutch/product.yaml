@@ -23,7 +23,7 @@ acquisition:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001]
   source: { url: https://www.clutch.security/trust-center, tier: official, title: Clutch Security Trust Center, accessed: 2026-06-13, origin: reviewed, quote: "Our certifications include: SOC 2 Type II and ISO 27001" }
-last_reviewed: 2026-12-29
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-07
     summary: Verified details from primary and press sources and recorded the Series A funding and founding.
@@ -31,12 +31,14 @@ changelog:
     summary: Refined matrix coverage.
   - date: 2026-12-29
     summary: Recorded the pending acquisition by Palo Alto Networks, announced 2026-12-17.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect, respond]
     maturity: primary
-    note: "Discovers and inventories non-human identities and AI agents, manages their lifecycle, scores posture and risk, and detects and responds to threats."
-    source: { url: https://www.clutch.security/nhi/discovery, tier: official, title: Clutch discovery and inventory, accessed: 2026-06-07, origin: reviewed, quote: "With Clutch, you can finally see the full picture of your digital Non-Human Identity ecosystem, enabling you to secure your NHIs everywhere" }
+    note: "Discovers and inventories non-human identities and AI agents, manages their lifecycle, scores posture and risk, and detects threats. In an agent incident, teams can revoke compromised credentials and disable the access of the agent."
+    source: { url: https://www.clutch.security/nhi/discovery, tier: official, title: Clutch discovery and inventory, accessed: 2026-12-30, origin: agent, quote: "With Clutch, you can finally see the full picture of your digital Non-Human Identity ecosystem, enabling you to secure your NHIs everywhere" }
   - asset: runtime-ai-data
     functions: [identify, protect]
     maturity: secondary

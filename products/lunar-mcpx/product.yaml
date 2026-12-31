@@ -20,7 +20,7 @@ acquisition:
   post_acquisition_status: folded
   new_name: Boomi MCP Gateway
   source: { url: https://boomi.com/resources/resources-library/lunar-dev-boomi/, tier: official, title: Boomi Announces Intent to Acquire Lunar.dev, accessed: 2026-09-22, origin: agent }
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Lunar.dev documentation.
@@ -36,6 +36,8 @@ changelog:
     summary: Updated matrix coverage notes.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]
@@ -53,8 +55,8 @@ matrix_coverage:
     note: The enterprise edition inspects MCP requests and responses inline to redact sensitive data before it leaves the deployment environment.
     source: { url: https://boomi.com/platform/ai-gateway/, tier: official, title: Boomi AI Gateway, accessed: 2026-10-26, origin: agent, quote: "Detect and redact sensitive data, including PII, in every request before it reaches a model, and in every response before it reaches your users." }
   - asset: ai-traffic
-    functions: [protect, detect]
+    functions: [govern, protect, detect]
     maturity: primary
-    note: "MCP gateway puts many MCP servers behind one endpoint and enforces per-agent access to tools. A usage dashboard lets security teams monitor MCP traffic and failed calls."
+    note: "MCP gateway puts many MCP servers behind one endpoint and enforces per-agent access to tools. An organizational catalog records the servers that admins reviewed and approved, with sandbox risk scores and reasons. A usage dashboard shows MCP traffic and failed calls."
     source: { url: https://help.boomi.com/docs/Atomsphere/AIGateway/MCPGateway/mcpx_overview, tier: official, title: "MCP Gateway Boomi Documentation", accessed: 2026-12-30, origin: agent, quote: "MCP Gateway provides a single point of control with full visibility into all traffic and enforceable policies on how tools are accessed, configured, and used." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

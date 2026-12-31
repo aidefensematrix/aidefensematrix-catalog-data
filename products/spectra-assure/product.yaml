@@ -22,11 +22,13 @@ changelog:
     summary: Added to the catalog from the ReversingLabs documentation.
   - date: 2026-12-30
     summary: Updated the product URL, added self-hosted deployment, added Protect to the AI model row, added orchestration tools coverage, and recorded SOC 2 Type 2.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-model
-    functions: [detect, identify, protect]
+    functions: [govern, detect, identify, protect]
     maturity: primary
-    note: Identifies AI and ML model files in analyzed software and lists them in an ML-BOM, scans them for malware, backdoors, and unsafe serialization, and applies policy gates that stop risky models before adoption or release. Reports include red-team scores for selected public models.
+    note: "Lists AI and ML model files in an ML-BOM, scans them for malware, backdoors, and unsafe serialization, and applies policy gates before adoption or release. Each model evaluation decision has a report behind it, with red-team scores for selected public models and an approval trail for auditors."
     source: { url: https://www.reversinglabs.com/solutions/ai-supply-chain-security, tier: official, title: Spectra Assure AI supply chain security, accessed: 2026-12-30, origin: agent, quote: "Detect malware, backdoors, data poisoning, and supply chain risks in models, dependencies, agent artifacts, and APIs." }
   - asset: ai-coding-orchestration-tools
     functions: [detect]

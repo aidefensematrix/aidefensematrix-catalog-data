@@ -28,11 +28,13 @@ changelog:
     summary: Added identify and protect to the AI agent identities row and protect to the runtime AI data row.
   - date: 2026-12-30
     summary: Added coverage rows for AI coding and orchestration tools and for AI traffic.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect, detect, respond]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: Inventories agents and other non-human identities, records and baselines what each agent does, blocks actions or limits agents to read-only access by policy, and lets teams revoke access or route findings through SIEM, SOAR, and ITSM.
+    note: "Inventories agents and other non-human identities, baselines what each agent does, and blocks actions or limits agents to read-only access. Teams can revoke tokens, quarantine identities, or route findings to SIEM, SOAR, and ITSM. Findings map to EU AI Act and ISO 42001 controls as audit evidence."
     source: { url: https://vorlon.io/platform, tier: official, title: Vorlon platform overview, accessed: 2026-12-30, origin: agent, quote: "Monitor every AI agent action, detect integration layer threats, and secure the data between agents and enterprise systems in real time." }
   - asset: runtime-ai-data
     functions: [protect, detect]
