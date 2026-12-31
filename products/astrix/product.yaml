@@ -30,11 +30,13 @@ changelog:
     summary: Updated the post-acquisition status and the product link, and pointed the Astrix sources at archived copies of the Astrix pages.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect, respond]
     maturity: primary
-    note: "Discovers and inventories agents and non-human identities without an agent install, and manages their posture and lifecycle. Its threat detection flags compromised identities and AI agent misuse, then rotates or revokes the affected credentials."
+    note: "Discovers and inventories agents and non-human identities, and manages their posture and lifecycle. Access policies allow, flag, or block agent actions before they run, with short-lived credentials. Threat detection flags compromised identities and agent misuse, then rotates or revokes credentials."
     source: { url: https://web.archive.org/web/20260917100347/https://astrix.security/product/, tier: official, title: "Astrix product overview (archived 2026-09-17)", accessed: 2026-12-30, origin: agent, quote: "Identify and remediate AI agents and NHIs with excessive privileges, vulnerable configurations, abnormal activity, and policy violations." }
   - asset: runtime-ai-data
     functions: [identify, detect]

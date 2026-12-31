@@ -25,10 +25,17 @@ changelog:
     summary: Refined matrix coverage.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [govern, identify, protect, respond]
     maturity: primary
     note: "Acts as an OAuth 2.1 authorization server for AI agents and MCP servers, issuing scoped tokens, enforcing per-tool scopes, and logging agent actions. Employees request agent clients, and the product records who approved or denied each and why. Revoking an agent stops it immediately."
     source: { url: https://docs.descope.com/agentic-identity-hub, tier: official, title: Descope Agentic Identity Hub documentation, accessed: 2026-12-30, origin: agent, quote: "It covers every agent that calls your APIs, every tool your agents use, and every credential those tools need." }
+  - asset: ai-traffic
+    functions: [protect]
+    maturity: secondary
+    note: "An agent gateway in early access sits between agents and the MCP servers and APIs behind it. Policy decides which agents and users can reach the gateway and each route, and a denied call does not reach the service."
+    source: { url: https://docs.descope.com/agentic-identity-hub, tier: official, title: "Agentic Identity Hub, Descope Documentation", accessed: 2026-12-30, origin: agent, quote: "Create a Descope Agent Gateway, give agents its one URL, and add a route for each MCP server or API behind it." }
 primary_cell: { asset: ai-agent-identities, function: protect }

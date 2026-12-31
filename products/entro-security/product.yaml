@@ -21,7 +21,7 @@ acquisition:
   post_acquisition_status: rebranded
   new_name: SailPoint Entro
   source: { url: https://www.sailpoint.com/products/agentic-ai-security, tier: official, title: SailPoint Entro product page, accessed: 2026-10-31, origin: agent }
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the Entro Security documentation.
@@ -33,10 +33,17 @@ changelog:
     summary: Updated a matrix coverage source citation.
   - date: 2026-10-31
     summary: Recorded the product name SailPoint Entro and updated the product link to the SailPoint product page.
+  - date: 2026-12-30
+    summary: Added AI coding and orchestration tools coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, detect]
     maturity: primary
     note: Discovers AI agents, non-human identities, and their secrets, continuously monitors agent behavior and intent for anomalies and threats, and attributes each identity to a human owner.
     source: { url: https://www.sailpoint.com/products/agentic-ai-security, tier: official, title: SailPoint agentic AI security, accessed: 2026-10-05, origin: agent, quote: "Because agent actions flow through NHIs, we detect behavioral anomalies directly at the identity layer." }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify]
+    maturity: secondary
+    note: "Inventories the AI agents and MCP servers in use across cloud, SaaS, development, and endpoint environments, including unapproved ones, and links them to owners."
+    source: { url: https://www.sailpoint.com/products/agentic-ai-security, tier: official, title: "Secure Agentic AI, SailPoint", accessed: 2026-12-30, origin: agent, quote: "Expose Shadow AI and unmanaged NHIs with a complete agent and MCP inventory across your Cloud, SaaS, SDLC, and endpoints." }
 primary_cell: { asset: ai-agent-identities, function: detect }

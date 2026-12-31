@@ -33,6 +33,8 @@ changelog:
     summary: Updated the deployment options and the vendor and status source citations.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect]
@@ -44,4 +46,9 @@ matrix_coverage:
     maturity: secondary
     note: "The AgentLink companion hosts MCP servers that turn SaaS APIs into tools, applies guardrails to each action, and reports tool usage and anomalies. AgenShield scans the skills, plugins, and MCP servers agents load, records an approve or deny decision for each, and blocks denied ones on all devices."
     source: { url: https://agen.co/identity, tier: official, title: Agen.co identity foundation page, accessed: 2026-12-30, origin: agent, quote: "Your APIs become governed MCP tools with policy, identity, and audit built in." }
+  - asset: ai-traffic
+    functions: [identify, protect, detect, respond]
+    maturity: primary
+    note: "Reads identity provider grants to list connected AI apps and flags those without IT approval, which an admin can then block. An MCP gateway checks each tool call by person, agent, and operation, and flags calls that break the usual pattern of an agent."
+    source: { url: https://agen.co/policy-engine, tier: official, title: "AI Agent Policy Engine: A Verdict on Every Action, Agen.co", accessed: 2026-12-30, origin: agent, quote: "The policy engine runs inside the Agen.co MCP gateway. Before a call reaches the app, the engine decides it." }
 primary_cell: { asset: ai-agent-identities, function: protect }

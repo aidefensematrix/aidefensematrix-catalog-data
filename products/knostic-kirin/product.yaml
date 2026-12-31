@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://security.knostic.ai/, tier: official, title: Knostic Trust Center, accessed: 2026-06-13, origin: reviewed, quote: "SOC 2 Type 2" }
-last_reviewed: 2026-06-13
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-07
     summary: Verified details and sources; set the product name to Knostic Kirin (company Knostic) and corrected the URL and category.
@@ -27,6 +27,8 @@ changelog:
     summary: Added a company-level SOC 2 Type 2 attestation cited to the Knostic trust center.
   - date: 2026-10-12
     summary: Refreshed source citations.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
@@ -43,4 +45,9 @@ matrix_coverage:
     maturity: secondary
     note: "Redacts and guards sensitive data inside the coding agent against prompt injection and oversharing."
     source: { url: https://www.knostic.ai/kirin, tier: official, title: "Kirin guards sensitive data inside the agent", accessed: 2026-10-12, origin: agent, quote: "Kirin automatically redacts and guards sensitive data inside your agent." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: "An endpoint client watches network traffic for connections to AI services and reports shadow AI use such as browser chatbots, local models, and unapproved model APIs."
+    source: { url: https://www.knostic.ai/pricing, tier: official, title: "Pricing - Knostic", accessed: 2026-12-30, origin: agent, quote: "watches network traffic for connections to AI services, picking up shadow AI use like browser chatbots, local LLMs, or unsanctioned LLM APIs." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

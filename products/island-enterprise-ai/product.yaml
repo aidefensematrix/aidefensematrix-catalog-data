@@ -23,6 +23,8 @@ changelog:
     summary: Added to the catalog from the Island documentation.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -32,7 +34,7 @@ matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect, respond]
     maturity: secondary
-    note: "Discovers MCP servers, skills, hooks, and extensions on endpoints, including those used by coding agents. Flags unapproved skills and malicious MCP servers, with threat intelligence to spot compromised ones. A flagged component can be removed from the endpoint where it was found."
+    note: "Discovers MCP servers, skills, hooks, and extensions on endpoints, including those coding agents use. Flags unapproved skills and malicious MCP servers, using threat intelligence. An agent cannot run a skill flagged as unapproved, and a flagged component can be removed from its endpoint."
     source: { url: https://www.island.io/ai, tier: official, title: Island Enterprise AI page, accessed: 2026-12-30, origin: agent, quote: "Discovers every MCP server, skill, and extension running on the endpoint, and removes the ones flagged as risky." }
   - asset: ai-agent-identities
     functions: [identify, protect, detect]

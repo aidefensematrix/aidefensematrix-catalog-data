@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, SOC 3]
   source: { url: https://www.firetail.ai/blog/firetail-completes-hipaa-compliance-program-and-self-attestation, tier: official, title: "FireTail completes HIPAA compliance program and self-attestation", accessed: 2026-12-30, origin: agent, quote: "Our SOC 3 report is available on request. Our SOC 2 Type 2 report is available under NDA." }
-last_reviewed: 2026-06-24
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-24
     summary: Added to the catalog from the FireTail documentation.
@@ -25,6 +25,8 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect]
@@ -36,4 +38,9 @@ matrix_coverage:
     maturity: secondary
     note: Detects and helps block prompt injection, sensitive-data leaks, supply-chain risk, and system-prompt exposure with automated threat detection, policy enforcement, and real-time alerts.
     source: { url: https://www.firetail.ai/ai-security, tier: official, title: FireTail AI security page, accessed: 2026-11-02, origin: agent, quote: "FireTail discovers every one, flags risky prompts and sensitive data before they leave, and enforces your AI policies." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: primary
+    note: "A browser extension, workspace connections, and an endpoint agent find the AI platforms employees use, approved or not, and show who uses each one and how much."
+    source: { url: https://www.firetail.ai/shadow-ai-discovery, tier: official, title: "Shadow AI Detection and Discovery, FireTail", accessed: 2026-12-30, origin: agent, quote: "See each AI platform your people use and the capabilities it offers." }
 primary_cell: { asset: ai-model, function: identify }

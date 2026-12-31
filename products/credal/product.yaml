@@ -33,6 +33,8 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, protect]
@@ -44,4 +46,9 @@ matrix_coverage:
     maturity: secondary
     note: Detects sensitive data and redacts or blocks it from leaving the platform or customer VPC, with full audit logging of every agent action and data access.
     source: { url: https://www.credal.ai/security, tier: official, title: Credal security page, accessed: 2026-06-24, origin: reviewed, quote: "Automatically detect and either redact or block sensitive data from leaving Credal or your VPC depending on setup." }
+  - asset: ai-traffic
+    functions: [identify, protect]
+    maturity: primary
+    note: "An MCP gateway between agents and company systems authenticates each tool call, checks it against policy, and can require human approval. A registry lists the MCP servers behind it with their versions and who can use them."
+    source: { url: https://credal.ai/products/mcp-platform, tier: official, title: "MCP Gateway for Enterprise AI Agents, Credal", accessed: 2026-12-30, origin: agent, quote: "sits between your agents and your systems, so every MCP tool call is authenticated, checked against policy and logged." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

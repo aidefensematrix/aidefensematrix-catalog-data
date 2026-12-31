@@ -27,6 +27,8 @@ changelog:
     summary: Updated the compliance list to match the current certifications page.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI agent identity and AI traffic coverage.
 matrix_coverage:
   - asset: training-data
     functions: [govern, identify, protect]
@@ -43,4 +45,14 @@ matrix_coverage:
     maturity: secondary
     note: "AI security posture management assesses AI risk and flags model and agent vulnerabilities and unusual access. AI risk assessments aligned to the EU AI Act and NIST AI RMF cover models and AI vendors, with approvals and an audit trail for each decision."
     source: { url: https://bigid.com/ai-security-governance/, tier: official, title: BigID AI Security and Governance Platform, accessed: 2026-12-30, origin: agent, quote: "Assess AI risk across models, agents, prompts, data, access, usage, ownership, and policy violations." }
+  - asset: ai-agent-identities
+    functions: [identify, protect]
+    maturity: secondary
+    note: "Finds AI agents, service accounts, and machine identities, maps the permissions they inherit and the sensitive data they can reach, and helps teams cut excessive access to least privilege."
+    source: { url: https://bigid.com/solutions/ai-access-governance/, tier: official, title: "BigID AI Access Governance page", accessed: 2026-12-30, origin: agent, quote: "Find AI agents, copilots, assistants, workflows, applications, APIs, service accounts, and machine identities that create AI access paths." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: "Finds unauthorized AI tools, copilots, models, and agents in use across the enterprise and links that activity to sensitive data, users, and owners."
+    source: { url: https://bigid.com/shadow-ai/, tier: official, title: "BigID shadow AI page", accessed: 2026-12-30, origin: agent, quote: "BigID helps discover shadow AI by identifying hidden AI tools, models, copilots, prompts, agents, datasets, and workflows" }
 primary_cell: { asset: training-data, function: protect }

@@ -31,11 +31,13 @@ changelog:
     summary: Added AI traffic coverage.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect, respond]
     maturity: primary
-    note: "Issues OAuth 2.1 tokens to AI agents, enforces access policy on every MCP request, and brokers credentials so that agents do not store them. Reports list blocked and failed MCP requests by user, client, and server. A kill switch revokes the session of one agent, which ends its access to MCP servers."
+    note: "Discovers workloads that need access, issues OAuth 2.1 tokens to AI agents, and enforces policy on every MCP request, brokering credentials so that agents do not store them. Reports list blocked and failed MCP requests by user, client, and server. A kill switch revokes the session of one agent."
     source: { url: https://aembit.io/blog/aembit-iam-for-agentic-ai-is-now-generally-available/, tier: official, title: Aembit IAM for Agentic AI is GA, accessed: 2026-12-30, origin: agent, quote: "Blended Identity also enforces per-user credential isolation." }
   - asset: ai-coding-orchestration-tools
     functions: [protect]

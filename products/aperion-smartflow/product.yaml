@@ -20,6 +20,8 @@ changelog:
     summary: Added to the catalog from the APERION documentation.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI model coverage.
 matrix_coverage:
   - asset: ai-traffic
     functions: [govern, identify, protect, detect]
@@ -41,4 +43,9 @@ matrix_coverage:
     maturity: secondary
     note: "Inspects prompts against policy, redacts sensitive content before it reaches a model, and blocks chosen data categories from reaching unsanctioned tools."
     source: { url: https://aperion.ai/solutions-shadow-ai/, tier: official, title: APERION shadow AI solution page, accessed: 2026-12-30, origin: agent, quote: "Redact sensitive content inline before it reaches a model rather than refusing the request outright." }
+  - asset: ai-model
+    functions: [identify]
+    maturity: adjacent
+    note: "Catalogs each model that it routes traffic to in an inventory with risk classification, validation status, and lifecycle tracking for examiners."
+    source: { url: https://aperion.ai/solutions-examination-readiness/, tier: official, title: "AI Regulatory Examination Readiness, FINRA 3110, FFIEC, EU AI Act, APERION", accessed: 2026-12-30, origin: agent, quote: "Automated AI model inventory with risk classification, validation status, outcomes monitoring, and lifecycle tracking." }
 primary_cell: { asset: ai-traffic, function: protect }
