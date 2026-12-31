@@ -16,7 +16,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, CSA STAR Level 1]
   source: { url: https://trust.newcore.com/, tier: official, title: "NewCore Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type II Annually audited. Controls span security, availability, and confidentiality." }
-last_reviewed: 2026-07-05
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-05
     summary: Added to the catalog from the NewCore documentation.
@@ -28,10 +28,12 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect, govern]
+    functions: [identify, protect, respond]
     maturity: primary
-    note: Continuously discovers and maps every human, machine, and agent identity across the enterprise, provisions agents with least-privilege access before they operate, and governs the full issue-to-revoke lifecycle.
-    source: { url: https://newcore.com/platform/secure, tier: official, title: NewCore Secure AI Agent Access Management, accessed: 2026-10-26, origin: agent, quote: "Replace standing credentials with short-lived, task-scoped access." }
+    note: "Discovers and maps human, machine, and agent identities with their owners. Gives agents short-lived, task-scoped access capped at the permissions of the person they act for, and checks each tool call against policy. An owner or admin can cut off a compromised agent."
+    source: { url: https://newcore.com/platform/secure, tier: official, title: NewCore Secure AI Agent Access Management, accessed: 2026-12-30, origin: agent, quote: "Replace standing credentials with short-lived, task-scoped access." }
 primary_cell: { asset: ai-agent-identities, function: protect }

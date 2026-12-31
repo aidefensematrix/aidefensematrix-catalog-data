@@ -20,11 +20,13 @@ changelog:
     summary: Added to the catalog from the ProofLayer documentation.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [detect, protect, govern]
+    functions: [detect, protect, govern, respond]
     maturity: primary
-    note: "The scanner audits MCP servers and agent skills before they are installed. The runtime library wraps agent frameworks or proxies MCP calls, scores each call, and can warn, block, or kill it. Its compliance reports map evidence to NIST AI RMF, the EU AI Act, SOC 2, and HIPAA."
+    note: "Audits MCP servers and agent skills before installation. The runtime library wraps agent frameworks or proxies MCP calls, scores each call, and can warn on it, block it, or terminate the MCP server on a critical threat. Compliance reports map evidence to NIST AI RMF, the EU AI Act, SOC 2, and HIPAA."
     source: { url: https://github.com/sinewaveai/prooflayer-rules, tier: official, title: prooflayer-rules repository, accessed: 2026-12-30, origin: agent, quote: "scans agent inputs, tool descriptions, tool calls, state updates, outputs, streams, and handoffs" }
   - asset: ai-generated-code
     functions: [detect]

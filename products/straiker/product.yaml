@@ -16,7 +16,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001, PCI DSS]
   source: { url: https://trust.straiker.ai/, tier: official, title: "Straiker Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 ISO 27001:2022 PCI DSS" }
-last_reviewed: 2026-12-29
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-07
     summary: "Verified details from primary and press sources; mapped the Discover, Ascend, and Defend modules to matrix coverage."
@@ -26,20 +26,22 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages and updated the AI Agent Identities source.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: "Discover AI inventories agents and tools; Defend AI screens agentic app traffic inline."
-    source: { url: https://www.straiker.ai/products/discover-ai, tier: official, title: Straiker Discover AI product page, accessed: 2026-06-07, origin: reviewed, quote: "Discover AI Enables AI agent discovery, tool monitoring, and MCP visibility to support governance and security at scale." }
+    note: "Discover AI inventories agents and tools, and Defend AI screens agentic app traffic inline. Operators can suspend, isolate, or shut down a compromised agent. Testing and monitoring results are mapped to NIST AI RMF and EU AI Act requirements as audit evidence."
+    source: { url: https://www.straiker.ai/products/discover-ai, tier: official, title: Straiker Discover AI product page, accessed: 2026-12-30, origin: agent, quote: "Discover AI Enables AI agent discovery, tool monitoring, and MCP visibility to support governance and security at scale." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: primary
     note: "Defend AI guardrails inspect prompts, responses, and tool calls and block threats at runtime."
     source: { url: https://www.straiker.ai/products/defend-ai, tier: official, title: Straiker Defend AI product page, accessed: 2026-12-29, origin: agent, quote: "Detect and block prompt injection, data exfiltration, remote code execution, and tool misuse." }
   - asset: ai-agent-identities
-    functions: [identify, detect]
+    functions: [identify, detect, respond]
     maturity: secondary
-    note: "Discover AI links agents to owners, identities, permissions, and OAuth grants, and follows changes in access and activity that deviate from assigned goals or policies."
-    source: { url: https://www.straiker.ai/products/discover-ai, tier: official, title: Straiker Discover AI product page, accessed: 2026-12-29, origin: agent, quote: "Make agentic identity visible: who owns an agent, who it acts for, and what it can reach." }
+    note: "Discover AI links agents to owners, identities, permissions, and OAuth grants, and follows changes in access and activity that deviate from assigned goals or policies. Operators can revoke the access a compromised agent has to tools, data, and APIs."
+    source: { url: https://www.straiker.ai/products/discover-ai, tier: official, title: Straiker Discover AI product page, accessed: 2026-12-30, origin: agent, quote: "Make agentic identity visible: who owns an agent, who it acts for, and what it can reach." }
 primary_cell: { asset: runtime-ai-data, function: protect }

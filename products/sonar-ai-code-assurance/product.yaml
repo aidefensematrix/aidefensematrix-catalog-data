@@ -23,10 +23,12 @@ changelog:
     summary: Added to the catalog from the Sonar AI Code Assurance documentation.
   - date: 2026-12-30
     summary: Added ISO 27001 to the compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-generated-code
-    functions: [protect, detect]
+    functions: [govern, protect, detect, respond]
     maturity: primary
-    note: AI Code Assurance tags AI-generated code and runs it through an AI-qualified quality gate that enforces quality and security standards before it reaches production, with AI CodeFix proposing one-click fixes for the issues found.
-    source: { url: https://www.sonarsource.com/solutions/ai/ai-code-assurance/, tier: official, title: AI Code Assurance, accessed: 2026-06-23, origin: reviewed, quote: "By enforcing high standards of quality and security, it guides developers through a thorough validation process, ensuring AI generated code is fully understood and verified before reaching production" }
+    note: "Labels projects that contain AI-generated code and applies a quality gate the organization has qualified for AI code. A failed gate blocks the pull request, AI CodeFix proposes fixes, and a status label and badge show which projects meet the AI code standard."
+    source: { url: https://www.sonarsource.com/solutions/ai/ai-code-assurance/, tier: official, title: AI Code Assurance, accessed: 2026-12-30, origin: agent, quote: "By enforcing high standards of quality and security, it guides developers through a thorough validation process, ensuring AI generated code is fully understood and verified before reaching production" }
 primary_cell: { asset: ai-generated-code, function: protect }

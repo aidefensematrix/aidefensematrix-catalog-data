@@ -21,7 +21,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://a16y.ai/legal/security, tier: official, title: "Autonomous Security security page", accessed: 2026-12-30, origin: agent, quote: "Autonomous Security is SOC 2 Type II compliant." }
-last_reviewed: 2026-07-16
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Autonomous Security documentation; the vendor rebranded from MCPTotal in May 2026.
@@ -37,20 +37,22 @@ changelog:
     summary: Added compliance attestations.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: Discovers installed agents and MCP servers across workstations, hosts MCP servers in sandboxed cloud workspaces backed by a vetted pre-scanned catalog, intercepts MCP traffic to block prompt injection and rogue MCP servers, and enforces centralized runtime policies with audit trails.
-    source: { url: https://a16y.ai/#runtime-enforcement, tier: official, title: "Enterprise Agentic Security Platform, Autonomous", accessed: 2026-10-05, origin: agent, quote_unavailable: "JS-rendered tab content, confirmed in a rendered browser (2026-10)" }
+    note: "Discovers agents, MCP servers, and skills on workstations. Runs MCP servers from a pre-scanned catalog in sandboxed cloud workspaces. Blocks prompt injection and rogue MCP servers, and enforces runtime policies with audit trails. Quarantines a blocked skill on a device so agents stop loading it."
+    source: { url: https://a16y.ai/#runtime-enforcement, tier: official, title: "Enterprise Agentic Security Platform, Autonomous", accessed: 2026-12-30, origin: agent, quote_unavailable: "JS-rendered tab content, confirmed in a rendered browser (2026-10)" }
   - asset: ai-agent-identities
     functions: [protect]
     maturity: secondary
     note: Controls agent access to tools and systems through managed identities, secure gateways, and a token vault.
     source: { url: "https://a16y.ai/#secure-mcp", tier: official, title: Autonomous Security secure MCP, accessed: 2026-10-05, origin: agent, quote_unavailable: "JS-rendered tab content, confirmed in a rendered browser (2026-10)" }
   - asset: ai-traffic
-    functions: [protect, detect]
+    functions: [protect, detect, respond]
     maturity: secondary
-    note: "An MCP gateway runs scanned MCP servers and applies tool policy to each call. An inline layer for LiteLLM inspects prompts and responses and detects prompt injection and sensitive data."
+    note: "An MCP gateway runs scanned MCP servers and applies tool policy to each call. An inline layer for LiteLLM inspects prompts and responses and detects prompt injection and sensitive data. Security teams can find an unapproved AI app in use and block it, which closes the app or stops the web visit."
     source: { url: https://a16y.ai/mcp-gateway, tier: official, title: "Autonomous Security MCP Gateway", accessed: 2026-12-30, origin: agent, quote: "The same guardrails, DLP and policies cover MCP traffic and LLM traffic." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

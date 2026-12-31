@@ -17,12 +17,14 @@ status:
 compliance_attestations:
   value: [SOC 2 Type II]
   source: { url: https://www.riscosity.com/security, tier: official, title: Riscosity security page, accessed: 2026-06-25, origin: reviewed, quote: "By being SOC 2 Type II compliant, we can assure our customers that we are committed to maintaining the highest standards of information security." }
-last_reviewed: 2026-06-25
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-25
     summary: Added to the catalog from the Riscosity documentation.
   - date: 2026-12-19
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -30,8 +32,8 @@ matrix_coverage:
     note: Detects and redacts or redirects sensitive fields in data flowing to AI vendors and chatbots, blocking flows that violate business rules or regulatory requirements before data leaves.
     source: { url: https://www.riscosity.com/use-cases, tier: official, title: Riscosity use cases, accessed: 2026-12-19, origin: agent, quote: "Know what data is being shared with AI vendors and chatbots, field by field, then act on it: redact in line, block, or redirect the flow." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify]
+    functions: [identify, respond]
     maturity: secondary
-    note: Automatically discovers and catalogs every AI vendor, model, and chatbot that applications and end-users communicate with, surfacing shadow AI.
-    source: { url: https://www.riscosity.com/use-cases, tier: official, title: Riscosity use cases, accessed: 2026-06-25, origin: reviewed, quote: "Discover the AI Vendors and Models your applications are communicating with." }
+    note: "Automatically discovers and catalogs every AI vendor, model, and chatbot that applications and end-users communicate with, surfacing shadow AI. Administrators can stop a misbehaving agent with a kill switch, which records who stopped it and when."
+    source: { url: https://www.riscosity.com/use-cases, tier: official, title: Riscosity use cases, accessed: 2026-12-30, origin: agent, quote: "Discover the AI Vendors and Models your applications are communicating with." }
 primary_cell: { asset: runtime-ai-data, function: protect }

@@ -35,22 +35,24 @@ changelog:
     summary: Recorded the completed acquisition by Proofpoint, which closed on 2026-12-28.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: Inventories AI systems including shadow AI, monitors AI usage, and enforces runtime guardrails via an in-path AI gateway across chatbots, custom LLMs, MCP, and agentic frameworks.
-    source: { url: https://www.varonis.com/platform/atlas-ai-security, tier: official, title: Varonis Atlas AI Security, accessed: 2026-11-09, origin: agent, quote: "If an agent reaches for data or tools outside that intent, Atlas blocks the action and alerts you in real time." }
+    note: "Inventories AI systems, including shadow AI, monitors use, and enforces runtime guardrails through an in-path gateway across chatbots, MCP, and agentic frameworks. Quarantines the identity behind a misbehaving agent. Assesses AI systems against the EU AI Act and ISO 42001 with evidence reports."
+    source: { url: https://www.varonis.com/platform/atlas-ai-security, tier: official, title: Varonis Atlas AI Security, accessed: 2026-12-30, origin: agent, quote: "If an agent reaches for data or tools outside that intent, Atlas blocks the action and alerts you in real time." }
   - asset: ai-model
     functions: [identify, detect]
     maturity: secondary
     note: AI security posture management and AI pen testing scan AI agents, chatbots, and models for vulnerabilities and misconfigurations.
     source: { url: https://www.varonis.com/platform/atlas-ai-security, tier: official, title: Varonis Atlas AI Security, accessed: 2026-11-09, origin: agent, quote: "Scan every agent, chatbot, and model for vulnerabilities and misconfigurations." }
   - asset: runtime-ai-data
-    functions: [protect, detect]
+    functions: [protect, detect, respond]
     maturity: secondary
-    note: The AI gateway inspects prompts and model responses in real time to detect and block sensitive-data leakage and malicious use.
-    source: { url: https://www.varonis.com/platform/atlas-ai-security, tier: official, title: Varonis Atlas AI Security, accessed: 2026-11-09, origin: agent, quote: "Prompt injection, jailbreaks, and sensitive data exfiltration are blocked, and every incident is alerted in real time." }
+    note: "The AI gateway inspects prompts and model responses in real time to detect and block sensitive data leakage and malicious use. An AI session that crosses a risk threshold is quarantined for up to 24 hours or until someone reviews it."
+    source: { url: https://www.varonis.com/platform/atlas-ai-security, tier: official, title: Varonis Atlas AI Security, accessed: 2026-12-30, origin: agent, quote: "Prompt injection, jailbreaks, and sensitive data exfiltration are blocked, and every incident is alerted in real time." }
   - asset: ai-traffic
     functions: [identify, protect, detect]
     maturity: secondary

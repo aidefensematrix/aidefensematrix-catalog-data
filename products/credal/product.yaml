@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.credal.ai/security, tier: official, title: Credal security page, accessed: 2026-07-16, origin: agent, quote: "All of Credal’s infrastructure, including its UI and API and chat integrations, is SOC 2 Type 2 compliant." }
-last_reviewed: 2026-07-16
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-24
     summary: Added to the catalog from the Credal documentation.
@@ -31,12 +31,14 @@ changelog:
     summary: Updated the status source citation.
   - date: 2026-12-19
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect]
+    functions: [govern, identify, protect]
     maturity: primary
-    note: Consolidates all agents and MCP servers into a registry admins manage, and enforces an org-level access policy that sets use, edit, and publish rights by team or role.
-    source: { url: https://credal.ai/products/agent-registry, tier: official, title: Agent Registry Credal, accessed: 2026-12-19, origin: agent, quote: "Control what agents can reach and who they act as, audit everything they touch, and test, version and budget every change." }
+    note: "Consolidates agents and MCP servers into a registry that admins manage, and enforces an access policy that sets use, edit, and publish rights by team or role. Admins publish one catalog of approved connectors and tools for each team."
+    source: { url: https://credal.ai/products/agent-registry, tier: official, title: Agent Registry Credal, accessed: 2026-12-30, origin: agent, quote: "Control what agents can reach and who they act as, audit everything they touch, and test, version and budget every change." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary

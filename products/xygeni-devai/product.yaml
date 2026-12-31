@@ -23,10 +23,12 @@ changelog:
     summary: Added to the catalog from the Xygeni DevAI documentation.
   - date: 2026-12-30
     summary: Added self-hosted deployment and the ISO 27001 attestation from the vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-generated-code
-    functions: [protect, detect]
+    functions: [protect, detect, respond]
     maturity: primary
-    note: In-IDE scanning of AI-generated and human-written code for vulnerabilities, secrets, and unsafe APIs, with automated fixes delivered as developers type.
-    source: { url: https://xygeni.io/dev-ai/, tier: official, title: Xygeni DevAI, accessed: 2026-07-05, origin: agent, quote: "It analyzes human and AI-generated code in real time, explains exploit paths, and delivers safe, automated fixes without breaking developer flow." }
+    note: "Scans AI-generated and human-written code in the IDE for vulnerabilities, secrets, and unsafe APIs, and proposes fixes as developers type. Guardrails in the CI pipeline block a merge when the findings break policy."
+    source: { url: https://xygeni.io/dev-ai/, tier: official, title: Xygeni DevAI, accessed: 2026-12-30, origin: agent, quote: "It analyzes human and AI-generated code in real time, explains exploit paths, and delivers safe, automated fixes without breaking developer flow." }
 primary_cell: { asset: ai-generated-code, function: detect }

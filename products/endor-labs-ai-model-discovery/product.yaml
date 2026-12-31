@@ -23,10 +23,12 @@ changelog:
     summary: Added to the catalog from the Endor Labs AI documentation.
   - date: 2026-12-30
     summary: Updated the description, product link, and AI model coverage note, and added hybrid deployment and the SOC 2 Type 2 attestation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-model
-    functions: [identify, detect]
+    functions: [govern, identify, detect]
     maturity: primary
-    note: Lists AI models found in source code from Hugging Face and commercial providers, scores widely used Hugging Face models on security, activity, popularity, and operational factors, and raises findings when a model scores low or is restricted by policy.
+    note: "Lists AI models found in source code from Hugging Face and commercial providers. Scores Hugging Face models on security, license, activity, and popularity so teams can decide whether to adopt one, and raises findings when a model scores low or is restricted by policy."
     source: { url: https://docs.endorlabs.com/secure-ai-coding/ai-model-discovery/ai-model-findings, tier: official, title: Endor Labs AI model findings documentation, accessed: 2026-12-30, origin: agent, quote: "Endor Labs can detect AI models and list them as dependencies when you run a scan" }
 primary_cell: { asset: ai-model, function: identify }

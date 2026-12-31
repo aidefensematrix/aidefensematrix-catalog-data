@@ -24,6 +24,8 @@ changelog:
     summary: Updated the compliance attestation to SOC 2 Type 2 and the framework count to 40+, added identify and detect coverage for agents, and added detect coverage for runtime AI data.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-model
     functions: [govern, identify, detect]
@@ -33,7 +35,7 @@ matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, detect]
     maturity: secondary
-    note: Inventories agents across cloud and on-premises environments, tests them against attack scenarios, and maps the results to agent frameworks such as the OWASP Agentic Top 10 and AIUC-1.
+    note: "Inventories agents across cloud and on-premises environments and tests them against attack scenarios. Assesses each agent against controls from AIUC-1, NIST, and the EU AI Act, which gives reviewers evidence for approving a deployment."
     source: { url: https://latticeflow.ai/solutions, tier: official, title: LatticeFlow AI solutions page, accessed: 2026-12-30, origin: agent, quote: "LatticeFlow AI assesses agents against real-world attack scenarios and translates agentic AI frameworks, including the OWASP Agentic Top 10, AIUC-1, NIST and the EU AI Act, into measurable technical controls." }
   - asset: runtime-ai-data
     functions: [detect]
