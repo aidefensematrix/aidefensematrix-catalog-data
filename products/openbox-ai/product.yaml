@@ -18,6 +18,8 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the OpenBox documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect, respond]
@@ -30,8 +32,8 @@ matrix_coverage:
     note: Chained guardrails inspect agent inputs and outputs for personal data, toxic or harmful content, and banned terms, and can mask or block what they find.
     source: { url: https://github.com/OpenBox-AI/openbox-document/blob/main/website/docs/trust-lifecycle/authorize/guardrails.md, tier: official, title: OpenBox guardrails documentation, accessed: 2026-12-30, origin: agent, quote: "Guardrails are pre- and post-processing rules that validate and transform agent inputs and outputs." }
   - asset: ai-agent-identities
-    functions: [identify, protect]
+    functions: [identify, protect, respond]
     maturity: secondary
-    note: Registers each agent, can provision it with its own identifier and signing key, and can reject governance requests that the agent did not sign.
+    note: "Registers each agent, can provision it with its own identifier and signing key, and can reject governance requests that the agent did not sign. With a supported identity provider connected, a drop in trust tier clears a rogue agent’s sessions and pauses its next access grant."
     source: { url: https://github.com/OpenBox-AI/openbox-document/blob/main/website/docs/core-concepts/agent-identity.md, tier: official, title: OpenBox agent identity documentation, accessed: 2026-12-30, origin: agent, quote: "The signing key proves which agent produced the payload." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

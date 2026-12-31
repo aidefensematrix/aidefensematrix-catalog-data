@@ -16,7 +16,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001]
   source: { url: https://trust.zerodrift.ai/, tier: official, title: "ZeroDrift Trust Center", accessed: 2026-12-30, origin: agent, quote: "SOC 2 ISO 27001:2022" }
-last_reviewed: 2026-10-05
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-05
     summary: Added to the catalog from the ZeroDrift documentation.
@@ -26,10 +26,12 @@ changelog:
     summary: Updated source links to the vendor’s new domain.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
-    functions: [protect]
+    functions: [govern, protect]
     maturity: primary
-    note: Validates every AI message and agent output against regulations, firm policy, and security controls, then rewrites or blocks anything that fails before it reaches a customer, employee, or regulator.
-    source: { url: https://zerodrift.com/, tier: official, title: ZeroDrift output enforcement, accessed: 2026-10-05, origin: agent, quote: "A purpose-built SLM checks every AI-generated message against regulations, company policies, and restricted data, then decides: pass, rewrite, block, or escalate." }
+    note: "Validates every AI message and agent output against regulations, firm policy, and security controls, then rewrites or blocks anything that fails before delivery. Compliance teams keep versioned firm and AI policies in the product and export evidence packs for regulators and auditors."
+    source: { url: https://zerodrift.com/, tier: official, title: ZeroDrift output enforcement, accessed: 2026-12-30, origin: agent, quote: "A purpose-built SLM checks every AI-generated message against regulations, company policies, and restricted data, then decides: pass, rewrite, block, or escalate." }
 primary_cell: { asset: runtime-ai-data, function: protect }

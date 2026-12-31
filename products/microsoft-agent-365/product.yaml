@@ -27,16 +27,18 @@ changelog:
     summary: Added agent inventory, runtime AI data, and AI traffic coverage, and updated sources for the coverage rows and compliance attestations.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: "Visibility into all agent identities, including shadow agents. Entra Agent ID extends conditional access to agents and ensures they have responsible sponsors. ID Protection flags risky agents through detections such as sign-in spikes, suspicious credential use, and unfamiliar resource access."
+    note: "Lists agent identities, including shadow agents. Entra applies conditional access to agents, assigns responsible sponsors, flags risky agents from sign-in spikes, suspicious credential use, and unfamiliar resource access, and lets admins disable a compromised agent."
     source: { url: https://learn.microsoft.com/en-us/security/security-for-ai/agent-365-security, tier: official, title: Microsoft Learn on securing AI agents with Agent 365, accessed: 2026-12-30, origin: agent, quote: "Get the complete view of all agents in your organization, including agents with an Entra Agent ID, agents you register yourself, and shadow agents." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, detect, protect]
+    functions: [govern, identify, detect, protect, respond]
     maturity: secondary
-    note: A registry inventories registered and shadow agents. Microsoft Defender finds agent misconfigurations, detects suspicious agent activity, blocks malicious tool invocations in real time, and collects agent logs for threat hunting.
+    note: "A registry inventories registered and shadow agents. Defender finds misconfigurations, detects suspicious activity, blocks malicious tool calls, and collects agent logs for threat hunting. Admins can block a risky agent, and they approve or reject each agent before it is published."
     source: { url: https://learn.microsoft.com/en-us/security/security-for-ai/agent-365-security, tier: official, title: Microsoft Learn on securing AI agents with Agent 365, accessed: 2026-12-30, origin: agent, quote: "Detect suspicious agent activity, receive alerts, and block malicious tool invocations in real-time." }
   - asset: runtime-ai-data
     functions: [protect, detect]

@@ -21,7 +21,7 @@ acquisition:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.enkryptai.com/blog/enkrypt-ai-announces-soc-2-type-2-compliance-certification, tier: official, title: Enkrypt AI SOC 2 Type 2 certification, accessed: 2026-06-13, origin: reviewed, quote: "Enkrypt AI is proud to announce our SOC 2 Type 2 compliance certification." }
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Enkrypt AI documentation.
@@ -31,17 +31,19 @@ changelog:
     summary: Updated matrix coverage notes.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
-    functions: [protect, detect]
+    functions: [govern, protect, detect]
     maturity: primary
-    note: Agent Guardrails enforces policy inline at the prompt, retrieval, tool, and output boundaries, with rewrite, block, or escalate decisions and injection filtering across text, image, and audio inputs.
-    source: { url: https://www.enkryptai.com/product/agent-guardrails, tier: official, title: Enkrypt AI Agent Guardrails product page, accessed: 2026-06-10, origin: reviewed, quote: "Real-time control for Agents and AI systems that take action" }
+    note: "Agent Guardrails enforces policy at the prompt, retrieval, tool, and output boundaries, with rewrite, block, or escalate decisions and injection filtering for text, image, and audio. The Policy Engine keeps the AI policy as versioned controls with owners, approvals, exceptions, and source clauses."
+    source: { url: https://www.enkryptai.com/product/agent-guardrails, tier: official, title: Enkrypt AI Agent Guardrails product page, accessed: 2026-12-30, origin: agent, quote: "Real-time control for Agents and AI systems that take action" }
   - asset: ai-model
-    functions: [detect]
+    functions: [govern, detect]
     maturity: primary
-    note: Agent Red Teaming runs adversarial tests against models, agents, RAG systems, and tools, covering prompt injection and jailbreaks, with CI/CD regression suites and compliance mapping to NIST, OWASP, and the EU AI Act.
-    source: { url: https://www.enkryptai.com/product/agent-red-teaming, tier: official, title: Enkrypt AI Agent Red Teaming product page, accessed: 2026-06-10, origin: reviewed, quote: "Red team multimodal and multilingual agents" }
+    note: "Agent Red Teaming tests models, agents, RAG systems, and tools for prompt injection and jailbreaks, with CI/CD regression suites. For model intake, it tests a candidate model against organization policy and keeps scored evidence, mapped to frameworks, for the owners who approve or reject it."
+    source: { url: https://www.enkryptai.com/product/agent-red-teaming, tier: official, title: Enkrypt AI Agent Red Teaming product page, accessed: 2026-12-30, origin: agent, quote: "Red team multimodal and multilingual agents" }
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]
     maturity: primary

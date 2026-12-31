@@ -14,7 +14,7 @@ deployment:
 status:
   value: active
   source: { url: https://github.com/cisco-ai-defense/defenseclaw, tier: official, title: cisco-ai-defense/defenseclaw, accessed: 2026-07-05, origin: agent }
-last_reviewed: 2026-10-05
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-05
     summary: Added to the catalog from the DefenseClaw repository; open source under Apache-2.0, distinct from the commercial Cisco AI Defense platform.
@@ -24,10 +24,12 @@ changelog:
     summary: Updated the description and refreshed source quotes.
   - date: 2026-11-02
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: Admission control scans skills and MCP servers before an agent loads them, discovery finds the agents, local models, MCP servers, and skills on a machine, and runtime guardrails inspect tool calls and block risky ones by policy with an audit trail.
-    source: { url: https://cisco-ai-defense.github.io/defenseclaw/, tier: official, title: DefenseClaw documentation site, accessed: 2026-11-02, origin: agent, quote: "Scan skills and MCP servers, block risky tool calls and keep an audit trail for Claude Code, Codex, Copilot, Cursor" }
+    note: "Finds the agents, local models, MCP servers, and skills on a machine. Scans skills and MCP servers before agents load them. Blocks risky tool calls with an audit trail. Quarantines or disables unsafe skills and plugins. A registry records which skills and MCP servers were approved or rejected."
+    source: { url: https://cisco-ai-defense.github.io/defenseclaw/, tier: official, title: DefenseClaw documentation site, accessed: 2026-12-30, origin: agent, quote: "Scan skills and MCP servers, block risky tool calls and keep an audit trail for Claude Code, Codex, Copilot, Cursor" }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

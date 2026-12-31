@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2, ISO 27001, ISO 27017, ISO 27018, ISO 27701]
   source: { url: https://www.akto.io/questions/ai-security-vendors-regulated-industries-certifications-validation, tier: official, title: "Akto vendor certification comparison", accessed: 2026-12-30, origin: agent, quote: "Akto ISO 27001:2022, ISO 27017, ISO 27018, ISO 27701, SOC 2, HIPAA, GDPR" }
-last_reviewed: 2026-12-29
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-14
     summary: Added to the catalog from the Akto AI Security documentation.
@@ -25,6 +25,8 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [detect, protect]
@@ -37,8 +39,8 @@ matrix_coverage:
     note: Auto-discovers AI agents including shadow ones, classifies their behaviors and PII exposure, and detects and stops agent loops and unauthorized tool calls.
     source: { url: https://www.akto.io/ai-security, tier: official, title: Akto AI Security, accessed: 2026-06-14, origin: reviewed, quote: "Auto-detect APIs interacting with AI Agents, including hidden and shadow ones." }
   - asset: ai-coding-orchestration-tools
-    functions: [detect]
+    functions: [govern, detect, respond]
     maturity: secondary
-    note: Red-teams agent and MCP integrations with thousands of probes for injection, escalation, data leakage, and tool misuse, runnable in CI/CD.
-    source: { url: https://www.akto.io/ai-security, tier: official, title: Akto AI Security, accessed: 2026-06-14, origin: reviewed, quote: "Run 4000+ probes covering injection, escalation, data leakage, and tool misuse." }
+    note: "Red-teams agent and MCP integrations, including in CI/CD, with over 4,000 probes for injection, escalation, data leakage, and tool misuse. Administrators can block a risky skill or MCP server on devices. Audit Data records each approval or rejection and who made it."
+    source: { url: https://www.akto.io/ai-security, tier: official, title: Akto AI Security, accessed: 2026-12-30, origin: agent, quote: "Run 4000+ probes covering injection, escalation, data leakage, and tool misuse." }
 primary_cell: { asset: runtime-ai-data, function: detect }

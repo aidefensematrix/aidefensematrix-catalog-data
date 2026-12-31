@@ -22,6 +22,8 @@ changelog:
     summary: Refreshed source quotes and added coverage for AI traffic and for AI coding and orchestration tools.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [detect, protect]
@@ -29,9 +31,9 @@ matrix_coverage:
     note: AIDR routes AI agent traffic through the Sweet AI Gateway to analyze prompts and block malicious operations such as prompt injection, applying guardrail policies and behavioral baselines that flag deviations in agent activity.
     source: { url: https://www.sweet.security/ai-security-platform-aisp, tier: official, title: Sweet AI Security Platform product page, accessed: 2026-12-30, origin: agent, quote: "Sweet funnels AI agent traffic through its AI Gateway to analyze the prompts and block malicious operations, making it easy to set up guardrails and policies." }
   - asset: ai-agent-identities
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: "Discovers every AI agent in the environment, including shadow and unmanaged ones, and manages agent permissions with least privilege, blast radius analysis, and policy enforcement linked to an MCP gateway. Identity threat detection finds agent identities that are compromised or misused."
+    note: "Discovers AI agents, including shadow and unmanaged ones, and manages their permissions with least privilege, blast radius analysis, and policy enforcement linked to an MCP gateway. Detects compromised or misused agent identities and can revoke their credentials or deactivate them."
     source: { url: https://www.sweet.security/ai-security-platform-aisp, tier: official, title: Sweet AI Security Platform product page, accessed: 2026-12-30, origin: agent, quote: "Enforce policies at the operation level for each token or identity, revoking only the risky actions in real time." }
   - asset: ai-model
     functions: [identify]
@@ -44,8 +46,8 @@ matrix_coverage:
     note: "Keeps a live inventory of the AI applications, models, agents, and MCP servers in the environment, including unapproved ones, and enforces policy through its AI and MCP gateways. The gateways inspect AI traffic, and detections include prompt violations and model egress."
     source: { url: https://www.sweet.security/solutions/ai-governance, tier: official, title: Sweet AI Governance solution page, accessed: 2026-12-30, origin: agent, quote: "Govern the AI that actually exists in your environment, including shadow AI, with a live inventory of applications, models, agents and MCP servers." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: secondary
-    note: Finds running agents, red teams them with adversarial tests, flags deviations from their usual behavior, and blocks unauthorized operations, using workload sensors tied to an MCP gateway.
+    note: "Finds running agents, red teams them, and flags deviations from usual behavior, using workload sensors tied to an MCP gateway. Blocks unauthorized operations and terminates the session of an agent that steps out of bounds. Keeps evidence on AI agents against NIST AI RMF for audits."
     source: { url: https://www.sweet.security/ai-security-platform-aisp, tier: official, title: Sweet AI Security Platform product page, accessed: 2026-12-30, origin: agent, quote: "Detect and block attacks on your AI agents, from prompt injections to hallucinations." }
 primary_cell: { asset: runtime-ai-data, function: detect }

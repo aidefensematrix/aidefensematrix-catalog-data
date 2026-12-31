@@ -14,10 +14,12 @@ deployment:
 status:
   value: active
   source: { url: https://www.prnewswire.com/news-releases/gurucul-launches-ai-risk-and-response-to-detect-and-stop-risky-ai-behavior-before-it-escalates-302888502.html, tier: official, title: Gurucul AI Risk and Response launch press release, accessed: 2026-10-31, origin: agent }
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Gurucul product page and launch press release. Runtime prevention is in preview per the vendor.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, detect, respond]
@@ -27,8 +29,8 @@ matrix_coverage:
   - asset: ai-traffic
     functions: [identify, detect, respond]
     maturity: secondary
-    note: Finds sanctioned and unsanctioned AI use from proxy, EDR, identity, cloud, and AI-platform telemetry, and builds an inventory of agents, models, tools, and hosts.
-    source: { url: https://www.prnewswire.com/news-releases/gurucul-launches-ai-risk-and-response-to-detect-and-stop-risky-ai-behavior-before-it-escalates-302888502.html, tier: official, title: Gurucul AI Risk and Response launch press release, accessed: 2026-10-31, origin: agent, quote: "Organizations can identify sanctioned and unsanctioned AI use, build an inventory of agents, models, tools and hosts, and connect that activity to owners, permissions and accessible resources." }
+    note: "Finds sanctioned and unsanctioned AI use from proxy, EDR, identity, cloud, and AI-platform telemetry, and builds an inventory of agents, models, tools, and hosts. Analysts can block a destination through connected controls after a finding."
+    source: { url: https://www.prnewswire.com/news-releases/gurucul-launches-ai-risk-and-response-to-detect-and-stop-risky-ai-behavior-before-it-escalates-302888502.html, tier: official, title: Gurucul AI Risk and Response launch press release, accessed: 2026-12-30, origin: agent, quote: "Organizations can identify sanctioned and unsanctioned AI use, build an inventory of agents, models, tools and hosts, and connect that activity to owners, permissions and accessible resources." }
   - asset: runtime-ai-data
     functions: [detect]
     maturity: secondary

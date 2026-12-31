@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001]
   source: { url: https://aembit.io/blog/aembit-achieves-iso-27001-certification/, tier: official, title: Aembit ISO 27001 and SOC 2 Type II certification, accessed: 2026-06-13, origin: reviewed, quote: "With both ISO 27001 and SOC 2 Type II certifications in place" }
-last_reviewed: 2026-10-05
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the Aembit documentation; IAM for Agentic AI reached general availability in 2026.
@@ -29,11 +29,13 @@ changelog:
     summary: Updated matrix coverage functions and notes.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: "Issues OAuth 2.1 tokens to AI agents, enforces access policy on every MCP request, and brokers credentials so that agents do not store them. A reporting view lists the MCP requests that were blocked or failed, grouped by user, client, and server."
+    note: "Issues OAuth 2.1 tokens to AI agents, enforces access policy on every MCP request, and brokers credentials so that agents do not store them. Reports list blocked and failed MCP requests by user, client, and server. A kill switch revokes the session of one agent, which ends its access to MCP servers."
     source: { url: https://aembit.io/blog/aembit-iam-for-agentic-ai-is-now-generally-available/, tier: official, title: Aembit IAM for Agentic AI is GA, accessed: 2026-12-30, origin: agent, quote: "Blended Identity also enforces per-user credential isolation." }
   - asset: ai-coding-orchestration-tools
     functions: [protect]

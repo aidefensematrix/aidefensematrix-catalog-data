@@ -21,6 +21,8 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the Nightfall AI documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -28,9 +30,9 @@ matrix_coverage:
     note: "Classifies prompts, tool calls, and tool responses for personal data, secrets, and source code. In Claude, inference hooks block policy violations before the model reads them, and model responses are only monitored and logged. The vendor also lists prompt injection interception."
     source: { url: https://www.nightfall.ai/products/ai-security, tier: official, title: "Nightfall AI Security", accessed: 2026-12-30, origin: agent, quote: "inspects every prompt, tool call and tool response before Claude reads it, and blocks what policy forbids." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: "Inventories local and remote MCP servers and scores their risk. A gateway limits agents to approved servers and removes destructive tools. The endpoint agent adds hooks for Cursor, Claude Code, and VS Code and can block command-line transfers."
+    note: "Inventories and scores MCP servers. Admins keep a registry of approved servers with an exception workflow. A gateway limits agents to those servers, removes destructive tools, and flags and quarantines a changed server version until review. The endpoint agent can block command-line transfers."
     source: { url: https://www.nightfall.ai/products/ai-security, tier: official, title: "Nightfall AI Security", accessed: 2026-12-30, origin: agent, quote: "Automatically discover and catalog all MCP servers across Claude Desktop, Cursor, VS Code, and custom integrations." }
   - asset: ai-traffic
     functions: [identify, protect, detect]

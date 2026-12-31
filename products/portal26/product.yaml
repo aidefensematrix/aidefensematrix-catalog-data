@@ -24,6 +24,8 @@ changelog:
     summary: Moved shadow AI discovery and usage policy to a new AI traffic row, updated the primary cell, and revised the orchestration and runtime AI data rows.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-traffic
     functions: [identify, govern]
@@ -31,9 +33,9 @@ matrix_coverage:
     note: Evaluates each new domain seen on the network to find AI tools in use, including AI embedded in other applications, and lets the organization author AI usage policy.
     source: { url: https://portal26.ai/generative-ai-trism-platform/, tier: official, title: Portal26 AI TRiSM Platform, accessed: 2026-12-30, origin: agent, quote: "every new domain that hits the network and instantly identifies direct and embedded AI" }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, detect, govern]
+    functions: [identify, detect, govern, respond]
     maturity: primary
-    note: Inventories AI agents on laptops, in cloud environments, and in SaaS platforms, shows their tool-call volumes and conversations, flags risky behavior, and lets the organization author agent usage policy.
+    note: "Inventories AI agents on laptops, in cloud environments, and in SaaS platforms, shows their tool-call volumes and conversations, and flags risky behavior. Lets the organization author agent usage policy. Token controls can pause or terminate a runaway agent."
     source: { url: https://portal26.ai/agentic-ai-security-and-value-realization/, tier: official, title: Portal26 Agent Management Platform, accessed: 2026-12-30, origin: agent, quote: "Automatically surfaces every AI agent running across your enterprise, across laptops, hyperscaler environments, and SaaS platforms" }
   - asset: runtime-ai-data
     functions: [protect, detect]
