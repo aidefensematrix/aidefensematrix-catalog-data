@@ -24,6 +24,8 @@ changelog:
     summary: Refreshed sources, added a compliance attestation, and added coverage for agent testing and shadow AI discovery.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -31,9 +33,9 @@ matrix_coverage:
     note: Inspects prompts and responses inline, classifies sensitive data in text, code, files, images, audio, and video, and masks, redacts, or blocks it by policy. The same inspection detects jailbreaks, dangerous commands, and data exfiltration.
     source: { url: https://aurascape.ai/safeguard-ai-use/, tier: official, title: Aurascape page on safeguarding AI use, accessed: 2026-12-30, origin: agent, quote: "Policy can mask, unmask or redact sensitive data before a model sees it, without blocking legitimate work." }
   - asset: ai-traffic
-    functions: [identify, detect]
+    functions: [govern, identify, detect]
     maturity: secondary
-    note: "Discovers sanctioned and unsanctioned AI applications across the workforce, analyzes their risk, and reports use by app, team, and account type. Inspects AI traffic to surface use that puts sensitive or regulated data at risk, and lets teams drill down into individual conversations."
+    note: "Discovers sanctioned and unsanctioned AI applications and reports use by app, team, and account type. Inspects AI traffic for use that exposes sensitive or regulated data, down to single conversations. Keeps a registry of approved MCP servers and records for NIST AI RMF and ISO/IEC 42001 reviews."
     source: { url: https://aurascape.ai/discover-and-monitor-ai/, tier: official, title: Aurascape AI discovery and monitoring page, accessed: 2026-12-30, origin: agent, quote: "Aurascape identifies newly released AI apps, analyzes their risk, and adds them to the catalog, so the long tail is visible alongside the tools you sanctioned." }
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]

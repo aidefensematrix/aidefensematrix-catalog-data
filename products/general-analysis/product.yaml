@@ -14,12 +14,14 @@ deployment:
 status:
   value: active
   source: { url: https://generalanalysis.com/, tier: official, title: General Analysis homepage, accessed: 2026-07-03, origin: reviewed }
-last_reviewed: 2026-10-03
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-07-03
     summary: Added to the catalog from the General Analysis product documentation.
   - date: 2026-10-03
     summary: Expanded the description and matrix coverage to the detection and response, asset management, and runtime guardrails modules.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect, respond]
@@ -37,10 +39,10 @@ matrix_coverage:
     note: Attributes managed and shadow agents to an owner, user, identity, and tool permissions, monitors their behavior, and responds by reducing permissions, revoking a token, or quarantining the session.
     source: { url: https://generalanalysis.com/products/ai-detection-and-response, tier: official, title: General Analysis AI Detection and Response, accessed: 2026-10-03, origin: agent, quote: "Find enterprise-managed and shadow agents, then attach owner, user, identity, platform, data access, tool permissions, and business context." }
   - asset: ai-traffic
-    functions: [identify]
+    functions: [identify, respond]
     maturity: secondary
-    note: Discovers shadow AI usage, hosted models, provider accounts, and app endpoints by connecting to cloud accounts and code repositories.
-    source: { url: https://generalanalysis.com/products/ai-security-asset-management, tier: official, title: General Analysis Asset Management, accessed: 2026-10-03, origin: agent, quote: "Catalog hosted models, provider accounts, app endpoints, embedded assistants, and shadow AI usage across cloud and code repositories." }
+    note: "Discovers shadow AI usage, hosted models, provider accounts, and app endpoints by connecting to cloud accounts and code repositories. When an agent action is found to be risky, the response can pause the MCP route involved."
+    source: { url: https://generalanalysis.com/products/ai-security-asset-management, tier: official, title: General Analysis Asset Management, accessed: 2026-12-30, origin: agent, quote: "Catalog hosted models, provider accounts, app endpoints, embedded assistants, and shadow AI usage across cloud and code repositories." }
   - asset: ai-model
     functions: [identify]
     maturity: secondary

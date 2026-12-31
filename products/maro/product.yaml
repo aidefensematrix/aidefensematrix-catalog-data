@@ -23,11 +23,13 @@ changelog:
     summary: Added to the catalog from the Maro product documentation.
   - date: 2026-12-30
     summary: Moved shadow AI discovery to the AI Traffic row, added detection coverage for runtime AI data, and added the SOC 2 Type 1 attestation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
-    functions: [protect, detect]
+    functions: [govern, protect, detect]
     maturity: primary
-    note: Applies semantic data-loss controls at every prompt and browser interaction, guiding or blocking risky sharing into AI tools in real time, and flags AI interactions that break policy for violation review.
+    note: "Applies semantic data-loss controls at every prompt and browser interaction, guiding or blocking risky sharing into AI tools, and flags policy violations for review. Holds the AI acceptable use policy with team exceptions, and maps enforcement evidence to NIST AI RMF for the Colorado AI Act."
     source: { url: https://seekmaro.com/pricing, tier: official, title: Maro pricing, accessed: 2026-12-30, origin: agent, quote: "Real-time semantic DLP at every prompt and browser interaction. Guide or block in the moment." }
   - asset: ai-traffic
     functions: [identify]

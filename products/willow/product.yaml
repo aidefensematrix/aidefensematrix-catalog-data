@@ -29,16 +29,18 @@ changelog:
     summary: Added coverage rows for runtime AI data and AI traffic and extended the AI coding and orchestration tools row.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: "Discovers every AI agent, tool, and MCP server including unapproved ones, and issues each agent a scoped credential tied to a real user with role-based least-privilege. Alerts surface suspicious agent activity such as off-hours access or new permission requests, and an org-wide kill switch stops it."
+    note: "Discovers every AI agent, tool, and MCP server, including unapproved ones, and gives each agent a scoped credential tied to a real user with least privilege. Alerts surface suspicious activity such as off-hours access or new permission requests. Admins can pause a flagged agent or revoke its access."
     source: { url: https://withwillow.ai/platform/identity-access, tier: official, title: Willow Identity and Access, accessed: 2026-12-30, origin: agent, quote: "Each agent receives a governed credential, scoped, time-bound, tied to a real user. Provision, suspend, and audit agents individually." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [identify, protect, detect, respond]
     maturity: secondary
-    note: Finds MCP servers, skills, and AI coding tools installed on employee devices, limits which MCP servers and tools each agent can reach, and scans and logs every tool call that passes through its MCP gateway.
+    note: "Finds MCP servers, skills, and AI coding tools on employee devices, limits what each agent can reach, and scans and logs tool calls at its MCP gateway. Security teams can block an unapproved server or tool once it is found."
     source: { url: https://withwillow.ai/platform/mcp-gateway, tier: official, title: Willow MCP Gateway, accessed: 2026-12-30, origin: agent, quote: "Group membership decides which servers and tools this user and agent can see." }
   - asset: runtime-ai-data
     functions: [protect, detect]

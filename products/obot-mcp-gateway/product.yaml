@@ -22,11 +22,13 @@ changelog:
     summary: Updated the product URL, sources, and description, and added AI traffic and runtime AI data coverage.
   - date: 2026-12-30
     summary: Updated matrix coverage notes and sources.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect]
+    functions: [govern, identify, protect, detect]
     maturity: primary
-    note: "Controls which users and groups can reach each MCP server, tool, and skill, and publishes an approved catalog. The Sentry component, in beta, inventories AI clients, MCP servers, and skills on managed devices, can block unapproved local tool calls, and shows administrators which calls were blocked."
+    note: "Controls who can reach each MCP server, tool, and skill, and publishes registries of approved servers and skills. The Sentry component, in beta, inventories AI clients, MCP servers, and skills on managed devices, can block unapproved local tool calls, and shows administrators the blocked calls."
     source: { url: https://docs.obot.ai/, tier: official, title: What is Obot?, accessed: 2026-12-30, origin: agent, quote: "Control access to MCP servers, MCP tools, skills, models, and administrative APIs." }
   - asset: ai-traffic
     functions: [protect, detect]

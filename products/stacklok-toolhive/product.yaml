@@ -22,6 +22,8 @@ changelog:
     summary: Updated the description and aliases, and added AI traffic, agent identity, and runtime AI data coverage for the enterprise edition.
   - date: 2026-12-30
     summary: "Updated matrix coverage functions, notes, and sources."
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect]
@@ -29,9 +31,9 @@ matrix_coverage:
     note: Adds back-end authentication, authorization, network isolation, and token exchanges to MCP, lets admins permission and pre-configure servers, and manages secrets in an encrypted vault.
     source: { url: https://stacklok.com/toolhive, tier: official, title: Stacklok ToolHive MCP platform, accessed: 2026-12-30, origin: agent, quote: "an MCP platform also addresses back-end authentication, authorization, network isolation, token exchanges and other advanced features" }
   - asset: ai-traffic
-    functions: [protect, detect]
+    functions: [govern, protect, detect, respond]
     maturity: secondary
-    note: "The enterprise edition includes a self-hosted gateway between AI clients and LLM providers that authenticates callers, limits which models each user or service account can call, enforces budgets, and records audit events. It can detect sensitive data and prompt injection attempts in requests."
+    note: "A self-hosted enterprise gateway to LLM providers authenticates callers, limits models per user, enforces budgets, and detects sensitive data and prompt injection. The organization keeps a catalog of approved MCP servers. An emergency disconnect cuts off users when a credential leaks."
     source: { url: https://docs.stacklok.com/enterprise/ai-gateway/pci-pii-controls, tier: official, title: "Stacklok AI Gateway PII controls", accessed: 2026-12-30, origin: agent, quote: "The AI Gateway uses Microsoft Presidio to scan request text for personally identifiable information (PII) and payment data before the request reaches its provider." }
   - asset: ai-agent-identities
     functions: [protect]

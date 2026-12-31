@@ -21,7 +21,7 @@ renamed_from:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.mintive.com/, tier: official, title: Mintive homepage, accessed: 2026-11-30, origin: agent, quote: "SOC 2 Type II audited" }
-last_reviewed: 2026-12-29
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the MintMCP documentation.
@@ -45,6 +45,8 @@ changelog:
     summary: Updated matrix coverage notes.
   - date: 2026-12-30
     summary: Added AI traffic coverage.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]
@@ -52,18 +54,18 @@ matrix_coverage:
     note: "Enterprise MCP gateway that handles authentication, enforces access policies, and logs every tool call. Agent Monitor shows coding agent activity and applies rules that flag, block, or send Slack notifications about risky actions. Admins curate a catalog of approved servers and role-based tool sets."
     source: { url: https://www.mintive.com/docs/intro, tier: official, title: "Mintive documentation introduction", accessed: 2026-12-30, origin: agent, quote: "Approve the MCP servers your team can use and bundle tools by role, so agents reach only what you permit" }
   - asset: ai-agent-identities
-    functions: [protect]
+    functions: [protect, respond]
     maturity: secondary
-    note: Signs people in through enterprise SSO and agents with their own credentials, authorizes each call per tool, and keeps agent access scoped and revocable. The gateway stores and encrypts the OAuth tokens and API keys used to connect.
-    source: { url: https://www.mintive.com/for-security, tier: official, title: Mintive for security teams page, accessed: 2026-12-29, origin: agent, quote: "People sign in through your identity provider, agents with credentials of their own, and the gateway authorizes each call per tool." }
+    note: "Signs people in through enterprise SSO and agents with their own credentials, authorizes each call per tool, and scopes access for each agent. Revoking an agent token stops that agent and no other. The gateway stores and encrypts the OAuth tokens and API keys used to connect."
+    source: { url: https://www.mintive.com/for-security, tier: official, title: Mintive for security teams page, accessed: 2026-12-30, origin: agent, quote: "People sign in through your identity provider, agents with credentials of their own, and the gateway authorizes each call per tool." }
   - asset: runtime-ai-data
     functions: [detect, protect]
     maturity: secondary
     note: Mint Guard inspects agent traffic inline, blocking prompt injection and flagging risky tool calls, and activity logs covering tool invocations and prompt submissions export to SIEM or observability platforms.
     source: { url: https://www.mintive.com/, tier: official, title: Mintive homepage, accessed: 2026-12-07, origin: agent, quote: "Mint Guard screens tool calls for prompt injection, exposed secrets, and personal data before they reach your systems." }
   - asset: ai-traffic
-    functions: [protect, detect]
+    functions: [govern, protect, detect, respond]
     maturity: primary
-    note: "An MCP gateway enforces per-tool access on calls to approved servers and screens each call for prompt injection and sensitive data. An LLM gateway sets allowed models and budgets for each team."
+    note: "An MCP gateway enforces per-tool access and screens each call for prompt injection and sensitive data. Its store is the internal registry of approved MCP servers, and teams can disable a tool found to be malicious. An LLM gateway sets allowed models and budgets for each team."
     source: { url: https://www.mintive.com/docs/intro, tier: official, title: "Mintive documentation introduction", accessed: 2026-12-30, origin: agent, quote: "Mint Guard screens every MCP gateway tool call in real time for prompt injection and sensitive data." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }
