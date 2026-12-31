@@ -14,7 +14,7 @@ deployment:
 status:
   value: active
   source: { url: https://repello.ai/, tier: official, title: Repello AI platform, accessed: 2026-06-09, origin: reviewed }
-last_reviewed: 2026-06-09
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the Repello AI documentation.
@@ -22,6 +22,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-10-26
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect]
@@ -33,4 +35,9 @@ matrix_coverage:
     maturity: secondary
     note: ARGUS adds AI runtime security, and an MCP gateway provides visibility into MCP traffic.
     source: { url: https://repello.ai/, tier: official, title: Repello AI, accessed: 2026-09-22, origin: agent, quote: "Apply adaptive controls that monitor AI activity and block malicious inputs, unsafe actions and policy violations in real time." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: "Inventory scans connected code, cloud, and third-party sources for AI applications outside the approved list, and maps the models, tools, and MCP connections each one uses."
+    source: { url: https://repello.ai/solutions/shadow-ai-discovery, tier: official, title: "Shadow AI Discovery and AI Asset Visibility, Repello", accessed: 2026-12-30, origin: agent, quote: "Connect code repositories, cloud environments, AI infrastructure, and third-party tools to uncover AI outside your approved inventory." }
 primary_cell: { asset: ai-model, function: detect }

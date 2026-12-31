@@ -27,10 +27,12 @@ changelog:
     summary: Added compliance attestations and refreshed source quotes.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-traffic
     functions: [govern, protect, detect, respond]
     maturity: primary
-    note: "Routes prompts to models through one endpoint. An agent firewall risk-scores each tool and MCP call and flags anomalies before actions run. Deleting a compromised key stops its next request. Records model access requests as approved or denied, and exports signed evidence reports for the EU AI Act."
+    note: "Routes prompts to models through one endpoint. An agent firewall risk-scores each tool and MCP call, flags anomalies, and blocks calls before they run. Deleting a compromised key stops its next request. Records model access requests as approved or denied, and exports signed EU AI Act evidence."
     source: { url: https://www.orcarouter.ai/solutions/agent-firewall, tier: official, title: OrcaRouter Agent Firewall, accessed: 2026-12-30, origin: agent, quote: "Every tool call and MCP invocation is risk-scored and graded ALLOW, REVIEW or BLOCK before it executes." }
 primary_cell: { asset: ai-traffic, function: protect }

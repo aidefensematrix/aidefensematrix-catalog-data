@@ -16,7 +16,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001, PCI DSS, ENS]
   source: { url: https://trust.paloaltonetworks.com/, tier: official, title: "Palo Alto Networks Trust Center", accessed: 2026-12-30, origin: agent, quote: "ISO 22301:2019 ISO 27701 ISO 27032:2023 ISO 27001:2022 ISO 27017 ISO 27018:2019" }
-last_reviewed: 2026-07-17
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-07
     summary: Verified details; product line built in part on acquired Protect AI technology.
@@ -26,6 +26,8 @@ changelog:
     summary: Updated the compliance attestations and their source.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI agent identity coverage.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -42,4 +44,9 @@ matrix_coverage:
     maturity: secondary
     note: Model scanning via integrated Protect AI technology.
     source: { url: https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-completes-acquisition-of-protect-ai, tier: official, accessed: 2026-07-04, origin: agent, quote: "The combination of Protect AI and Palo Alto Networks brings together model scanning, posture management, AI red teaming, runtime protection, and AI agent security" }
+  - asset: ai-agent-identities
+    functions: [identify, protect]
+    maturity: secondary
+    note: "Keeps a central registry of discovered agents with owner, purpose, status, and permissions, gives each agent a unique cryptographic identity, and enforces through the AI gateway which MCP tools each agent may use."
+    source: { url: https://www.paloaltonetworks.com/ai-security/agent-identity-security, tier: official, title: "Agent Identity Security - Palo Alto Networks", accessed: 2026-12-30, origin: agent, quote: "It centralizes agent records, assigns owners, verifies identities and enforces policies that determine which agents and users can access specific MCP server tools." }
 primary_cell: { asset: runtime-ai-data, function: protect }

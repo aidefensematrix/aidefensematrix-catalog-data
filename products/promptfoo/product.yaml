@@ -21,12 +21,14 @@ acquisition:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001]
   source: { url: https://trust.promptfoo.dev/, tier: official, title: "Promptfoo Trust Center", accessed: 2026-12-30, origin: agent, quote: "ISO 27001:2022 SOC 2" }
-last_reviewed: 2026-07-17
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the Promptfoo documentation. Recorded the OpenAI acquisition announced in March 2026 and since completed, with the product staying open source.
   - date: 2026-12-30
     summary: Added compliance attestations and refreshed source quotes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-model
     functions: [detect]
@@ -38,4 +40,9 @@ matrix_coverage:
     maturity: secondary
     note: Red teaming targets agents and RAG applications and surfaces insecure tool use and business rule violations. Declarative evaluations benchmark prompts, models, and applications during development.
     source: { url: https://www.promptfoo.dev/, tier: official, title: Promptfoo, accessed: 2026-12-30, origin: agent, quote: "Promptfoo is an open-source tool for testing and red teaming AI agents." }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: "An enterprise MCP proxy sits between AI applications and MCP servers, limits which servers each client may reach, and alerts on sensitive data exposure, unauthorized access attempts, and policy violations."
+    source: { url: https://www.promptfoo.dev/mcp/, tier: official, title: "MCP Proxy, Promptfoo", accessed: 2026-12-30, origin: agent, quote: "Our MCP proxy sits between your users and AI applications and MCP servers, providing enterprise-grade security, monitoring, and access control." }
 primary_cell: { asset: ai-model, function: detect }

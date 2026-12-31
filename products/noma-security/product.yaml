@@ -32,6 +32,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI model coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
@@ -47,4 +49,9 @@ matrix_coverage:
     functions: [detect]
     maturity: secondary
     source: { url: https://noma.security/products/ai-dr, tier: official, title: Noma Security AI-DR page, accessed: 2026-10-26, origin: agent, quote: "AI-DR detects prompt injection, including encoded and indirect injection through tool responses, sensitive data leakage with inline masking, tool poisoning, scope violations, malicious intent, and rogue agents drifting from their intended behavior or baseline." }
+  - asset: ai-model
+    functions: [identify, detect]
+    maturity: secondary
+    note: "Inventories models across cloud, SaaS, and endpoint environments, traces each one to its registry, application, and deployer, and scans models from open registries for malicious artifacts, hidden instructions, and known vulnerabilities."
+    source: { url: https://noma.security/solutions/ai-supply-chain-security, tier: official, title: "AI Supply Chain Security: Models, MCP Servers, Tools & Packages, Noma", accessed: 2026-12-30, origin: agent, quote: "Noma scans models from open registries for malicious artifacts, hidden instructions, and known vulnerabilities." }
 primary_cell: { asset: ai-agent-identities, function: protect }

@@ -24,6 +24,8 @@ changelog:
     summary: Updated matrix coverage notes and sources.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI agent identity coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, protect, detect]
@@ -40,4 +42,9 @@ matrix_coverage:
     maturity: secondary
     note: Guardrails inspect prompts, model responses, and tool calls for secrets and personal data, then block, redact, or log what they find, using built-in checks or connected third-party services.
     source: { url: https://obot.ai/guardrails/, tier: official, title: Obot Guardrails, accessed: 2026-12-30, origin: agent, quote: "Detect, block, redact, or log sensitive content across LLM requests, model responses, and MCP tool calls using built-in guardrails or your existing security tools." }
+  - asset: ai-agent-identities
+    functions: [protect]
+    maturity: secondary
+    note: "Gives automation its own non-human identity with API keys that can carry narrower scopes and an expiration date, and limits each agent to the MCP servers, models, and skills that policies grant to it by name."
+    source: { url: https://docs.obot.ai/security/agent-identities.md, tier: official, title: "Agent identities", accessed: 2026-12-30, origin: agent, quote: "An administrator creates the agent, grants it access through policies, and issues API keys that authenticate as the agent." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

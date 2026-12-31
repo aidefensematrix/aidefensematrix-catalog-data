@@ -31,6 +31,8 @@ changelog:
     summary: Recorded the pending acquisition by Vanta, announced 2026-11-09.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -42,4 +44,9 @@ matrix_coverage:
     maturity: secondary
     note: "Discovers agents, models, MCP servers, and tools including shadow AI, maps the permissions and connections of each agent, and red-teams them for exploitable flaws. Captures deployment approvals and risk assessments and generates audit reports for the EU AI Act and ISO 42001."
     source: { url: https://www.pillar.security/platform/ai-discovery-posture, tier: official, title: Pillar AI Discovery and Posture, accessed: 2026-12-30, origin: agent, quote: "Map your AI landscape with business context, assess risk, and enforce policy across every system." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: "Identifies the external AI services, APIs, and integrations in use across the organization, alongside its inventory of internally built AI."
+    source: { url: https://www.pillar.security/platform/governance-compliance, tier: official, title: "AI Governance & Compliance, Pillar Security", accessed: 2026-12-30, origin: agent, quote: "Identify external AI services, APIs, and integrations across your organization." }
 primary_cell: { asset: runtime-ai-data, function: protect }

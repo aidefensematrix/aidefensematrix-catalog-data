@@ -6,7 +6,7 @@ vendor:
 url: https://www.straiker.ai
 description:
   value: "AI-native security for agentic apps and AI agents, pairing offensive red-team testing with runtime guardrails that detect and block prompt injection, data exfiltration, and agent manipulation."
-  source: { url: https://www.straiker.ai/, tier: official, title: Straiker homepage, accessed: 2026-09-22, origin: agent, quote: "Straiker gives your security team the visibility, testing, and runtime protection to keep up, without becoming a blocker." }
+  source: { url: https://www.straiker.ai/, tier: official, title: Straiker homepage, accessed: 2026-12-30, origin: agent, quote: "Discover and govern AI agents across your enterprise, continuously test them for vulnerabilities, and block attacks at runtime." }
 deployment:
   value: [saas]
   source: { url: https://www.straiker.ai/products/defend-ai, tier: official, title: Straiker Defend AI deployment, accessed: 2026-06-07, origin: reviewed }
@@ -28,6 +28,8 @@ changelog:
     summary: Added compliance attestations.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage and refreshed the description source.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, protect, detect, respond]
@@ -44,4 +46,9 @@ matrix_coverage:
     maturity: secondary
     note: "Discover AI links agents to owners, identities, permissions, and OAuth grants, and follows changes in access and activity that deviate from assigned goals or policies. Operators can revoke the access a compromised agent has to tools, data, and APIs."
     source: { url: https://www.straiker.ai/products/discover-ai, tier: official, title: Straiker Discover AI product page, accessed: 2026-12-30, origin: agent, quote: "Make agentic identity visible: who owns an agent, who it acts for, and what it can reach." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: "Discover AI finds unapproved AI applications employees use in the browser and personal accounts inside approved AI tools, and identifies the users and connections involved."
+    source: { url: https://www.straiker.ai/products/discover-ai, tier: official, title: "AI Agent Discovery & Security Posture Management, Discover AI", accessed: 2026-12-30, origin: agent, quote: "Find unsanctioned AI and personal accounts in approved tools like Claude Code, and identify users and connections." }
 primary_cell: { asset: runtime-ai-data, function: protect }

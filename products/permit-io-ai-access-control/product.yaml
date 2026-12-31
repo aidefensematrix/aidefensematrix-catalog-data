@@ -31,11 +31,13 @@ changelog:
     summary: Added AI traffic coverage.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, respond]
     maturity: primary
-    note: "Assigns machine identities to AI agents and enforces per-agent authorization and consent, with humans delegating bounded access to tools and resources. Admins can pause or revoke an agent’s access, effective on its next request. Three blocked sessions within a day pause the agent automatically."
+    note: "Assigns machine identities to AI agents and lists each person’s agents and sessions. Enforces per-agent authorization and consent, with humans delegating bounded access. Admins can pause or revoke an agent’s access from its next request, and three blocked sessions in a day pause it automatically."
     source: { url: https://www.permit.io/ai-access-control, tier: official, title: Permit.io AI Access Control page, accessed: 2026-12-30, origin: agent, quote: "Give each agent an identity, so its access can be seen and removed." }
   - asset: ai-coding-orchestration-tools
     functions: [protect, detect]

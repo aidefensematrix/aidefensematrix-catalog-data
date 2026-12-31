@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [ISO 27001]
   source: { url: https://compliance.tenable.com/, tier: official, title: Tenable Trust Portal, accessed: 2026-11-23, origin: agent, quote: "SOC 2 ISO 27001" }
-last_reviewed: 2026-11-23
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the Tenable documentation.
@@ -27,6 +27,8 @@ changelog:
     summary: "Renamed to Tenable One AI Exposure, the current product name; Tenable AI Exposure is kept as an alias."
   - date: 2026-11-23
     summary: Updated the compliance source to the Tenable trust portal.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-workload-platforms
     functions: [identify]
@@ -43,4 +45,9 @@ matrix_coverage:
     maturity: secondary
     note: The Inventory page tracks users, deployed AI agents, and AI memories; AI agent assets carry risk scores in Tenable Exposure Management.
     source: { url: https://www.tenable.com/blog/tenable-one-ai-exposure-secure-ai-usage-at-scale, tier: official, title: "Introducing Tenable One AI Exposure, A New Standard for Securing AI Usage at Scale", accessed: 2026-09-22, origin: agent, quote: "It also surfaces excessive permissions and identity weaknesses tied to AI services and agents, enabling teams to enforce least-privilege access and reduce attack paths that put critical AI resources at risk." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: primary
+    note: "Discovers the AI applications, agents, and browser plug-ins in use across the organization, including unapproved ones, and tracks how employees use platforms such as ChatGPT Enterprise and Microsoft Copilot."
+    source: { url: https://www.tenable.com/blog/tenable-one-ai-exposure-secure-ai-usage-at-scale, tier: official, title: "Mitigate AI security risks with Tenable One AI Exposure, Tenable", accessed: 2026-12-30, origin: agent, quote: "Continuously discover and monitor all AI usage across your organization, including shadow AI, agents, browser plug-ins, and more, with Tenable One AI Exposure." }
 primary_cell: { asset: ai-workload-platforms, function: identify }

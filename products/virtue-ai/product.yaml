@@ -19,7 +19,7 @@ acquisition:
   announced: 2026-08-17
   post_acquisition_status: folded
   source: { url: https://www.fortinet.com/corporate/about-us/newsroom/press-releases/2026/fortinet-advances-continuous-ai-protection-with-the-acquisition-of-virtue-ai, tier: official, title: Fortinet Advances Continuous AI Protection with the Acquisition of Virtue AI, accessed: 2026-11-02, origin: agent, quote: "This acquisition complements FortiAIGate and further strengthens Fortinet" }
-last_reviewed: 2026-11-02
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-24
     summary: Added to the catalog from the Virtue AI documentation.
@@ -29,6 +29,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages, and set the post-acquisition status to unknown.
   - date: 2026-11-02
     summary: Updated the post-acquisition status to folded; the Virtue AI site now redirects to the Fortinet FortiAIGate page.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -45,4 +47,9 @@ matrix_coverage:
     maturity: secondary
     note: VirtueRed runs continuous automated red-teaming against AI models and chatbots to surface vulnerabilities and produce audit-ready evidence.
     source: { url: https://www.fortinet.com/corporate/about-us/newsroom/press-releases/2026/fortinet-advances-continuous-ai-protection-with-the-acquisition-of-virtue-ai, tier: official, title: Fortinet Advances Continuous AI Protection with the Acquisition of Virtue AI, accessed: 2026-10-26, origin: agent, quote: "Identifies new risks across every model update and fine-tuning of policies, while generating audit-ready evidence to support security and compliance reviews." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: "Discovers unsanctioned AI applications and agents running in the environment of an organization."
+    source: { url: https://www.fortinet.com/corporate/about-us/newsroom/press-releases/2026/fortinet-advances-continuous-ai-protection-with-the-acquisition-of-virtue-ai, tier: official, title: "Fortinet Advances Continuous AI Protection with the Acquisition of Virtue AI", accessed: 2026-12-30, origin: agent, quote: "discovers unsanctioned AI applications and agents" }
 primary_cell: { asset: runtime-ai-data, function: protect }
