@@ -18,7 +18,7 @@ acquisition:
   announced: 2026-05-04
   post_acquisition_status: unknown
   source: { url: https://blogs.cisco.com/news/cisco-announces-intent-to-acquire-astrix-security, tier: official, title: "Cisco announces intent to acquire Astrix Security", accessed: 2026-11-23, origin: agent }
-last_reviewed: 2026-11-23
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-07
     summary: Verified details from primary sources and recorded the Series B funding.
@@ -28,12 +28,14 @@ changelog:
     summary: Recorded the Cisco acquisition of Astrix Security, completed on 2026-06-29.
   - date: 2026-11-23
     summary: Updated the post-acquisition status and the product link, and pointed the Astrix sources at archived copies of the Astrix pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect, respond]
     maturity: primary
-    note: "Agentless discovery and inventory of agents and non-human identities, posture and lifecycle management, and non-human ITDR for detection and response."
-    source: { url: https://web.archive.org/web/20260917100347/https://astrix.security/product/, tier: official, title: "Astrix product overview (archived 2026-09-17)", accessed: 2026-11-23, origin: agent, quote: "Identify and remediate AI agents and NHIs with excessive privileges, vulnerable configurations, abnormal activity, and policy violations." }
+    note: "Discovers and inventories agents and non-human identities without an agent install, and manages their posture and lifecycle. Its threat detection flags compromised identities and AI agent misuse, then rotates or revokes the affected credentials."
+    source: { url: https://web.archive.org/web/20260917100347/https://astrix.security/product/, tier: official, title: "Astrix product overview (archived 2026-09-17)", accessed: 2026-12-30, origin: agent, quote: "Identify and remediate AI agents and NHIs with excessive privileges, vulnerable configurations, abnormal activity, and policy violations." }
   - asset: runtime-ai-data
     functions: [identify, detect]
     maturity: secondary

@@ -23,12 +23,14 @@ acquisition:
 compliance_attestations:
   value: [SOC 2 Type 2]
   source: { url: https://www.pillar.security/, tier: official, title: Pillar Security, accessed: 2026-06-13, origin: reviewed, quote: "SOC 2 Type II audit and adherence to strict security standards ensure data protection and system reliability" }
-last_reviewed: 2026-12-19
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Pillar Security platform documentation.
   - date: 2026-12-19
     summary: Recorded the pending acquisition by Vanta, announced 2026-11-09.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -36,8 +38,8 @@ matrix_coverage:
     note: Adaptive runtime guardrails inspect AI inputs and outputs, detect malicious intent, and use taint analysis to block PII and secret egress in real time.
     source: { url: https://www.pillar.security/platform, tier: official, title: Pillar Security Platform, accessed: 2026-06-09, origin: reviewed, quote: "Detects shadow coding agents, personal automation platforms connected to corporate data." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, detect]
+    functions: [govern, identify, detect]
     maturity: secondary
-    note: Discovers and inventories agents, models, MCP servers, and tools including shadow AI, maps the permissions and connections of each agent, and red-teams them for exploitable flaws.
-    source: { url: https://www.pillar.security/platform/ai-discovery-posture, tier: official, title: Pillar AI Discovery and Posture, accessed: 2026-06-09, origin: reviewed, quote: "Map your AI landscape with business context, assess risk, and enforce policy across every system." }
+    note: "Discovers agents, models, MCP servers, and tools including shadow AI, maps the permissions and connections of each agent, and red-teams them for exploitable flaws. Captures deployment approvals and risk assessments and generates audit reports for the EU AI Act and ISO 42001."
+    source: { url: https://www.pillar.security/platform/ai-discovery-posture, tier: official, title: Pillar AI Discovery and Posture, accessed: 2026-12-30, origin: agent, quote: "Map your AI landscape with business context, assess risk, and enforce policy across every system." }
 primary_cell: { asset: runtime-ai-data, function: protect }

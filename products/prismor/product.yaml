@@ -18,11 +18,13 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the Prismor documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [govern, identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: "Hooks, an MCP gateway, and framework adapters evaluate each agent tool call before it runs. Discovery finds agents running without Prismor, and a signed attestation bundle maps to OWASP, NIST AI RMF, and the EU AI Act."
+    note: "Hooks, an MCP gateway, and framework adapters evaluate each agent tool call before it runs. A kill switch denies every further call from one agent. Discovery finds agents running without Prismor, and a signed attestation bundle maps the active policy to OWASP, NIST AI RMF, and the EU AI Act."
     source: { url: https://github.com/PrismorSec/prismor, tier: official, title: Prismor repository, accessed: 2026-12-30, origin: agent, quote: "Checks every tool call against your policy before it runs, each rule in observe or enforce, with session logs and a security audit" }
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -35,8 +37,8 @@ matrix_coverage:
     note: "A proxy in front of model APIs evaluates outbound prompts and proposed tool calls and can refuse models that are not allowed. A separate egress policy limits agents to approved destinations."
     source: { url: https://www.prismor.dev/docs/llm-proxy, tier: official, title: Prismor LLM proxy documentation, accessed: 2026-12-30, origin: agent, quote: "A refused request (a model that is not allowed, a spend cap) is HTTP 403" }
   - asset: ai-agent-identities
-    functions: [protect]
+    functions: [protect, respond]
     maturity: secondary
-    note: "Assigns each agent a named identity with a least-privilege permission profile and applies the same policy inside Claude Code subagents."
+    note: "Assigns each agent a named identity with a least-privilege permission profile and applies the same policy inside Claude Code subagents. Agents can enroll with their own credential, and a security team can revoke one agent when something looks wrong while the others keep running."
     source: { url: https://www.prismor.dev/docs/identity-and-subagents, tier: official, title: Prismor identity and subagents documentation, accessed: 2026-12-30, origin: agent, quote: "Gives each agent a named identity and a least-privilege permission profile when several agents share a workspace." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

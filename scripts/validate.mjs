@@ -407,11 +407,11 @@ for (const slug of productDirs) {
       if (hasSuperlative(c.note)) err(slug, `matrix_coverage[${i}].note contains a marketing superlative`);
       if (c.note !== undefined) checkLen(slug, `matrix_coverage[${i}].note`, c.note, 3, 300);
       // Govern is the most over-claimed function. A govern cell must name its
-      // governance artifact (policy, registry of record, compliance evidence,
+      // governance artifact (policy, registry of approved AI services, compliance evidence,
       // a standard) in the note, or it reads as the "secures AI ⇒ governance"
       // overreach. Soft warning: discovery is identify, enforcement is protect.
       if (Array.isArray(c.functions) && c.functions.includes('govern') && (c.note === undefined || String(c.note).trim() === ''))
-        warn(slug, `matrix_coverage[${i}] claims Govern without a note. Name the governance artifact (policy, registry of record, compliance evidence, standard) per CONTRIBUTING "Function assignment"`);
+        warn(slug, `matrix_coverage[${i}] claims Govern without a note. Name the governance artifact (policy, registry of approved AI services, compliance evidence, standard) per CONTRIBUTING "Function assignment"`);
       if (c.maturity && !['primary', 'secondary', 'adjacent'].includes(c.maturity))
         err(slug, `matrix_coverage[${i}].maturity must be primary, secondary, or adjacent (got "${c.maturity}")`);
       if (c.asset !== undefined && !ASSET_IDS.has(c.asset))
@@ -504,7 +504,7 @@ if (warnings.length) {
 if (governHeadlines.length) {
   lines.push(`## ℹ️ Govern headlines (${governHeadlines.length})`);
   lines.push(
-    'Govern is rarely a vendor-primary cell. Confirm each headlines Govern because it is a purpose-built governance, AI-TRiSM, or data-and-AI-catalog platform a buyer would choose instead of consultants (see CONTRIBUTING "Function assignment"):',
+    'Govern is rarely a vendor-primary cell. Confirm each headlines Govern because it is a purpose-built governance or AI-TRiSM platform a buyer would choose instead of consultants (see CONTRIBUTING "Function assignment"):',
   );
   for (const s of governHeadlines) lines.push(`- ${s}`);
   lines.push('');

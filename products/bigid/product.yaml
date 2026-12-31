@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, SOC 3, CSA STAR Level 1, PCI DSS, TX-RAMP Level 2]
   source: { url: https://bigid.com/certifications-and-assessments/, tier: official, title: BigID Certifications and Assessments, accessed: 2026-11-02, origin: agent, quote: "BigID is SOC 2 certified, demonstrating that the platform and its supporting processes, people, and controls are designed to help keep customer data secure." }
-last_reviewed: 2026-11-02
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the BigID documentation.
@@ -25,20 +25,22 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-11-02
     summary: Updated the compliance list to match the current certifications page.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: training-data
-    functions: [identify, protect]
+    functions: [govern, identify, protect]
     maturity: primary
-    note: Discovers and classifies sensitive data across many sources, finds shadow AI and unauthorized data use, and cleanses and secures the data pipeline that feeds AI training.
-    source: { url: https://bigid.com/ai-security-governance/, tier: official, title: BigID AI Security and Governance Platform, accessed: 2026-10-26, origin: agent, quote: "Discover, classify, cleanse, and govern the data used for AI training, tuning, retrieval, and inference." }
+    note: "Discovers and classifies sensitive data across many sources, finds shadow AI and unauthorized data use, and cleanses and secures the data pipeline that feeds AI training. Lineage shows where training data comes from, and residency checks test it against legal and geographic limits."
+    source: { url: https://bigid.com/ai-security-governance/, tier: official, title: BigID AI Security and Governance Platform, accessed: 2026-12-30, origin: agent, quote: "Discover, classify, cleanse, and govern the data used for AI training, tuning, retrieval, and inference." }
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: secondary
     note: Governs employee AI access by labeling data, applying guardrails, intercepting risky prompts, and enforcing role-based access.
     source: { url: https://bigid.com/ai-security-governance/, tier: official, title: BigID AI Security and Governance Platform, accessed: 2026-10-26, origin: agent, quote: "Monitor and govern sensitive data in prompts and responses while enforcing controls across AI interactions." }
   - asset: ai-model
-    functions: [identify, detect]
+    functions: [govern, identify, detect]
     maturity: secondary
-    note: AI security posture management assesses AI risk and flags model and agent vulnerabilities and unusual access.
-    source: { url: https://bigid.com/ai-security-governance/, tier: official, title: BigID AI Security and Governance Platform, accessed: 2026-10-26, origin: agent, quote: "Assess AI risk across models, agents, prompts, data, access, usage, ownership, and policy violations." }
+    note: "AI security posture management assesses AI risk and flags model and agent vulnerabilities and unusual access. AI risk assessments aligned to the EU AI Act and NIST AI RMF cover models and AI vendors, with approvals and an audit trail for each decision."
+    source: { url: https://bigid.com/ai-security-governance/, tier: official, title: BigID AI Security and Governance Platform, accessed: 2026-12-30, origin: agent, quote: "Assess AI risk across models, agents, prompts, data, access, usage, ownership, and policy violations." }
 primary_cell: { asset: training-data, function: protect }

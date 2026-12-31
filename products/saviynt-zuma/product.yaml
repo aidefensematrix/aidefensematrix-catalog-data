@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [FedRAMP Moderate, SOC 1 Type 2, SOC 2 Type 2, ISO 27001, ISO 27017, PCI DSS]
   source: { url: https://saviynt.com/trust-compliance-security, tier: official, title: Saviynt Trust and Security Center, accessed: 2026-06-14, origin: reviewed, quote: "SOC 2 Type II Audit Report" }
-last_reviewed: 2026-06-14
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-14
     summary: Added to the catalog from the Saviynt Identity Security for AI documentation.
@@ -29,11 +29,13 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [govern, identify, protect, detect]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: "Discovers and inventories AI agents, governs their lifecycle and human ownership with audit-ready compliance, and enforces real-time authorization for agent access to applications and data from one control plane. It also analyzes agent behavior and intent for anomalies and privilege escalation."
+    note: "Inventories AI agents and authorizes their access to applications and data in real time. Analyzes behavior and intent for anomalies and privilege escalation, and disables compromised agents with a kill switch. Governs agent lifecycle and ownership, with access certifications that record decisions."
     source: { url: https://saviynt.com/products/zuma, tier: official, title: Zuma Enterprise AI Identity Security Platform Saviynt, accessed: 2026-12-30, origin: agent, quote: "Maintain audit-ready evidence of agent ownership, delegated authority, access decisions, and policy enforcement." }
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect]

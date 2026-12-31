@@ -18,6 +18,8 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the Mint Security product and solution pages.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect, respond]
@@ -30,9 +32,9 @@ matrix_coverage:
     note: "Inspects prompts on supported AI chat sites before they are sent and can redact or block sensitive data. For agents, it detects prompt injection and can remove malicious instructions from tool output."
     source: { url: https://www.mint.security/solution/saas, tier: official, title: Mint Security SaaS solution page, accessed: 2026-12-30, origin: agent, quote: "Mint checks prompts on supported AI chat sites before submission, detecting sensitive data and allowing teams to redact, block or request confirmation." }
   - asset: ai-traffic
-    functions: [identify, protect]
+    functions: [identify, protect, respond]
     maturity: secondary
-    note: "Finds the AI apps and browser-based AI tools employees use, separates personal accounts from corporate ones, and can require company sign-in where the app supports it."
+    note: "Finds the AI apps and browser-based AI tools employees use, separates personal accounts from corporate ones, and can require company sign-in where the app supports it. Teams can block a specific app through CrowdStrike or revoke its access to Google Workspace."
     source: { url: https://www.mint.security/solution/saas, tier: official, title: Mint Security SaaS solution page, accessed: 2026-12-30, origin: agent, quote: "Mint distinguishes personal from corporate AI accounts, enforces enterprise sign-in where supported and flags excessive access." }
   - asset: ai-agent-identities
     functions: [identify, protect]

@@ -29,16 +29,18 @@ changelog:
     summary: Added to the catalog from the SPLX documentation; recorded the Zscaler acquisition announced 2025-11-03 with SPLX operating as a standalone offering.
   - date: 2026-12-30
     summary: Added self-hosted and hybrid deployment, added Detect to orchestration tools, added runtime AI data coverage, and recorded compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-model
-    functions: [identify, detect, protect]
+    functions: [govern, identify, detect, protect]
     maturity: primary
-    note: Discovers AI models, workflows, and MCP servers into an AI-BOM, continuously red-teams AI systems for vulnerabilities, and applies runtime security and governance across the AI lifecycle.
-    source: { url: https://splx.ai/, tier: official, title: SPLX, accessed: 2026-06-14, origin: reviewed, quote: "From red teaming and runtime security to governance and remediation, SPLX delivers full-stack security tooling needed to safely build, deploy, and scale AI systems." }
+    note: "Discovers AI models, workflows, and MCP servers into an AI-BOM, red-teams AI systems continuously for vulnerabilities, and applies runtime protection. Teams compare benchmark safety scores to approve or block each model, and a compliance page tracks results against frameworks and custom policies."
+    source: { url: https://splx.ai/, tier: official, title: SPLX, accessed: 2026-12-30, origin: agent, quote: "From red teaming and runtime security to governance and remediation, SPLX delivers full-stack security tooling needed to safely build, deploy, and scale AI systems." }
   - asset: ai-coding-orchestration-tools
-    functions: [identify, detect]
+    functions: [govern, identify, detect]
     maturity: secondary
-    note: Inventories agents, tools, AI workflows, and MCP servers from code repositories and connected platforms, and scans workflows and MCP servers for misconfigurations and vulnerabilities.
+    note: "Inventories agents, tools, AI workflows, and MCP servers from code repositories and connected platforms, and scans workflows and MCP servers for misconfigurations and vulnerabilities. A registry records the review status of each remote MCP server as unreviewed, in review, approved, or unwanted."
     source: { url: https://splx.ai/platform/ai-asset-management, tier: official, title: SPLX AI Asset Management, accessed: 2026-12-30, origin: agent, quote: "Automatically discover MCP servers in your environments and scan for exploitable vulnerabilities in orchestration layers." }
   - asset: runtime-ai-data
     functions: [detect, protect]
