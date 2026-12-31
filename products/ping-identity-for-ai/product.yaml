@@ -23,10 +23,17 @@ changelog:
     summary: Added to the catalog from the Ping Identity for AI documentation; generally available per the vendor announcement.
   - date: 2026-11-23
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
     maturity: primary
     note: Onboards AI agents as a first-class identity type, enforces contextual real-time authorization on every agent action through Agent IAM Core and the Agent Gateway, and detects and risk-scores agents at runtime via Agent Detection.
     source: { url: https://www.pingidentity.com/en/solution/agentic-ai-identity.html, tier: official, title: Ping Identity for AI, accessed: 2026-11-23, origin: agent, quote: "Evaluate every agent action in real time, issuing narrowly scoped, delegated authority based on context, risk, and intent, not static sessions or roles." }
+  - asset: ai-traffic
+    functions: [protect]
+    maturity: secondary
+    note: "An AI Gateway sits between agents and MCP servers and enforces access to tools and resources without exposing credentials to the agents."
+    source: { url: https://www.pingidentity.com/en/solution/agentic-ai-identity.html, tier: official, title: "Ping Identity for AI", accessed: 2026-12-30, origin: agent, quote: "AI Gateway establishes a gateway for MCP servers and resources, and introduces a security layer between agents and the systems they interact with." }
 primary_cell: { asset: ai-agent-identities, function: protect }

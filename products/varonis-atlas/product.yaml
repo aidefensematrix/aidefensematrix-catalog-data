@@ -33,6 +33,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Recorded the completed acquisition by Proofpoint, which closed on 2026-12-28.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
@@ -49,4 +51,9 @@ matrix_coverage:
     maturity: secondary
     note: The AI gateway inspects prompts and model responses in real time to detect and block sensitive-data leakage and malicious use.
     source: { url: https://www.varonis.com/platform/atlas-ai-security, tier: official, title: Varonis Atlas AI Security, accessed: 2026-11-09, origin: agent, quote: "Prompt injection, jailbreaks, and sensitive data exfiltration are blocked, and every incident is alerted in real time." }
+  - asset: ai-traffic
+    functions: [identify, protect, detect]
+    maturity: secondary
+    note: "An AI gateway inline in the request path blocks prompt injection, jailbreaks, and sensitive-data exfiltration and alerts on each incident. Discovery covers sanctioned and shadow AI."
+    source: { url: https://www.varonis.com/platform/ai-security, tier: official, title: "Varonis Atlas AI security platform", accessed: 2026-12-30, origin: agent, quote: "The AI Gateway sits inline in the request path." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

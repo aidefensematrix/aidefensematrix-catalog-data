@@ -27,6 +27,8 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Updated matrix coverage notes and sources.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect]
@@ -43,4 +45,9 @@ matrix_coverage:
     maturity: secondary
     note: Applies attribute-based access control to RAG queries with pre-query and post-query filtering to prevent unauthorized AI access to retrieved data.
     source: { url: https://www.permit.io/ai-access-control, tier: official, title: Permit.io AI Access Control page, accessed: 2026-12-29, origin: agent, quote: "Decide who can retrieve which document from a vector database or knowledge base." }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: "An MCP gateway sits in front of MCP servers and authorizes each tool call against policy. Optional checks flag calls that do not fit the stated task, and a live dashboard shows flagged and blocked calls."
+    source: { url: https://www.permit.io/mcp-gateway, tier: official, title: "Permit.io MCP Gateway", accessed: 2026-12-30, origin: agent, quote: "An MCP gateway sits in front of one or more MCP servers and enforces policy before requests reach them." }
 primary_cell: { asset: ai-agent-identities, function: protect }

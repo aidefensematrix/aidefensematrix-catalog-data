@@ -30,6 +30,8 @@ changelog:
     summary: Added MCP server inventory coverage and compliance attestations, and updated the source for the orchestration tools row.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [identify, protect, detect]
@@ -46,4 +48,9 @@ matrix_coverage:
     maturity: secondary
     note: Responses returned from MCP servers are inspected and redacted inline before reaching the calling AI application, covering sensitive values such as PII carried in a tool result.
     source: { url: https://docs.mcpmanager.ai/, tier: official, title: MCP Manager documentation introduction, accessed: 2026-07-15, origin: agent, quote: "inspects and redacts the response" }
+  - asset: ai-traffic
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: "Gateway between AI clients and MCP servers, with a registry of the servers behind it. It applies access rules to each call, detects sensitive data in MCP traffic, and flags and blocks changed tool definitions."
+    source: { url: https://mcpmanager.ai/solutions/deployment/, tier: official, title: "MCP Manager registry and server deployment page", accessed: 2026-12-30, origin: agent, quote: "If a server updates its tool definitions after that, the gateway flags the change and blocks the updated tools until you review and re-approve them." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }
