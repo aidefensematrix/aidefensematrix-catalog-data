@@ -21,6 +21,8 @@ last_reviewed: 2026-12-30
 changelog:
   - date: 2026-12-30
     summary: Added to the catalog from the AppOmni documentation.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect, respond]
@@ -33,8 +35,8 @@ matrix_coverage:
     note: "Lists the ServiceNow Now Assist agents in an environment, scans their configuration against a posture policy, enforces secure settings, and alerts on abnormal or unsafe agent actions."
     source: { url: https://appomni.com/press-releases/agentic-ai-security-for-servicenow-advances-aispm/, tier: official, title: "AppOmni agentic AI security announcement", accessed: 2026-12-30, origin: agent, quote: "Monitoring agent actions and activities to detect abnormal or unsafe behavior, helping security teams investigate and respond to threats quickly." }
   - asset: ai-agent-identities
-    functions: [identify]
+    functions: [identify, respond]
     maturity: secondary
-    note: "Agent Inventory shows the permissions and tools each SaaS agent holds in ServiceNow, Agentforce, and Copilot Studio, and points out agents with excess privileges."
+    note: "Agent Inventory shows the permissions and tools granted to each SaaS agent in ServiceNow, Agentforce, and Copilot Studio, and points out agents with excess privileges. The platform can automatically quarantine AI agents that show risky behavior."
     source: { url: https://appomni.com/ai-security/agent-inventory/, tier: official, title: "AppOmni Agent Inventory", accessed: 2026-12-30, origin: agent, quote: "Each agent entry displays what the agent does and lists every tool the agent is permitted to use, along with execution modes for those tools." }
 primary_cell: { asset: runtime-ai-data, function: protect }

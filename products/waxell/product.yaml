@@ -16,7 +16,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001]
   source: { url: https://waxell.ai/security, tier: official, title: "Waxell security", accessed: 2026-12-30, origin: agent, quote: "SOC 2 Type II attested and ISO/IEC 27001:2022 certified" }
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Waxell website and documentation, in public beta per the vendor documentation.
@@ -24,16 +24,18 @@ changelog:
     summary: Added compliance attestations.
   - date: 2026-12-30
     summary: "Updated matrix coverage functions, notes, and sources."
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [identify, protect, detect, respond]
+    functions: [govern, identify, protect, detect, respond]
     maturity: primary
-    note: "An SDK for LangChain, CrewAI, and custom Python agents checks policy before each run, returning allow, redact, block, or approval, and traces model and tool calls. A governance view shows recent violations and blocks. Waxell Endpoints finds AI apps on devices, and agents can be auto-disabled."
+    note: "An SDK checks policy before each agent run, can redact, block, or require approval, and traces model and tool calls. A console shows recent violations. Waxell Endpoints finds AI apps on devices. A kill switch stops a runaway agent. Signed evidence packs map controls to the EU AI Act and NIST AI RMF."
     source: { url: https://waxell.ai/, tier: official, title: "Waxell homepage", accessed: 2026-12-30, origin: agent, quote: "Governance evaluates each action against policy while it is happening and can allow, hold for a person, redact, or block it." }
   - asset: ai-traffic
-    functions: [protect, detect]
+    functions: [protect, detect, respond]
     maturity: secondary
-    note: An MCP gateway fronts the upstream MCP servers a tenant installs behind one endpoint, applying deny, redact, approval, rate-limit, and cost-cap rules before the upstream call, logging every call, and fingerprinting tools to catch silent behavior changes.
+    note: "An MCP gateway in front of upstream MCP servers applies deny, redact, approval, rate, and cost-cap rules before each call, logs calls, and fingerprints tools to catch silent changes. After a device scan finds an unapproved AI service, an admin can block that vendor on the network."
     source: { url: https://waxell.ai/products/mcp-gateway, tier: official, title: "Waxell MCP Gateway product page", accessed: 2026-12-30, origin: agent, quote: "If a tool’s description or inputs change, the change is flagged, and with drift protection on, the tool is blocked until someone re-approves it." }
   - asset: runtime-ai-data
     functions: [protect, detect]

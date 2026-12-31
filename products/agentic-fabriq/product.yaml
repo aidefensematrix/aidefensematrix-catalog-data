@@ -14,7 +14,7 @@ deployment:
 status:
   value: active
   source: { url: https://www.agenticfabriq.com/pricing, tier: official, title: Agentic Fabriq pricing, accessed: 2026-10-31, origin: agent }
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-10-31
     summary: Added to the catalog from the Agentic Fabriq website.
@@ -22,12 +22,14 @@ changelog:
     summary: Refreshed source quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [protect]
+    functions: [protect, respond]
     maturity: primary
-    note: Gives each agent its own identity, carries the acting user identity from Okta or Entra ID through each request, resolves effective access as the overlap of agent grants and user permissions at the tool boundary, and issues short-lived tokens while provider credentials stay in a vault.
-    source: { url: https://www.agenticfabriq.com/, tier: official, title: Agentic Fabriq homepage, accessed: 2026-11-09, origin: agent, quote: "Give agents identities, define their permissions, and follow their activity across connected systems." }
+    note: "Gives each agent its own identity, sends the user’s Okta or Entra ID identity with each request, and limits access to the overlap of agent grants and user permissions. Tokens are short-lived and provider credentials stay in a vault. Admins can disable an agent’s access during an investigation."
+    source: { url: https://www.agenticfabriq.com/, tier: official, title: Agentic Fabriq homepage, accessed: 2026-12-30, origin: agent, quote: "Give agents identities, define their permissions, and follow their activity across connected systems." }
   - asset: ai-traffic
     functions: [identify, protect, detect]
     maturity: secondary

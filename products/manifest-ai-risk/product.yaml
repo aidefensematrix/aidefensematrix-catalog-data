@@ -23,6 +23,8 @@ changelog:
     summary: Added to the catalog from the Manifest AI Bill of Materials documentation.
   - date: 2026-12-30
     summary: Added self-hosted deployment, the FedRAMP High authorization, and govern coverage for AI model selection policies.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-model
     functions: [identify, detect, govern]
@@ -30,8 +32,8 @@ matrix_coverage:
     note: Discovers and inventories models and dependencies with provenance, including shadow AI, and monitors them for risk. Administrators author model selection policies covering model age, country of origin, training data disclosure, and license, and components that break them are flagged.
     source: { url: https://www.manifestcyber.com/ai-risk, tier: official, title: Manifest AI Risk product page, accessed: 2026-12-30, origin: agent, quote: "Track every AI model, whether approved, in development, or under review, in a centralized dashboard." }
   - asset: training-data
-    functions: [identify]
+    functions: [govern, identify]
     maturity: secondary
-    note: The AIBOM extends coverage to datasets, documenting their provenance alongside models for compliance.
-    source: { url: https://www.manifestcyber.com/aibom, tier: official, title: Manifest AI Bill of Materials, accessed: 2026-06-13, origin: reviewed, quote: "AIBOMs go further by including datasets and models, the core of AI systems." }
+    note: "The AIBOM lists the datasets behind each model with their provenance. The organization sets an AI risk policy that states which dataset licenses are forbidden and requires documented training data, and each model is checked against it."
+    source: { url: https://www.manifestcyber.com/aibom, tier: official, title: Manifest AI Bill of Materials, accessed: 2026-12-30, origin: agent, quote: "AIBOMs go further by including datasets and models, the core of AI systems." }
 primary_cell: { asset: ai-model, function: identify }

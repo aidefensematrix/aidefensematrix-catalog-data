@@ -17,18 +17,20 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001, ISO 27701]
   source: { url: https://www.sysdig.com/legal/customerdpa, tier: official, title: "Sysdig Customer Data Processing Addendum", accessed: 2026-12-30, origin: agent, quote: "in accordance with SOC2 Type 2, and ISO 27001 and 27701 certification requirements" }
-last_reviewed: 2026-11-24
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-11-24
     summary: Added to the catalog from the Sysdig AI Defense documentation.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions and notes.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
-    functions: [govern, identify, protect, detect, respond]
+    functions: [identify, protect, detect, respond]
     maturity: primary
-    note: Inventories agents, harnesses, MCP servers, skills, and plugins on macOS and Windows, blocks unvetted MCP servers, skills, and plugins and risky credential reads, flags drift, and kills a process that gets through. Policy templates map to the OWASP LLM Top 10, with a record of the policies applied.
-    source: { url: https://www.sysdig.com/platform/ai-defense/security, tier: official, title: Sysdig AI Defense security page, accessed: 2026-11-24, origin: agent, quote: "Unvetted MCP servers, skills, and plug-ins are stopped before they run, and risky credential reads are blocked or held for review." }
+    note: "Inventories agents, harnesses, MCP servers, skills, and plugins on macOS and Windows, blocks unvetted MCP servers, skills, and plugins and risky credential reads, flags drift, and terminates a process that gets through. Logs which policies were applied and which actions were blocked."
+    source: { url: https://www.sysdig.com/platform/ai-defense/security, tier: official, title: Sysdig AI Defense security page, accessed: 2026-12-30, origin: agent, quote: "Unvetted MCP servers, skills, and plug-ins are stopped before they run, and risky credential reads are blocked or held for review." }
   - asset: ai-agent-identities
     functions: [identify, protect, detect]
     maturity: secondary
