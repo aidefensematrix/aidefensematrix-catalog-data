@@ -26,6 +26,8 @@ changelog:
     summary: Added AI traffic coverage.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI agent identity coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, protect, detect, respond]
@@ -47,4 +49,9 @@ matrix_coverage:
     maturity: secondary
     note: "An AI gateway applies prompt guardrails and data protection to model traffic, and an MCP Security Gateway authorizes tool calls and inspects them for unsafe instructions and sensitive data."
     source: { url: https://www.pointguardai.com/ai-gateway, tier: official, title: "PointGuard AI Gateway", accessed: 2026-12-30, origin: agent, quote: "Prompt guardrails and data protection secure model interactions, while MCP Security Gateway applies identity-aware authorization and inspection to tool calls." }
+  - asset: ai-agent-identities
+    functions: [protect, detect]
+    maturity: primary
+    note: "Issues each agent a cryptographic identity tied to its owner and scope, authorizes access by purpose and policy with delegated OAuth identity, and keeps a trust score that drops when agent behavior becomes anomalous."
+    source: { url: https://www.pointguardai.com/agent-identity-access-security, tier: official, title: "Agent Identity & Authorization for AI Agents, PointGuard AI", accessed: 2026-12-30, origin: agent, quote: "Assign every AI agent a decentralized cryptographic identity bound to its owner, purpose, permissions, and operating scope." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

@@ -20,7 +20,7 @@ acquisition:
   post_acquisition_status: folded
   new_name: CrowdStrike Falcon Guardian
   source: { url: https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-pangea-to-secure-every-layer-of-enterprise-ai/, tier: official, title: CrowdStrike to acquire Pangea, accessed: 2026-06-09, origin: reviewed }
-last_reviewed: 2026-06-09
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Enriched from Pangea documentation; recorded the CrowdStrike acquisition announced in September 2025.
@@ -30,6 +30,8 @@ changelog:
     summary: "Updated the post-acquisition name to CrowdStrike Falcon Guardian."
   - date: 2026-11-09
     summary: Refreshed source quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added AI coding and orchestration tools and AI traffic coverage.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -41,4 +43,14 @@ matrix_coverage:
     maturity: secondary
     note: Guards agent activity with pre-plan, pre-tool, and post-tool checks and runtime monitoring.
     source: { url: https://pangea.cloud/docs/ai-guard, tier: official, title: Pangea AI Guard, accessed: 2026-06-09, origin: reviewed, quote: "The pangea_prompt_guard recipe used here has the Malicious Prompt detector enabled, with its action set to Block ." }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect, detect, respond]
+    maturity: primary
+    note: "Now sold as CrowdStrike Falcon Guardian. Discovers coding agents, MCP servers, and skills on endpoints, enforces policy through hooks inside the agents, detects attacks on them, and terminates malicious agents with a kill switch."
+    source: { url: https://www.crowdstrike.com/en-us/platform/falcon-guardian-aidr/, tier: official, title: "Falcon Guardian: AIDR & AI Agent Security, CrowdStrike", accessed: 2026-12-30, origin: agent, quote: "Discover shadow AI, agents, applications, models, MCP servers, skills, and tools." }
+  - asset: ai-traffic
+    functions: [identify, protect, detect, respond]
+    maturity: secondary
+    note: "Now sold as CrowdStrike Falcon Guardian. Finds unmanaged employee AI use, enforces policy on AI traffic through a gateway and an MCP proxy, detects risky MCP tool calls and descriptions, and can cut off a model or provider at the gateway."
+    source: { url: https://www.crowdstrike.com/en-us/platform/falcon-guardian-aidr/, tier: official, title: "Falcon Guardian: AIDR & AI Agent Security, CrowdStrike", accessed: 2026-12-30, origin: agent, quote: "Extend centralized policy and enforcement across AI traffic with an AI gateway, providing another control point for applications and agents accessing models and services." }
 primary_cell: { asset: runtime-ai-data, function: protect }

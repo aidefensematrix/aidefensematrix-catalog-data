@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type II]
   source: { url: https://wald.ai/, tier: official, title: Wald AI homepage, accessed: 2026-09-22, origin: agent, quote: "SOC2 TYPE II" }
-last_reviewed: 2026-06-25
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-25
     summary: Added to the catalog from the Wald AI documentation.
@@ -27,10 +27,17 @@ changelog:
     summary: "Corrected compliance attestations (erratum): SOC 2 Type II only."
   - date: 2026-10-05
     summary: Refreshed source citations.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
     maturity: primary
     note: Inspects employee prompts in real time with context-aware identification and replaces sensitive data with placeholders before the prompt reaches the model, then restores it locally.
     source: { url: https://wald.ai/, tier: official, title: Wald AI homepage, accessed: 2026-10-05, origin: agent, quote: "Sensitive information is identified and protected before it reaches the model." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: "An endpoint agent discovers the AI tools employees use in browsers and desktop apps, including unapproved ones, and keeps an inventory with risk scores by user and data type."
+    source: { url: https://wald.ai/solutions/shadow-ai-detection, tier: official, title: "Shadow AI Detection Software: Find & Control Unsanctioned AI, Wald", accessed: 2026-12-30, origin: agent, quote: "discovers every unsanctioned AI tool, flags risky prompts in real time" }
 primary_cell: { asset: runtime-ai-data, function: protect }

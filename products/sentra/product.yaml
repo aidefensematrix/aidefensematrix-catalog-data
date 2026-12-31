@@ -16,7 +16,7 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001, TX-RAMP Level 2, GDPR]
   source: { url: https://trust.sentra.io/, tier: official, title: Sentra Trust Center, accessed: 2026-06-13, origin: reviewed, quote: "SOC 2 Type 2" }
-last_reviewed: 2026-06-09
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Added to the catalog from the Sentra documentation.
@@ -24,10 +24,17 @@ changelog:
     summary: Refined matrix coverage.
   - date: 2026-10-26
     summary: Refreshed source links and quotes against the current vendor pages.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: training-data
     functions: [identify, detect]
     maturity: primary
     note: Discovers and classifies sensitive data across cloud and on-prem at petabyte scale without copying it out of the environment, controls access to it, and adds data detection and response across the datasets AI and Copilot or Bedrock can reach.
     source: { url: https://www.sentra.io/product, tier: official, title: Sentra Platform Overview, accessed: 2026-10-26, origin: agent, quote: "It finds every sensitive dataset across cloud, SaaS, on-prem and AI services, shows which people and AI agents can reach it, and keeps it locked down as AI spreads." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: "Discovers how employees use AI tools across the organization, including tools that were not approved, and shows where sensitive data may be at risk."
+    source: { url: https://sentra.io/product, tier: official, title: "Data Security Platform, Cloud Security, Sentra", accessed: 2026-12-30, origin: agent, quote: "Gain visibility into AI activity, uncover Shadow AI, and understand where sensitive data may be at risk." }
 primary_cell: { asset: training-data, function: identify }

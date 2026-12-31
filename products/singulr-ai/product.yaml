@@ -25,6 +25,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect]
@@ -41,4 +43,9 @@ matrix_coverage:
     maturity: secondary
     note: "Scans MCP servers for vulnerabilities and shows where controls have drifted across agents and their tools. Security, IT, privacy, and compliance teams vet AI tools, MCP servers, and agents through approval workflows, and the platform keeps a record of each approval."
     source: { url: https://singulr.ai/, tier: official, title: Singulr platform, accessed: 2026-12-30, origin: agent, quote: "agent discovery, topology mapping, control-drift metrics, and MCP server vulnerability scanning" }
+  - asset: ai-traffic
+    functions: [identify, protect, detect]
+    maturity: primary
+    note: "Discovers the public AI services and embedded SaaS AI features in use, and watches usage patterns for anomalies and compromised accounts. Policy enforced at the browser and endpoint can block a session on a personal AI account and send the user to the approved instance."
+    source: { url: https://singulr.ai/ai-governance-platform, tier: official, title: "AI Risk & Compliance Management, Singulr Platform", accessed: 2026-12-30, origin: agent, quote: "Continuously discover homegrown agents and applications, public AI services, and embedded SaaS features." }
 primary_cell: { asset: ai-agent-identities, function: identify }

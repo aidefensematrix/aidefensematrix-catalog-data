@@ -37,6 +37,8 @@ changelog:
     summary: Updated matrix coverage notes.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI agent identity and AI coding and orchestration tools coverage.
 matrix_coverage:
   - asset: training-data
     functions: [identify, protect]
@@ -48,4 +50,14 @@ matrix_coverage:
     maturity: secondary
     note: "Applies real-time controls to generative AI prompts and responses, detects PII leakage and prompt injection, and alerts on unusual prompt patterns. Traces of prompts, tool calls, and responses feed evidence packs for the EU AI Act, HIPAA, and NIST AI RMF."
     source: { url: https://trust3.ai/platform/agent-observability/, tier: official, title: Trust3 AI agent observability, accessed: 2026-12-30, origin: agent, quote: "Every prompt, every tool call, every A2A handoff is logged with the originating user identity attached." }
+  - asset: ai-agent-identities
+    functions: [identify, protect, detect, respond]
+    maturity: primary
+    note: "Inventories agents with their owners, service principals, and reachable resources, authorizes each request by declared purpose with short-lived scopes, alerts on drift from baseline behavior, and quarantines an agent while revoking its credentials."
+    source: { url: https://trust3.ai/platform/agent-security/, tier: official, title: "AI Agent Security Platform: Govern Every Agent - Trust3 AI", accessed: 2026-12-30, origin: agent, quote: "kill switch lets you pause or quarantine any agent instantly, with credentials revoked" }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect, detect]
+    maturity: secondary
+    note: "Lists coding agents on laptops next to cloud agents, checks each MCP server against an allowlist before an agent connects, limits tools to their declared scope, and scans tool descriptions and responses for injected instructions."
+    source: { url: https://trust3.ai/platform/agent-security/, tier: official, title: "AI Agent Security Platform: Govern Every Agent - Trust3 AI", accessed: 2026-12-30, origin: agent, quote: "Tool descriptions and tool responses are scanned for known injection patterns before they reach the agent context." }
 primary_cell: { asset: training-data, function: protect }

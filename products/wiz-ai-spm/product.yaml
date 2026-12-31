@@ -21,7 +21,7 @@ acquisition:
   announced: 2026-03-11
   post_acquisition_status: standalone
   source: { url: https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/, tier: official, title: Google completes acquisition of Wiz, accessed: 2026-06-07, origin: reviewed }
-last_reviewed: 2026-07-17
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-07
     summary: Verified details and recorded the completed Google acquisition (March 2026).
@@ -29,6 +29,8 @@ changelog:
     summary: Added compliance attestations from the Wiz public trust center with a source.
   - date: 2026-07-04
     summary: Added verbatim source quotes to coverage and compliance citations.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-workload-platforms
     functions: [identify]
@@ -43,4 +45,9 @@ matrix_coverage:
     functions: [identify]
     maturity: secondary
     source: { url: https://www.wiz.io/solutions/ai-spm, tier: official, accessed: 2026-06-07, origin: reviewed, quote: "AI Service Catalog Understand how AI services connect across applications, infrastructure, and data sources." }
+  - asset: ai-traffic
+    functions: [identify]
+    maturity: secondary
+    note: "Inventories managed AI services, SaaS AI applications, and MCP servers found across cloud environments, and flags new AI usage as it appears so teams can find unapproved services."
+    source: { url: https://www.wiz.io/solutions/ai-spm, tier: official, title: "Wiz AI-SPM solution page", accessed: 2026-12-30, origin: agent, quote: "Discover and catalog AI models, agents and services across PaaS platforms, SaaS AI applications, and custom deployments." }
 primary_cell: { asset: ai-workload-platforms, function: identify }

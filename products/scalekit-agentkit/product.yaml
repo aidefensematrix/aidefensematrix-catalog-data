@@ -23,6 +23,8 @@ changelog:
     summary: Added to the catalog from the Scalekit documentation.
   - date: 2026-12-30
     summary: Updated matrix coverage functions.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [protect]
@@ -34,4 +36,9 @@ matrix_coverage:
     maturity: secondary
     note: "A Virtual MCP server exposes only the tools a developer picks for an agent role. Session tokens are bound to one user and can be read-only. Logs record each tool call, whether it succeeded, and why."
     source: { url: https://docs.scalekit.com/agentkit/mcp/overview/, tier: official, title: "How Virtual MCP servers work", accessed: 2026-12-30, origin: agent, quote: "The agent connects to the server URL with that token and can call only the tools you chose, as that user." }
+  - asset: ai-traffic
+    functions: [protect]
+    maturity: secondary
+    note: "Virtual MCP servers sit between an MCP client and the connected applications. Each call passes through Scalekit, which limits the agent to the chosen tools and to the accounts of one user."
+    source: { url: https://www.scalekit.com/virtual-mcp, tier: official, title: "Scalekit Virtual MCP page", accessed: 2026-12-30, origin: agent, quote: "Every customer runs the same agent code, and each one only reaches their own data. The gateway enforces it." }
 primary_cell: { asset: ai-agent-identities, function: protect }

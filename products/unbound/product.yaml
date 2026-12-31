@@ -29,6 +29,8 @@ changelog:
     summary: Updated matrix coverage functions and notes.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify, protect, detect]
@@ -40,4 +42,9 @@ matrix_coverage:
     maturity: secondary
     note: "Guardrails detect PII and secrets such as API keys, connection strings, and cryptographic keys in requests from AI coding tools and can block a request before it goes to the model provider. Each detection is listed in a dashboard for review."
     source: { url: https://docs.getunbound.ai/policies/security-policies, tier: official, title: Unbound security policies documentation, accessed: 2026-12-30, origin: agent, quote: "Protect sensitive data with guardrails that detect and block PII and secrets before they reach a model" }
+  - asset: ai-traffic
+    functions: [protect, respond]
+    maturity: secondary
+    note: "The LLM Gateway, in beta, routes model calls through one endpoint and limits which models each group can use. An admin can revoke a leaked gateway key, which cuts off its access."
+    source: { url: https://docs.getunbound.ai/policies/model-policies, tier: official, title: "Model Policies - Unbound Security", accessed: 2026-12-30, origin: agent, quote: "A model policy sets which models and aliases users can call" }
 primary_cell: { asset: ai-coding-orchestration-tools, function: protect }

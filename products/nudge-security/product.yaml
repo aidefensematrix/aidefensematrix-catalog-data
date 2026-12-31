@@ -30,6 +30,8 @@ changelog:
     summary: Updated matrix coverage functions and notes.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions.
 matrix_coverage:
   - asset: ai-traffic
     functions: [govern, identify]
@@ -47,7 +49,7 @@ matrix_coverage:
     note: Watches what employees send to AI tools through the browser extension, flagging file uploads, copy and paste of sensitive content, and API key exposure, and applies AI use policies in the browser while allowing risky app-to-AI data integrations to be revoked.
     source: { url: https://www.nudgesecurity.com/use-cases/ai-security-3, tier: official, title: Nudge Security AI security and governance use case, accessed: 2026-11-09, origin: agent, quote: "Monitor AI chatbot conversations for sensitive data" }
   - asset: ai-coding-orchestration-tools
-    functions: [govern, identify, protect]
+    functions: [govern, identify]
     maturity: adjacent
     note: "Shows the OAuth grants, API connections, and MCP connections that give AI tools access to business data, and lets an administrator revoke a risky grant. The inventory records whether each AI agent is approved, allowed, in review, or not permitted."
     source: { url: https://www.nudgesecurity.com/use-cases/ai-security-3, tier: official, title: Nudge Security AI security and governance use case, accessed: 2026-12-30, origin: agent, quote: "our API connections into your other critical SaaS apps discovers app-to-app integrations that allow AI tools access to your data, including MCP connections" }
