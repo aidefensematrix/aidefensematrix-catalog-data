@@ -41,21 +41,23 @@ The schema is versioned (`schema_version`). Breaking changes bump it.
 
 A product is placed on the cells where it provides a defensive capability, by asset (the 8 rows) and CSF function (the 6 columns). Map only what the sources substantiate, and match each capability to the function it actually performs:
 
-- **Govern**: sets or evidences policy, standards, selection criteria, provenance, or an inventory or registry of record. For example a policy engine, a compliance-mapping report, an approved-service registry, model selection or provider evaluation, dataset provenance or licensing, or an acceptable-use or AI-coding standard.
+- **Govern**: records what the organization has decided about its AI, with the approval or evidence behind each decision. Examples are an AI policy or standard, a registry of approved AI services, an evaluation of models or providers, a compliance report mapped to a regulation, and dataset provenance or licensing. To test this, imagine the product with its enforcement turned off. It should still show what the organization decided, or how the organization meets a requirement.
 - **Identify**: discovers and inventories assets and their risks, such as a list of AI models, agents, or shadow AI.
 - **Protect**: enforces a safeguard at runtime, such as access control, OAuth and credential brokering, guardrails, or input and output filtering.
 - **Detect**: monitors for and surfaces anomalies, attacks, or failures, such as prompt-injection detection, model drift, or behavior monitoring. An activity log alone does not qualify. The product must help someone notice a problem, for example through alerts, flagged activity, or a monitoring view.
-- **Respond**: acts on an incident, such as blocking, session termination, quarantine, or credential revocation.
+- **Respond**: contains or undoes a problem that a person or the product has already found. Examples are ending a session, quarantining an agent, revoking a compromised credential, disabling a malicious MCP server, cutting off an unapproved AI service, and blocking a pull request over flagged AI-generated code. Refusing one prompt, request, or tool call under a policy is **Protect**. So are routine steps such as credential expiry and offboarding.
 - **Recover**: restores normal operation, such as rollback, re-provisioning, or restore from a known-good copy.
 
 **Govern is the one to assign carefully.** It is the most over-claimed function, because the word "governance" appears in a lot of security marketing. A product earns a Govern dot only when it owns one of the governance artifacts above, not for merely securing AI:
 
 - Issuing OAuth, brokering credentials, scoping access, or enforcing least privilege is **Protect**, not Govern.
-- A security inventory of discovered agents is **Identify**. A curated registry of record with approval and lifecycle workflows is Govern.
+- A list of AI assets is **Identify**, even when it is curated and shows owners and risk scores. It is Govern when it also records which assets the organization approved for use.
+- Approving one action or access request is **Protect**. Access certification is Govern when a reviewer confirms that an agent should keep its access and the product records that decision.
 - Monitoring agent behavior is **Detect**, not Govern.
-- Assign Govern by what an artifact governs, not by where it is implemented. One artifact can earn Govern on more than one row when it sets substantive policy for each asset. The product must own the authoring, approval, and versioning of that policy, not merely consume one that another system sets. Enforcing a policy at runtime is **Protect**, and monitoring against it is **Detect**.
+- Labeling findings with OWASP or MITRE ATLAS categories is not compliance evidence.
+- Assign Govern by what an artifact governs, not by where it is implemented. One artifact can earn Govern on more than one row when it sets substantive policy for each asset. The organization must write and maintain the policy in the product, not merely import one that another system sets. Rules written only for the product to enforce are **Protect**, and monitoring against them is **Detect**.
 
-The vendor using the word "govern" or "governance" is not evidence. The capability has to match the cell. Because Govern is mostly a matter of policy and people rather than a product, it is rarely a headline: set `primary_cell` to `govern` only for a purpose-built governance, AI-TRiSM, or data-and-AI-catalog platform a buyer would choose instead of consultants. For any other product that also ships a governance artifact, claim `govern` as a supporting function, not the headline. Every Govern cell needs a `note` that names the artifact so a reviewer can see why it qualifies.
+The vendor using the word "govern" or "governance" is not evidence. The capability has to match the cell. Because Govern is mostly a matter of policy and people rather than a product, it is rarely a headline: set `primary_cell` to `govern` only for a purpose-built governance or AI-TRiSM platform a buyer would choose instead of consultants. For any other product that also ships a governance artifact, claim `govern` as a supporting function, not the headline. Every Govern cell needs a `note` that names the artifact so a reviewer can see why it qualifies.
 
 **Maturity** marks how central a cell is to the product: `primary` for a capability the product is built around and markets, `secondary` for a supporting capability, `adjacent` for one it only touches. A function that is a side effect of a different primary purpose is `secondary`, not `primary`.
 
