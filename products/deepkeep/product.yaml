@@ -13,7 +13,7 @@ deployment:
 status:
   value: active
   source: { url: https://www.deepkeep.ai/, tier: official, title: DeepKeep homepage, accessed: 2026-06-10, origin: reviewed }
-last_reviewed: 2026-06-10
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-10
     summary: Added to the catalog from the DeepKeep documentation.
@@ -21,6 +21,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-10-05
     summary: Refreshed a matrix coverage source quote.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -37,4 +39,9 @@ matrix_coverage:
     maturity: secondary
     note: Automated red teaming continuously simulates prompt injection, jailbreak, and data leakage attacks against custom AI applications and agents, with findings tied to remediation guidance and firewall guardrail updates.
     source: { url: https://www.deepkeep.ai/capabilities/ai-red-teaming, tier: official, title: DeepKeep AI red teaming page, accessed: 2026-09-22, origin: agent, quote: "Challenge your AI systems and evaluate how your custom AI applications, models, and agents respond to prompt injection, jailbreaks, data leakage attempts, and unsafe output generation." }
+  - asset: ai-traffic
+    functions: [identify, protect, detect]
+    maturity: secondary
+    note: "Discovers approved and unapproved AI services in use and controls which users may reach each one. An AI firewall can sit in the request path to block unsafe prompts and responses, and the product surfaces use of unapproved services, data exposure, and policy violations."
+    source: { url: https://www.deepkeep.ai/capabilities/ai-lens, tier: official, title: "AI Lens - AI Discovery and AI Usage Control, DeepKeep", accessed: 2026-12-30, origin: agent, quote: "AI Lens enables continuous discovery of both sanctioned and unsanctioned AI services, helping organizations uncover hidden usage and reduce unmanaged risk." }
 primary_cell: { asset: runtime-ai-data, function: protect }

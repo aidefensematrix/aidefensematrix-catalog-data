@@ -27,6 +27,8 @@ changelog:
     summary: Added AI traffic coverage.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI model coverage.
 matrix_coverage:
   - asset: runtime-ai-data
     functions: [protect, detect]
@@ -43,4 +45,9 @@ matrix_coverage:
     maturity: secondary
     note: "Security layer for AI gateways that inspects prompts, responses, tool calls, MCP server communications, and agent-to-agent traffic, and blocks, masks, or alerts on violations. Discovers and scores MCP servers in use, and a security team can block one that scores as high risk."
     source: { url: https://www.lasso.security/use-cases/ai-gateway-security, tier: official, title: "Lasso AI gateway security", accessed: 2026-12-30, origin: agent, quote: "Block, mask, or alert on violations before they complete." }
+  - asset: ai-model
+    functions: [identify]
+    maturity: secondary
+    note: "Lists the models behind AI applications in an AI bill of materials and assesses commercial, open-source, and custom models for vulnerabilities."
+    source: { url: https://www.lasso.security/platform/ai-application-security, tier: official, title: "Lasso AI Application Security", accessed: 2026-12-30, origin: agent, quote: "inventory of all AI services, models" }
 primary_cell: { asset: runtime-ai-data, function: protect }

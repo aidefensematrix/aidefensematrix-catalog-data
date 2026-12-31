@@ -31,9 +31,11 @@ changelog:
     summary: Added AI traffic coverage.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage functions.
 matrix_coverage:
   - asset: ai-agent-identities
-    functions: [identify, protect, detect, respond]
+    functions: [protect, detect, respond]
     maturity: primary
     note: "Gives each AI agent its own identity and issues short-lived credentials scoped per tool, API, and data request by runtime policy. A session explorer and activity feed show agent actions and mark denied requests. Admins can disable a compromised agent or revoke its session, blocking new credentials."
     source: { url: https://keycard.ai/, tier: official, title: "Keycard homepage", accessed: 2026-12-30, origin: agent, quote: "Keycard verifies each request, evaluates it against policy, and makes authorization decisions for your agents and whatever they need to access." }

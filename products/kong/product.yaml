@@ -29,6 +29,8 @@ changelog:
     summary: Updated matrix coverage notes.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI agent identity coverage.
 matrix_coverage:
   - asset: ai-traffic
     functions: [govern, identify, protect, detect]
@@ -40,4 +42,9 @@ matrix_coverage:
     maturity: secondary
     note: Plugins inspect prompts and responses, redacting PII and filtering unsafe or off-topic content before it reaches a model or user.
     source: { url: https://developer.konghq.com/ai-gateway/, tier: official, title: Kong AI Gateway documentation, accessed: 2026-09-22, origin: agent, quote: "Redact PII before it reaches the upstream LLM provider" }
+  - asset: ai-agent-identities
+    functions: [protect]
+    maturity: secondary
+    note: "Gives each agent its own identity, credentials, and access rules for models and MCP servers behind the gateway, and Token Vault attaches upstream OAuth tokens to requests, which keeps them out of the agent."
+    source: { url: https://developer.konghq.com/ai-access-management/agents.md, tier: official, title: "Agent identity", accessed: 2026-12-30, origin: agent, quote: "When an agent calls your AI Gateway models and MCP servers, it needs its own identity. By creating an agent identity, you can control what it reaches and see what it spends without sharing the credentials of the users who manage it." }
 primary_cell: { asset: ai-traffic, function: protect }

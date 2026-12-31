@@ -17,7 +17,7 @@ status:
 compliance_attestations:
   value: [SOC 2]
   source: { url: https://help.accuknox.com/faqs/general/, tier: official, title: "AccuKnox FAQ", accessed: 2026-12-30, origin: agent, quote: "Certifications: Kubernetes Certified Service Provider, SOC 2, Cloud Native Computing Foundation Silver Member" }
-last_reviewed: 2026-09-23
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-09-23
     summary: Added at the request of a contributor affiliated with AccuKnox, from the AccuKnox product pages and help documentation.
@@ -25,6 +25,8 @@ changelog:
     summary: Updated matrix coverage functions and notes.
   - date: 2026-12-30
     summary: Added compliance attestations.
+  - date: 2026-12-30
+    summary: Added AI agent identity coverage.
 matrix_coverage:
   - asset: ai-workload-platforms
     functions: [identify, protect, detect, respond]
@@ -61,4 +63,9 @@ matrix_coverage:
     maturity: secondary
     note: Runs scripts and code that an LLM generates in a sandbox that isolates their execution to prevent malicious runtime behavior.
     source: { url: https://accuknox.com/solutions/agentic-ai-security, tier: official, title: AccuKnox Agentic AI Security, accessed: 2026-09-23, origin: agent, quote: "Isolates LLM-generated scripts and code execution to prevent malicious runtime behavior." }
+  - asset: ai-agent-identities
+    functions: [protect]
+    maturity: secondary
+    note: "Gives Claude Code and Codex agents their own identity in place of the login of the developer, with access limited to approved models until an administrator disconnects the agent."
+    source: { url: https://help.accuknox.com/how-to/agent-identities/, tier: official, title: "Secure Coding Agents With Agent Identities, AccuKnox Docs", accessed: 2026-12-30, origin: agent, quote: "An agent identity gives each agent its own name, a list of approved models, a trace of its activity and its own access that you can revoke." }
 primary_cell: { asset: ai-workload-platforms, function: identify }

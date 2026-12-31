@@ -33,11 +33,13 @@ changelog:
     summary: Recorded the pending acquisition by Palo Alto Networks, announced 2026-12-17.
   - date: 2026-12-30
     summary: Updated matrix coverage notes.
+  - date: 2026-12-30
+    summary: Updated matrix coverage notes.
 matrix_coverage:
   - asset: ai-agent-identities
     functions: [identify, protect, detect, respond]
     maturity: primary
-    note: "Discovers and inventories non-human identities and AI agents, manages their lifecycle, scores posture and risk, and detects threats. In an agent incident, teams can revoke compromised credentials and disable the access of the agent."
+    note: "Discovers and inventories non-human identities and AI agents, manages their lifecycle, scores risk, and detects threats. Enforces access lists and moves static credentials to short-lived ones. In an agent incident, teams can revoke compromised credentials and disable the access of the agent."
     source: { url: https://www.clutch.security/nhi/discovery, tier: official, title: Clutch discovery and inventory, accessed: 2026-12-30, origin: agent, quote: "With Clutch, you can finally see the full picture of your digital Non-Human Identity ecosystem, enabling you to secure your NHIs everywhere" }
   - asset: runtime-ai-data
     functions: [identify, protect]

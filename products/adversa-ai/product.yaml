@@ -28,6 +28,8 @@ changelog:
     summary: Refreshed source links and quotes against the current vendor pages.
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, detect]
@@ -39,4 +41,9 @@ matrix_coverage:
     maturity: secondary
     note: Autonomous red teaming campaigns cover the OWASP LLM and agentic AI Top 10 lists and run on every model update and prompt change.
     source: { url: https://adversa.ai/ai-red-teaming-agentic-ai/, tier: official, title: AI Red Teaming Services Adversa AI, accessed: 2026-09-22, origin: agent, quote: "Test adversarial prompts, jailbreaks, data extraction, and poisoning detection." }
+  - asset: ai-traffic
+    functions: [protect, detect]
+    maturity: secondary
+    note: "An agent security gateway intercepts model calls, responses, and MCP calls from coding agents. It inspects them against a default policy set, and can warn, deny, or ask a person to approve."
+    source: { url: https://adversa.ai/solutions/aidr/, tier: official, title: "Adversa AI detection and response page", accessed: 2026-12-30, origin: agent, quote: "LLM calls, responses, tool executions, and MCP calls. Inline, or reading from the LLM/API gateway you already run." }
 primary_cell: { asset: ai-coding-orchestration-tools, function: detect }

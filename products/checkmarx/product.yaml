@@ -17,14 +17,26 @@ status:
 compliance_attestations:
   value: [SOC 2 Type 2, ISO 27001, GDPR]
   source: { url: https://checkmarx.com/trust/, tier: official, title: Checkmarx Trust, accessed: 2026-06-13, origin: reviewed, quote: "Checkmarx undergoes an independent SOC 2 Type II audit annually." }
-last_reviewed: 2026-06-09
+last_reviewed: 2026-12-30
 changelog:
   - date: 2026-06-09
     summary: Enriched from the Checkmarx One Assist documentation.
+  - date: 2026-12-30
+    summary: Added AI model and AI coding and orchestration tools coverage.
 matrix_coverage:
   - asset: ai-generated-code
     functions: [protect, detect]
     maturity: primary
     note: Developer Assist secures AI-generated code as it is written in the IDE, detecting SAST, SCA, secret, IaC, and container flaws and applying validated fixes before commit, alongside Copilot, Cursor, and Windsurf.
     source: { url: https://checkmarx.com/product/checkmarx-one-assist/, tier: official, title: Checkmarx One Assist, accessed: 2026-06-09, origin: reviewed, quote: "They apply organizational policies, analyze context from repositories and scans, generate secure code changes, and help enforce standards across development and pipelines." }
+  - asset: ai-model
+    functions: [govern, identify, protect, detect]
+    maturity: secondary
+    note: "Inventories models across repositories in an AI-BOM, scans model packages for unsafe code before load, blocks unapproved models in pull requests and CI/CD, and produces model evidence for the EU AI Act, NIST AI RMF, and ISO 42001."
+    source: { url: https://checkmarx.com/ai-bom/, tier: official, title: "AI-BOM for Enterprise AI Governance, Checkmarx", accessed: 2026-12-30, origin: agent, quote: "Enforce policy on approved models, agents, MCP servers, and SDKs in pull requests and CI/CD pipelines. Flag policy violations early, block unapproved AI components, and keep controls inside existing workflows." }
+  - asset: ai-coding-orchestration-tools
+    functions: [identify, protect]
+    maturity: secondary
+    note: "Finds agent frameworks, agents, and MCP servers referenced in application repositories, and blocks unapproved ones through policy in pull requests and CI/CD pipelines."
+    source: { url: https://checkmarx.com/solutions/ai-supply-chain-security/, tier: official, title: "AI Supply Chain Security: Uncover AI Assets and Control Risk, Checkmarx", accessed: 2026-12-30, origin: agent, quote: "Automatically discover every LLM, agent framework, MCP server, dataset, and prompt across your application." }
 primary_cell: { asset: ai-generated-code, function: protect }

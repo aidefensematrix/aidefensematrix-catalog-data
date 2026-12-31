@@ -24,6 +24,8 @@ changelog:
     summary: "Corrected two matrix coverage source quotes (erratum): replaced quotes with lines that support the cited cells."
   - date: 2026-12-30
     summary: Updated matrix coverage functions and notes.
+  - date: 2026-12-30
+    summary: Added AI traffic coverage.
 matrix_coverage:
   - asset: ai-coding-orchestration-tools
     functions: [govern, identify]
@@ -40,4 +42,9 @@ matrix_coverage:
     maturity: secondary
     note: "Agent registry with agent cards that list the purpose, tools, data sources, and guardrails of each agent."
     source: { url: https://www.credo.ai/product, tier: official, title: Agent Registry, accessed: 2026-12-30, origin: agent, quote: "Agent Registry with agent cards (purpose, tools, data sources, guardrails)" }
+  - asset: ai-traffic
+    functions: [govern, identify]
+    maturity: secondary
+    note: "Discovers and classifies shadow AI and lists third-party AI systems in a central registry. Teams can set policy requirements for each AI vendor, collect evidence through a vendor portal, and report on whether the vendor meets them."
+    source: { url: https://www.credo.ai/product, tier: official, title: "Credo AI product page", accessed: 2026-12-30, origin: agent, quote: "Shadow AI discovery and classification" }
 primary_cell: { asset: ai-coding-orchestration-tools, function: govern }
